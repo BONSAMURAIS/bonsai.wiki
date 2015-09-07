@@ -1,1 +1,16 @@
-====== IO WP ======
+====== ====== Working Groups ====== ======
+
+
+====== ====== Harvest data ====== ====== 
+====== Input-Output Framework  ======
+====== Big Data Harvesting ======
+====== Data Provider Interface ======
+====== ====== Ensure data quality ====== ====== 
+====== Global Impact Assessment ======
+====== Uncertainty ======
+====== Validation ======
+====== Data Review ======
+====== ====== Make data usable ====== ====== 
+====== Product System Algorithms ======
+====== Data Access ======
+====== User Communities ======
