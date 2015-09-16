@@ -1,0 +1,22 @@
+**My playground**
+
+====== Title 1 ======
+===== Title 2 =====
+==== Title 3 ====
+
+====== Title levels ======
+
+[[:start|Try linking]]
+Linking to other stuff [[https://pad.riseup.net/p/bonsamurais]]
+Linking to other stuff [[https://bonsai.uno/]]
+
+
+  *   - Bullet points 1
+  *   - Bullet points 2
+  *   - Bullet points 3
+
+8-)
+FIXME --- 
+
+//[[mds@lca-net.com|Marie de Saxce]] 2015/09/16 08:34//
+
