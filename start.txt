@@ -1,6 +1,14 @@
 ====== Communicating decisions to involved developers ======
 
 ===== Involved development community =====
+
+Ben Zhu from TU Delft
+Bo Weidema from Aalborg University
+Chris Davis from University of Groningen
+Chris Mutel from PSI/Brightway
+Konstantin Stadler from NTNU
+Marie de Saxce and Stefano Merciai from 2.-0 LCA consultants
+Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 ===== Development issues =====
 ===== Links to relevant existing software code and data =====
 ===== Outline the missing parts of the database system =====
