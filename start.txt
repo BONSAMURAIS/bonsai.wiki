@@ -3,7 +3,7 @@
 ===== Deadlines =====
 
   * Coming months: prototype database
-  * Within the nexr year : beta-version publicly available
+  * Within the next year : beta-version publicly available
 ===== License =====
 
 Fully open license CC-BY
