@@ -18,10 +18,17 @@ Fully open license CC-BY
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 ===== Links to existing software code and data =====
+==== Existing softwares ====
 
   * http://www.cambridgesemantics.com/semantic-university/sparql-by-example
   * http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia
   * https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
+
+==== Existing data ====
+  * Flow by activity data
+  * Maintain concordance tables
+  * Allowing conflicting data sources
+  * Allow public data editing (low requirements)
 ===== Outline missing parts of the database system =====
   * Estimating missing data
   * Accessing data
