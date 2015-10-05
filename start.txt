@@ -31,7 +31,6 @@ Fully open license CC-BY
   * Allow public data editing (low requirements)
 ===== Outline missing parts of the database system =====
   * Estimating missing data
-  * Accessing data
   * Working with data
   * Automatic disaggregation
   * Mis-balances
