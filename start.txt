@@ -22,13 +22,7 @@ Deadlines:
 ===== Links to relevant existing software code and data =====
 ===== Outline the missing parts of the database system =====
 
-
-
-
-
-
-
-
-
 ==Core Issues & Overall Design for Bonsai==
 {{:bonsaioverallconceptdesign.jpg?200|}}
+
+== Web interface ==
