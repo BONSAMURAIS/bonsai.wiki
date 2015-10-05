@@ -1,6 +1,6 @@
 ====== Communicating decisions to involved developers ======
 
-====== ===== Development issues ===== ======
+
 
 
 ==== Links to relevant existing software code and data ====
