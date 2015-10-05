@@ -1,12 +1,6 @@
 ====== Communicating decisions to involved developers ======
 
 
-===== Development issues =====
-
-  * Estimating missing data
-  * Accessing data (SPARQL queries)
-  * Automatic disaggregation
-  * Mis-balances
 
 ===== Outline the missing parts of the database system =====
 
