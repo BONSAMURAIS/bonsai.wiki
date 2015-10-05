@@ -4,7 +4,7 @@ The expert activists defined the scope of the data and algorithms to be stored a
 
 
 
-====== Communicate decisions to involved developer community ======
+
 
 
 
