@@ -1,5 +1,11 @@
 ====== Communicating decisions to involved developers ======
 
+===== Involved development community =====
+===== Development issues =====
+===== Links to relevant existing software code and data =====
+===== Outline the missing parts of the databse system =====
+
+
 
 
 
