@@ -16,7 +16,7 @@ The expert activists defined the scope of the data and algorithms to be stored a
 ====== ====== Ensure data quality ====== ====== 
 ====== Global Impact Assessment ======
 ====== Uncertainty ======
-====== Validation ======
+
 
 
 
