@@ -23,6 +23,12 @@ Fully open license CC-BY
   * http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia
   * https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
 ===== Outline missing parts of the database system =====
+  * Estimating missing data
+  * Accessing data
+  * Working with data
+  * Automatic disaggregation
+  * Mis-balances
+
 
 ==Core Issues & Overall Design for Bonsai==
 {{:bonsaioverallconceptdesign.jpg?200|}}
