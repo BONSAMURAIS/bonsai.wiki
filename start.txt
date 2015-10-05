@@ -1,6 +1,9 @@
 ====== Communicating decisions to involved developers ======
 
 ===== Deadlines =====
+
+  * Coming months: prototype database
+  * Within the nexr year : beta-version publicly available
 ===== License =====
 ===== Involved development community =====
 ===== Links to existing software code and data =====
