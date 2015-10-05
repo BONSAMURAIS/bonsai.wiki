@@ -11,8 +11,8 @@
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 
 Deadlines:
-Prototype database -> coming months
-Beta-version publicly available -> within the next year
+  * Prototype database -> coming months
+  * Beta-version publicly available -> within the next year
 ===== Development issues =====
 
   * Estimating missing data
