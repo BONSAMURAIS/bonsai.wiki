@@ -1,3 +1,9 @@
+
+
+The expert activists defined the scope of the data and algorithms to be stored and handled by BONSAI. The core database will be a triplestore (RDF store) containing supply-use data. Supply-use data is here understood in its wider meaning, as flow-by-activity data for the balanceable properties of flows between activities (e.g. physical and monetary amounts), specified by location, time and macro-economic scenario (the latter only relevant for forecasted data). Further metadata can be stored with the supply-use data. A separate flow-by-flow matrix will store information on complementarity and substitutability between products. The database will be made open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data.
+
+
+
 ====== Working Groups  ======
 
 
