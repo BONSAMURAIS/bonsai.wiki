@@ -25,7 +25,7 @@ Fully open license CC-BY
   * https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
 
 ==== Existing data ====
-  * Flow by activity data
+  * Flow by activity data SUTs
   * Maintain concordance tables
   * Allowing conflicting data sources
   * Allow public data editing (low requirements)
