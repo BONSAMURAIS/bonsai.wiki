@@ -2,7 +2,7 @@
 
 
 
-===== Outline the missing parts of the database system =====
+
 
 ==Core Issues & Overall Design for Bonsai==
 {{:bonsaioverallconceptdesign.jpg?200|}}
