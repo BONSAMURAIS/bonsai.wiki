@@ -10,6 +10,11 @@
   * Marie de Saxce and Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 ===== Development issues =====
+
+  * Estimating missing data
+  * Accessing data (SPARQL queries)
+  * Automatic disaggregation
+  * Mis-balances
 ===== Links to relevant existing software code and data =====
 ===== Outline the missing parts of the database system =====
 
