@@ -26,9 +26,20 @@ Fully open license CC-BY
 
 ==== Existing data ====
   * Flow by activity data SUTs
+The necessary identifiers for data (beyond system model and versioning) were illustrated by two three-
+dimension graphs: (activity, flow, flow-properties) and (time, location, macro-economic scenario)
+! Activity: making or doing something. Activities include human activities (production, consumption,
+market transactions, accumulation of stocks) and environmental mechanisms, irrespective of their
+economic significance (this definition was provided by terminology breakout group Tuesday)
+! Flows: Causal, directional relationship between two activities. Flow and exchange are synonyms.
+(this definition was provided by terminology breakout group Tuesday)
+! Flow-properties: Properties of flows. This includes balanceable properties (a property for which the
+sum for all input flows must equal the sum for all output flows, e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation)). Other flow- properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while other may vary and therefore needs to be recorded with the specific datapoint.
+! Time: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
+! Location: Point, line or face (see presentation of Chris Mutel Wednesday on defining GLO and ROW)
+! Macro-economic scenario (ecoinvent terminology) is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that says e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. If you want to store the results, raw data always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
+
   * Maintain concordance tables
-  * Allowing conflicting data sources
-  * Allow public data editing (low requirements)
 ===== Outline missing parts of the database system =====
   * Estimating missing data
   * Working with data
