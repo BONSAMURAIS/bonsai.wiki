@@ -1,4 +1,4 @@
-====== Communicating decisions to involved developers ======
+====== Communicating decisions to developer community ======
 
 ===== Deadlines =====
 
