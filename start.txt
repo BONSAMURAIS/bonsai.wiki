@@ -7,7 +7,7 @@
 ===== License =====
 
 Fully open license CC-BY
-===== Community =====
+===== Involved developers =====
 
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
