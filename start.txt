@@ -45,6 +45,7 @@ sum for all input flows must equal the sum for all output flows, e.g. dry mass, 
   * Working with data
   * Automatic disaggregation
   * Mis-balances
+  * Allow public data editing (low requirements)
 
 
 ==Core Issues & Overall Design for Bonsai==
