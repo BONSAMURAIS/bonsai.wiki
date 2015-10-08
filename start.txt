@@ -26,7 +26,7 @@ Future contacts:
   * Open Knowledge Foundation (OKFN) working group on economics: http://openeconomics.net/about/
   * ICT for sustainability 2015 (ICT4S) 
   * EnviroInfo2015 conference
-===== Links to existing software code and data =====
+===== 4. Links to existing software code and data =====
 ==== Existing softwares ====
   * Allowing conflicting data sources
   * Storing RDF data
