@@ -1,4 +1,4 @@
-===== 1. Deadlines =====
+===== Deadlines =====
 
   * Coming months: prototype database
   * Within the next year : beta-version publicly available
