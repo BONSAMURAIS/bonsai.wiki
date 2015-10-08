@@ -1,9 +1,6 @@
 ====== Communicating decisions ======
 
-===== 1. Deadlines =====
 
-  * Coming months: prototype database
-  * Within the next year : beta-version publicly available
 ===== 2. License =====
 
 Long-term fully open, traceable database: Fully open license CC-BY
