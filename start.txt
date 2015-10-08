@@ -42,7 +42,6 @@ https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
   -   Supply and Use Tables
   * Supply and Use Tables used for exiobase v.3
   * WIOD
-  * SUTs
 
 ===== Outline missing parts of the database system =====
   * Estimating missing data
