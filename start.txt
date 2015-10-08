@@ -1,6 +1,6 @@
 ====== Communicating decisions ======
 
-===== Deadlines =====
+===== 1. Deadlines =====
 
   * Coming months: prototype database
   * Within the next year : beta-version publicly available
