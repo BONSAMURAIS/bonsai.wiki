@@ -9,7 +9,7 @@
 Long-term fully open, traceable database: Fully open license CC-BY
 
 To show the full quality potential of BONSAI we may have to accept to work in parallel with data that are more restrictive but still open for non-commercial use (e.g. EXIOBASE), in order to have access to a larger pool of data in the short term. Can be stored in same database, and filtered out for the specific calculations.
-===== Community =====
+===== 3. Community =====
 
 Today:
   * Ben Zhu from TU Delft
