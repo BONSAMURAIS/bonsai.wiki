@@ -1,3 +1,11 @@
+==== Existing softwares ====
+  * Allowing conflicting data sources
+  * Storing RDF data
+http://www.cambridgesemantics.com/semantic-university/sparql-by-example
+http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia
+https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
+
+
 ==== Existing data ====
 1. Data storage
   * RDF/SPARQL
