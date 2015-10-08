@@ -33,6 +33,10 @@ http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia
 https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
 
 ==== Existing data ====
+  - Data storage
+RDF/SPARQL
+Features to use: https://en.wikipedia.org/wiki/Named_graph, https://jena.apache.org/documentation/query/property_paths.html
+Tools for format conversions: http://librdf.org/raptor/rapper.html
   -   Ontology
      *  Build on existing data structures such as ecoSpold, ILCD (http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/)
      *  Translate XML schemas to RDF/OWL via XSLT (https://github.com/cbdavis/ILCD-to-RDF )
