@@ -7,7 +7,7 @@
 ===== License =====
 
 Fully open license CC-BY
-===== Involved developers =====
+===== Community =====
 
 Today:
   * Ben Zhu from TU Delft
