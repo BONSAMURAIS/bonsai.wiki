@@ -13,9 +13,11 @@ To learn how to make SPARQL queries on RDF stores:
 
 ===== Existing data =====
 
-
 1. Data storage
-  * RDF/SPARQL
+
+  * The core database will be an RDF store containing supply-use data, defined as a flow-by-activity matrix for the balancable properties of flows between activities, specified by location, time and macro-economic scenario (the latter only relevant for forecasted data).
+  * Each datapoint will be an amount with unit and uncertainty.
+  * Units types and unit conversions will be defined, with particular attention to currency conversions that not only changes over time, but can also be found in both actual, inflation-corrected and purchase power corrected forms as well as different valuations (basic, producers', purchasers').
   * Features to use: https://en.wikipedia.org/wiki/Named_graph, https://jena.apache.org/documentation/query/property_paths.html
   * [[http://librdf.org/raptor/rapper.html|Example]] of tools for format conversions: 
 2. Ontology
