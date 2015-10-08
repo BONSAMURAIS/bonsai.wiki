@@ -1,6 +1,7 @@
 ===== Community =====
 
 Currently involved developers:
+  * Radek Lonka from Norwegian University of Science and Technology, Trondheim
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
   * Chris Davis from University of Groningen
