@@ -6,6 +6,7 @@ Currently involved developers:
   * Chris Davis from University of Groningen
   * Chris Mutel from PSI/Brightway
   * Konstantin Stadler from NTNU
+  * Richard Wood from NTNU
   * Marie de Saxce from 2.-0 LCA consultants
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
