@@ -6,7 +6,7 @@
   * Within the next year : beta-version publicly available
 ===== License =====
 
-Fully open license CC-BY
+Long-term fully open, traceable database: Fully open license CC-BY
 ===== Community =====
 
 Today:
