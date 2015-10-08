@@ -1,12 +1,12 @@
-[[Community]]
+[[**Community**]]
 
-[[Licensing conditions]]
-
-
-[[Deadlines]]
+[[**Licensing conditions**]]
 
 
-[[Existing data and code]]
+[[**Deadlines**]]
 
 
-[[Missing parts of database system]]
+[[**Existing data and code**]]
+
+
+[[**Missing parts of database system**]]
