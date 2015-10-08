@@ -1,10 +1,8 @@
 
 [[https://bonsai.uno/|BONSAI]]
 
-
-
-
-This wiki is used to communicate decisions and development issues to the involved developer community. It also provides descriptions and links to relevant existing software code and data and outline the missing parts of the database system.
+  * This wiki is used to communicate decisions and development issues to the involved developer community. 
+  * It also provides descriptions and links to relevant existing software code and data and outline the missing parts of the database system.
 
 
 
