@@ -1,11 +1,13 @@
-Missing parts of the database system
+===== Missing parts of the database system =====
+  * Estimating missing data
+  * Working with data
+  * Automatic disaggregation
+  * Mis-balances
+  * Allow public data editing (low requirements)
 
-    Estimating missing data
-    Working with data
-    Automatic disaggregation
-    Mis-balances
-    Allow public data editing (low requirements)
 
-Core Issues & Overall Design for Bonsai
+==Core Issues & Overall Design for Bonsai==
+{{:proof-of-concept.png?200|}}
 
-Web interface
+
+== Web interface ==
