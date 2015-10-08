@@ -1,6 +1,7 @@
 ====== Community ======
 
-===== [[start|Licensing conditions]] =====
+====== Licensing conditions ======
+
 
 ===== [[start|Deadlines]] =====
 
