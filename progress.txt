@@ -1,5 +1,6 @@
 ====== Existing softwares ======
 
+
   * Allowing conflicting data sources
   * Storing RDF data
 http://www.cambridgesemantics.com/semantic-university/sparql-by-example
