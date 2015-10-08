@@ -1,3 +1,5 @@
+The expert activists defined the scope of the data and algorithms to be stored and handled by BONSAI. 
+
 ===== Community =====
 
 Currently involved developers:
