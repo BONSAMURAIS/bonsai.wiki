@@ -1,10 +1,8 @@
 
 
-===== Existing data =====
+====== Data storage ======
 
-1. Data storage
-
-  * The core database will be an RDF store containing supply-use data, defined as a flow-by-activity matrix for the balancable properties of flows between activities, specified by location, time and macro-economic scenario (the latter only relevant for forecasted data).
+  * The core database will be an RDF store containing supply-use data [[http://www.wiod.org/new_site/database/int_suts.htm|SUTs for WIOD]], defined as a flow-by-activity matrix for the balancable properties of flows between activities, specified by location, time and macro-economic scenario (the latter only relevant for forecasted data).
   * Each datapoint will be an amount with unit and uncertainty.
   * Units types and unit conversions will be defined, with particular attention to currency conversions that not only changes over time, but can also be found in both actual, inflation-corrected and purchase power corrected forms as well as different valuations (basic, producers', purchasers').
   * Further non-balancable flow-properties and metadata can also be stored with the supply-use data.
@@ -13,17 +11,8 @@
   * From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the "product footprints", which will be stored as csv files: [[http://librdf.org/raptor/rapper.html|example of tools for format conversions]].
   * Features to use: https://en.wikipedia.org/wiki/Named_graph, https://jena.apache.org/documentation/query/property_paths.html
  
-2. Ontology
-     *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
-     *  Translate XML schemas to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
-     *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
-     *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]] , [[http://www.w3.org/TR/prov-overview/|PROV]] , [[http://www.w3.org/TR/void/|VoID]] , SKOS can be used for things that are subsets, related, etc.
+===== Data addition =====
 
-3. Supply and Use Tables
-  * Supply and Use Tables used for exiobase v.3
-  * [[http://www.wiod.org/new_site/database/int_suts.htm|SUTs for WIOD]]
-
-4. Data addition
   * The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data. 
   * The requirements on data will be kept as low as possible to stimulate data supply.
   * Quality of the data will instead be scored and reviewed subsequently. 
