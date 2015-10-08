@@ -1,4 +1,5 @@
 ===== Deadlines =====
 
-  * Coming months: prototype database
-  * Within the next year : beta-version publicly available
+  * Within the coming month a prototype database will be set up, incl. I/O format and field naming conventions, to allow experimenting with the different features described above.
+
+  * We aim at making a beta-version publicly available within the next year.
