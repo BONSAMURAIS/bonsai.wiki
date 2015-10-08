@@ -1,5 +1,5 @@
-Community
-Licensing conditions
-Deadlines
-Communications
-Progress
+[[start|Community]]
+[[start|Licensing conditions]]
+[[start|Deadlines]]
+[[start|Communications]]
+[[start|Progress]]
