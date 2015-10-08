@@ -22,7 +22,7 @@ https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
   * WIOD http://www.wiod.org/new_site/database/int_suts.htm
 
 
-===== Outline missing parts of the database system =====
+===== Missing parts of the database system =====
   * Estimating missing data
   * Working with data
   * Automatic disaggregation
