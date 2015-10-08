@@ -59,5 +59,7 @@ https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
 
 ==Core Issues & Overall Design for Bonsai==
 {{:bonsaioverallconceptdesign.jpg?200|}}
+{{:proof-of-concept.png?200|}}
+
 
 == Web interface ==
