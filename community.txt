@@ -1,6 +1,6 @@
 ===== Community =====
 
-Today:
+Currently involved developers:
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
   * Chris Davis from University of Groningen
@@ -9,7 +9,7 @@ Today:
   * Marie de Saxce from 2.-0 LCA consultants
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
-Future contacts:
+Contact points:
   * [[http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform|Open Supply Chain data]]
   * [[https://rd-alliance.org/|Research data Alliance]] with a Bird of Feather meeting.
   * [[http://openeconomics.net/about/|Open Knowledge Foundation (OKFN) working group on economics]]
