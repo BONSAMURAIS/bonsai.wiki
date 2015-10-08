@@ -21,7 +21,7 @@ Today:
 Future contacts:
   * Open Supply Chain data: http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform/
   * Research data Alliance: https://rd-alliance.org/ with a Bird of Feather meeting.
-  * OKFN Open Knowledge Foundation working group on economics: http://openeconomics.net/about/
+  * Open Knowledge Foundation (OKFN) working group on economics: http://openeconomics.net/about/
   * ICT for sustainability 2015 (ICT4S) 
   * EnviroInfo2015 conference
 ===== Links to existing software code and data =====
