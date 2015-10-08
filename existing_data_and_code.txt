@@ -39,15 +39,3 @@ To learn how to make SPARQL queries on RDF stores:
     SPARQL by example by Cambridge Semantics
     Using SPARQL with Enipedia
     SPARQL Queries for Statistics
-
-Missing parts of the database system
-
-    Estimating missing data
-    Working with data
-    Automatic disaggregation
-    Mis-balances
-    Allow public data editing (low requirements)
-
-Core Issues & Overall Design for Bonsai
-
-Web interface
