@@ -3,13 +3,6 @@
 
 
 ===== 4. Links to existing software code and data =====
-==== Existing softwares ====
-  * Allowing conflicting data sources
-  * Storing RDF data
-http://www.cambridgesemantics.com/semantic-university/sparql-by-example
-http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia
-https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
-
 
 
 ===== 5. Outline missing parts of the database system =====
