@@ -45,7 +45,7 @@ Tools for format conversions: http://librdf.org/raptor/rapper.html
 
   -   Supply and Use Tables
   * Supply and Use Tables used for exiobase v.3
-  * WIOD
+  * WIOD http://www.wiod.org/new_site/database/int_suts.htm
 
 ===== Outline missing parts of the database system =====
   * Estimating missing data
