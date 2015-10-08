@@ -26,16 +26,13 @@
   *     Different options for software-assisted matching of data entries to the existing classifications were suggested for further investigation, both to classify data input and for querying the database using natural language free-text search.
   *     The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
   *     Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
-
 Procedure to create common ontology:
+     *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
+     *  Translate XML schemas to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
+     *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
+     *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]] , [[http://www.w3.org/TR/prov-overview/|PROV]] , [[http://www.w3.org/TR/void/|VoID]] , SKOS can be used for things that are subsets, related, etc.
 
-  *     Build on existing data structures such as ecoSpold, ILCD Minimal ontology pattern for LCA
-  *     Translate XML schemas to RDF/OWL via XSLT conversion of ILCD to RDF
-  *     Add-ons to “minimal ontology pattern”: GeoSPARQL, OWL Time, QUDT, etc.
-  *     Examples for how data is generated where did it come from, how was it processed, etc.: Dublin Core , PROV , VoID , SKOS can be used for things that are subsets, related, etc.
-
-To learn how to make SPARQL queries on RDF stores:
-
-    SPARQL by example by Cambridge Semantics
-    Using SPARQL with Enipedia
-    SPARQL Queries for Statistics
+To learn how to make SPARQL queries on RDF stores: 
+  * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
+  * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
+  * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
