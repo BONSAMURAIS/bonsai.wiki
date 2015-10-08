@@ -1,18 +1,17 @@
-The expert activists defined the scope of the data and algorithms to be stored and handled by BONSAI. 
-
 ===== Community =====
 
-Currently involved developers:
-  * Radek Lonka from Norwegian University of Science and Technology, Trondheim
+The expert activists defined the scope of the data and algorithms to be stored and handled by BONSAI:
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
   * Chris Davis from University of Groningen
   * Chris Mutel from PSI/Brightway
   * Konstantin Stadler from NTNU
-  * Richard Wood from NTNU
   * Marie de Saxce from 2.-0 LCA consultants
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
+The other involved developers are:
+  * Radek Lonka from Norwegian University of Science and Technology, Trondheim
+  * Richard Wood from NTNU
 Contact points:
   * [[http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform|Open Supply Chain data]]
   * [[https://rd-alliance.org/|Research data Alliance]] with a Bird of Feather meeting.
