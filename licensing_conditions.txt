@@ -1,5 +1,5 @@
 ===== License =====
 
-Long-term fully open, traceable database: Fully open license CC-BY
+The data needs to be provided with a fully open license (CC-BY) that allows also commercial use. 
 
-To show the full quality potential of BONSAI we may have to accept to work in parallel with data that are more restrictive but still open for non-commercial use (e.g. EXIOBASE), in order to have access to a larger pool of data in the short term. Can be stored in same database, and filtered out for the specific calculations.
+To show the full quality potential of BONSAI it may be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE). Such data can be stored in same database, and filtered out for the specific calculations.
