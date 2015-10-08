@@ -9,6 +9,7 @@
 Fully open license CC-BY
 ===== Involved developers =====
 
+Today:
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
   * Chris Davis from University of Groningen
@@ -17,6 +18,13 @@ Fully open license CC-BY
   * Marie de Saxce from 2.-0 LCA consultants
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
+Future contacts:
+  * Open Supply Chain data: http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-
+  * develop-open-supply-chain-platform/
+  * Research data Alliance: https://rd-alliance.org/ with a Bird of Feather meeting.
+  * OKFN (Open Knowledge Foundation) working group on economics: http://openeconomics.net/about/
+  * ICT for sustainability 2015 (ICT4S) 
+  * EnviroInfo2015 conference
 ===== Links to existing software code and data =====
 ==== Existing softwares ====
   * Allowing conflicting data sources
