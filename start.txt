@@ -4,7 +4,7 @@
 
   * Coming months: prototype database
   * Within the next year : beta-version publicly available
-===== License =====
+===== 2. License =====
 
 Long-term fully open, traceable database: Fully open license CC-BY
 
