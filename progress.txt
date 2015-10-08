@@ -4,9 +4,11 @@
 
   * Allowing conflicting data sources
   * Storing RDF data
-http://www.cambridgesemantics.com/semantic-university/sparql-by-example
-http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia
-https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics
+
+To learn how to make SPARQL queries on RDF stores: 
+  * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
+  * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
+  * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
 
 
 ===== Existing data =====
