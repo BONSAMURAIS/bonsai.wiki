@@ -35,6 +35,7 @@ Procedure to create [[common ontology]]:
      *  Translate XML schemas to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
      *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
      *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
+     * Enter a piece of text and try to find the industrial classification that matches the queries. Facilitates semi automatic matching when no correspondence table is present [[http://enipedia.tudelft.nl/ISDATAsearch.html |Example search engine]]
 
 To learn how to make SPARQL queries on RDF stores: 
   * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
