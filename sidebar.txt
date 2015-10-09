@@ -6,8 +6,6 @@
 
 [[Data storage]]
 
-[[Data storage]]
-
 [[Data addition]]
 
 [[Data integration]]
