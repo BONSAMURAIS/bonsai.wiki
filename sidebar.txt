@@ -2,18 +2,16 @@
 
 [[Licensing conditions]]
 
-
 [[Deadlines]]
-
 
 [[Existing data and code]]
 
 [[Data storage]]
+
 [[Data addition]]
+
 [[Data integration]]
 
-
 [[Missing parts of database system]]
-
 
 [[FAQ]]
