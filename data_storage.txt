@@ -6,5 +6,12 @@
   *     Further non-balancable flow-properties and metadata can also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met.
   *     A separate flow-by-flow matrix will store information on complementarity and substitutability between products.
   *     Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data.
-  *     From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the “product footprints”, which will be stored as csv files: [[http://librdf.org/raptor/rapper.html|example of tools for format conversions]]. The format does not really matter, we just need a mapping for format conversions. All formats are text based.
+  *     From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the “product footprints”, which will be stored as csv files: 
+
+===== Existing code =====
+
+  * [[http://librdf.org/raptor/rapper.html|example of tools for format conversions]]. The format does not really matter, we just need a mapping for format conversions. All formats are text based.
   * For now, we are using a box account (for up to 100GB)
+
+===== Missing parts =====
+
