@@ -26,6 +26,7 @@ To learn how to make SPARQL queries on RDF stores:
 
 Implement tool for handling geographical location; Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
 
+Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio. (part of beta, use existing tools)), visualize the meaning of negative flows in an intuitive way (part of beta)
 ===== Missing parts =====
 
 Search engine where people can obtain answers to simple queries like the "What is best: A match or a lighter?"
