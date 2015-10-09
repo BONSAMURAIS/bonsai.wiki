@@ -10,8 +10,6 @@
   * [[Data addition]]
   * [[Data integration]]
 
-[[Missing parts of database system]]
-
 [[Working Groups]]
 
   * [[Big Data Harvesting]]
