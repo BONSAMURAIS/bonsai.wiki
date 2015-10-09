@@ -4,8 +4,6 @@
 
 [[Deadlines]]
 
-[[Existing data and code]]
-
 [[Data storage]]
 
 [[Data addition]]
