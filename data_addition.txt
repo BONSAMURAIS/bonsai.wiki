@@ -1,0 +1,13 @@
+====== Data addition ======
+
+
+  *     The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data.
+  *     The requirements on data will be kept as low as possible to stimulate data supply.
+  *     Quality of the data will instead be scored and reviewed subsequently.
+  *     Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
+  *     Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
+  *     Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
+Register multiple conflicting values for one data point with version control, any data could be mapped to a root classification (the user then defines filters, we can also define an algorithm to reach a preferred ideal version)
+The Wikidata project has an interesting way of dealing with this - "facts" are represented as claims with a "preferred" fact being shown on Wikipedia. For data, this isn't completely about revision control - not about having a final version and then going back to previous versions, but more like having branches, multiple values from different sources.  What matters is filtering - how to pick the "preferred" data and be able to retrieve the other data for comparison. Ideas on how to do RDF with version control:
+[[http://answers.semanticweb.com/questions/453/how-to-implement-semantic-data-versioning|how to implemeent semantic data versioning]], [[https://www.repository.cam.ac.uk/bitstream/handle/1810/223838/ieee-lensfield.pdf;jsessionid=D06756A6053D2422EEE4EDD9D1B23CFF?sequence=1|semantic publication for vernacular e-science]], [[http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.156.6980|version control for RDF triple stores]], [[https://stackoverflow.com/questions/2116582/triplestore-with-revisions|triplestore with revisions]] and [[https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed|version control strategies]].
+
