@@ -1,0 +1,17 @@
+[[Big Data Harvesting]]
+
+[[Data provider harvesting]]
+
+[[Global Impact Assessment]]
+
+[[Uncertainty]]
+
+[[Validation]]
+
+[[Data review]]
+
+[[Product System Algorithms]]
+
+[[Data access]]
+
+[[User Community group]]
