@@ -7,7 +7,6 @@
   *     A separate flow-by-flow matrix will store information on complementarity and substitutability between products.
   *     Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data.
   *     From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the “product footprints”, which will be stored as csv files: [[http://librdf.org/raptor/rapper.html|example of tools for format conversions]]. The format does not really matter, we just need a mapping for format conversions. All formats are text based.
-  *     Features to use: https://en.wikipedia.org/wiki/Named_graph, https://jena.apache.org/documentation/query/property_paths.html
   * For now, we are using a box account (for up to 100GB)
 
 ====== Data addition ======
