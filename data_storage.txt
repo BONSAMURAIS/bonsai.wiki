@@ -11,7 +11,7 @@
 
 ===== Existing code =====
 
-  * [[http://librdf.org/raptor/rapper.html|example of tools for format conversions]]. The format does not really matter, we just need a mapping for format conversions. All formats are text based.
+  * The format does not really matter, we just need a mapping for format conversions. All formats are text based.[[http://librdf.org/raptor/rapper.html|example of tools for format conversions]]. 
   * For now, we are using a box account (for up to 100GB)
 
 ===== Missing parts =====
