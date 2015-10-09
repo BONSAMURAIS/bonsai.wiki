@@ -26,5 +26,4 @@ To learn how to make SPARQL queries on RDF stores:
 
 ===== Missing parts =====
 
-Option to edit data
-Users should be allowed to upload new data and these will be integrated in calculations if they fulfill our validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
+Search engine where people can obtain answers to simple queries like the "What is best: A match or a lighter?"
