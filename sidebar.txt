@@ -4,11 +4,11 @@
 
 [[Deadlines]]
 
-[[Data storage]]
+[[Core database]]
 
-[[Data addition]]
-
-[[Data integration]]
+  * [[Data storage]]
+  * [[Data addition]]
+  * [[Data integration]]
 
 [[Missing parts of database system]]
 
