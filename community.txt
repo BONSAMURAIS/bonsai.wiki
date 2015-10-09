@@ -20,5 +20,7 @@ Contact points:
   * [[http://openeconomics.net/about/|Open Knowledge Foundation (OKFN) working group on economics]]
   * ICT for sustainability 2015 (ICT4S) 
   * EnviroInfo2015 conference
+  * Computable General Equilibrium modellers
+  * Inetgrated Assessment Models modellers: MARKAL, IMAGE...
 
 Join the [[https://www.linkedin.com/company/bonsai-data|Linkedin group]] for more information:
