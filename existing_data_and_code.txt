@@ -10,24 +10,3 @@
   * For now, we are using a box account (for up to 100GB)
 
 
-====== Data integration ======
-
-
-  *     The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables that can translate between the different naming and classifications of activities and flows.
-  *     Different options for software-assisted matching of data entries to the existing classifications were suggested for further investigation, both to classify data input and for querying the database using natural language free-text search.
-  *     The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
-  *     Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
-Procedure to create [[common ontology]]:
-     *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
-     *  Translate XML schemas to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
-     *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
-     *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
-     * Enter a piece of text and try to find the industrial classification that matches the queries. Facilitates semi automatic matching when no correspondence table exists, see example with [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
-     * To translate  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
-     * To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
-
-To learn how to make SPARQL queries on RDF stores: 
-  * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
-  * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
-  * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
-  * The speed could be a limitation but there is a possibility to reduce the file size.
