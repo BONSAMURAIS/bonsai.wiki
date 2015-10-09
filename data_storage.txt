@@ -9,7 +9,7 @@
   *     Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data.
   *     From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the “product footprints”, which will be stored as csv files: 
 
-===== Existing code =====
+===== Existing parts =====
 
   * The format does not really matter, we just need a mapping for format conversions. All formats are text based.[[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. 
   * For now, we are using a box account (for up to 100GB)
