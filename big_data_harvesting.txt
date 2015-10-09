@@ -1,0 +1,8 @@
+====== Big data harvesting ======
+
+Different levels of harvesting
+1) Scraping of bulk data sources
+2) Text mining of specific data sources, corp. sustainability reports
+3) 100% Manual digging and parsing of data: gaming approach
+Potential to assign tasks to MSc students, group work, classroom projects
+One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
