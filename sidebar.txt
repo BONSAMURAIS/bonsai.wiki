@@ -12,7 +12,7 @@
 
 [[Missing parts of database system]]
 
-Working Groups
+[[Working Groups]]
 
   * [[Big Data Harvesting]]
   * [[Data provider harvesting]]
