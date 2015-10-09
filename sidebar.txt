@@ -14,22 +14,22 @@
 
 [[Working Groups]]
 
-[[Big Data Harvesting]]
+         [[Big Data Harvesting]]
 
-[[Data provider harvesting]]
+         [[Data provider harvesting]]
 
-[[Global Impact Assessment]]
+         [[Global Impact Assessment]]
 
-[[Uncertainty]]
+         [[Uncertainty]]
 
-[[Validation]]
+         [[Validation]]
 
-[[Data review]]
+         [[Data review]]
 
-[[Product System Algorithms]]
+         [[Product System Algorithms]]
 
-[[Data access]]
+         [[Data access]]
 
-[[User Community group]]
+         [[User Community group]]
 
 [[FAQ]]
