@@ -37,7 +37,7 @@ Procedure to create [[common ontology]]:
      *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
      * Enter a piece of text and try to find the industrial classification that matches the queries. Facilitates semi automatic matching when no correspondence table exists, see example with [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
      * To translate  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
-     * To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|Elastic search]] 
+     * To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
 
 To learn how to make SPARQL queries on RDF stores: 
   * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
