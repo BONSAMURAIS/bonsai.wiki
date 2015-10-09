@@ -25,3 +25,6 @@ To learn how to make SPARQL queries on RDF stores:
   * The speed could be a limitation but there is a possibility to reduce the file size.
 
 ===== Missing parts =====
+
+Option to edit data
+Users should be allowed to upload new data and these will be integrated in calculations if they fulfill our validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
