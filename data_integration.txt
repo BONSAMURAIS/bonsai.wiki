@@ -22,7 +22,7 @@ To learn how to make SPARQL queries on RDF stores:
   * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
   * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
   * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
-  * The speed could be a limitation but there is a possibility to reduce the file size.
+  * The speed could be a limitation but there are possibilities to reduce the file size.
 
 Implement tool for handling geographical location; Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
 
