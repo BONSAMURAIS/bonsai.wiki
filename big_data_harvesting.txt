@@ -6,3 +6,5 @@ Different levels of harvesting
   * 100% Manual digging and parsing of data: gaming approach
 Potential to assign tasks to Master students, group work, classroom projects
 One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
+
+Harvesting data on process description from existing literature. The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
