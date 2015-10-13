@@ -15,6 +15,6 @@ Three options:
   - Discard additional information
 
 For the beta version:
-  * some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
+  * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
   * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
   * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
