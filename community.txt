@@ -19,7 +19,7 @@ Contact points:
   * Join the [[https://rd-alliance.org/|Research data Alliance]] next year with a Bird of Feather meeting
   * Join the [[http://openeconomics.net/about/|Open Knowledge Foundation (OKFN) working group on economics]]
   * Report on the ICT for sustainability 2015 (ICT4S) (see interesting talk by Townsend on a [[http://digitaltaxonomy.com/|digital taxonomy for sustainability]])
-  * EnviroInfo2015 conference
+  * Report on the EnviroInfo2015 conference
   * Computable General Equilibrium modellers
   * Integrated Assessment Models modellers: MARKAL, IMAGE...
 
