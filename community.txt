@@ -14,6 +14,7 @@ The other involved developers are:
   * Richard Wood from NTNU
   * João Rodrigues, Leiden University
   * Tomas Navarrete, Luxembourg Institute of Science & Technology 
+  * Andreas Ciroth, Open LCA
 Contact points:
   * Join one of the [[http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform|Open Supply Chain data]] working groups
   * Join the [[https://rd-alliance.org/|Research data Alliance]] next year with a Bird of Feather meeting
