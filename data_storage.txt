@@ -13,7 +13,8 @@
 
   * The format does not really matter, we just need a mapping for format conversions. All formats are text based.[[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. 
   * For now, we are using a box account (for up to 100GB)
-  * Using R, Chris Davis converted the WIOD file to RDF and placed a Fuseki server (http://jena.apache.org/documentation/serving_data/ ) in front, and showed how this allowed queries to be made on the RDF database. 
+  * Using R, Chris Davis converted the WIOD file to RDF and placed a Fuseki server (http://jena.apache.org/documentation/serving_data/ ) in front, and showed how this allowed queries to be made on the RDF database.
+  * [[http://www.wiod.org/new_site/database/int_suts.htm|SUTs for WIOD]] 
 
 ===== Missing parts =====
 
