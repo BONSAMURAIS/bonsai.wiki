@@ -8,7 +8,8 @@
   * That helps the data provider as well, as it provides feedback on the readability of data.
   * Bonsai should provide data templates and sample datasets to set a standard.
   * Assist with matching of classifications.
-  * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this. 
+  * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this.
+  * Follow the limitation of ecoinvent that only accepts datasets that cover a time period of minimum 1 year.
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
   - Just store additional data without user refinement), 
