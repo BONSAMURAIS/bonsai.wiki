@@ -8,7 +8,7 @@ The necessary identifiers for data (beyond system model and versioning) were ill
   * **Location**: Point, line or face (see presentation of Chris Mutel Wednesday on defining GLO and ROW)
   * **Macro-economic scenario**: Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. (ecoinvent terminology) is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that says e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. If you want to store the results, raw data always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
   * **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint
-  * **Property**:Attributes/characteristics of activities or flows
+  * **Property**: Attributes/characteristics of activities or flows
   * **Raw data**: Non-raw data are defined by their explicit traceability - From what other data was this data calculated? If you cut the explicit connection then it becomes raw data again.
   * **Stock**: A specific property/attribute of an activity
   * **Time**: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
