@@ -10,9 +10,9 @@
   * Assist with matching of classifications.
   * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this. 
 Three options: 
-  - take extra data, user provides label (suggestions are provided from drop-down), 
-  - just store additional data without user refinement), 
-  - discard additional info
+  - Take extra data, user provides label (suggestions are provided from drop-down), 
+  - Just store additional data without user refinement), 
+  - Discard additional info
 
 For the beta version:
   * some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
