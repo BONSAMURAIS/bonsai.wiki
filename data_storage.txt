@@ -18,3 +18,6 @@
 
 ===== Missing parts =====
 
+We might need to think about database size. Exiobase is already a GB in size.
+Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a diff of the data?
+Basically have something that can record the changes that have been done without having to store a wholde new copy in the database.
