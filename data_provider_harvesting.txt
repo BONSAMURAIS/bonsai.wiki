@@ -12,7 +12,7 @@
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
   - Just store additional data without user refinement), 
-  - Discard additional info
+  - Discard additional information
 
 For the beta version:
   * some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
