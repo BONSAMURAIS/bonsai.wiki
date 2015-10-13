@@ -7,10 +7,10 @@
   *     Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
 
 ===== Existing code =====
-
-LCA harmonization can be seen as: 
-  * part graph traversal: Is this one process represented as one or multiple connected processes in this other database? 
-  * and part text mining: Are these flows without standard identifiers nearly equivalent?
+Working with graph databases:
+  * LCA harmonization can be seen as part graph traversal (Is this one process represented as one or multiple connected processes in this other database?) and part text mining (Are these flows without standard identifiers nearly equivalent?)
+  * Matching graphs across different levels of aggregation (industry flows to process data)
+  * See [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] project for an example of RDF database development.
 
 Procedure to create [[common ontology]]:
      *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
