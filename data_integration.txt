@@ -8,6 +8,9 @@
 
 ===== Existing code =====
 
+LCA harmonization can be seen as 
+  * part graph traversal: Is this one process represented as one or multiple connected processes in this other database? 
+  * and part text mining: Are these flows without standard identifiers nearly equivalent?.
 
 Procedure to create [[common ontology]]:
      *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
