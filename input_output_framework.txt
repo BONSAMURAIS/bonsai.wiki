@@ -8,7 +8,7 @@ Short-term options:
   * [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]] is free for academic (university or grant-funded) work at degree-granting institutions. All other uses require a data license before the results are shared.
 
 Long-term requirements:
-  * Collect tables ourselves for traceable link to national statistical agencies
+  * Traceable link to national statistical agencies
   * Establish networks of global open source data advocates, esp. detailed SUTs (long term): Overcome language barriers, input to scraper building
   * Systematic identification and filling of data gaps
   * Trade linking:  What is a meaningful linking mechanism? Attributional trade linking (UN Comtrade) can inform about market scopes (size of regional markets), then comes the identification of marginal suppliers. 
