@@ -9,7 +9,6 @@
 Working with graph databases:
   * LCA harmonization can be seen as part graph traversal (Is this one process represented as one or multiple connected processes in this other database?) and part text mining (Are these flows without standard identifiers nearly equivalent?)
   * Matching graphs across different levels of aggregation (industry flows to process data)
-  * See [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] project for an example of RDF database development.
   * Keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
   * Stop making names binding for markets, i.e. allow different products to be substitutable (or complementary) on the same market. Example: sofa in the couch market. This information can be stored in a product-by-product table ("Cross-elasticities table")
   * Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
@@ -24,6 +23,7 @@ Procedure to create [[common ontology]]:
      * Enter a piece of text and try to find the industrial classification that matches the queries. Facilitates semi automatic matching when no correspondence table exists, see example with [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
      * To translate  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
      * To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
+     * See [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] project for an example of RDF database development.
 
 To learn how to make SPARQL queries on RDF stores: 
   * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
