@@ -10,8 +10,6 @@
   * Assist with matching of classifications.
   * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this.
   * Follow the limitation of ecoinvent that only accepts datasets that cover a time period of minimum 1 year.
-  * [[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified.
-  * We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
@@ -22,3 +20,12 @@ For the beta version:
   * Some kind of xls parser should be there. Identify numbers, system location (six dimensions), and metadata, and display the parsed inforamtion to the user for additional corrections. For the beta version the work amount should be less than what is required for a master thesis.
   * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
   * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
+
+
+//How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?// 
+
+All balances do not have to be complete in order to get sensible reults: Thus allow data entry without editing (but with validation/plausibility check) and store mis-balances as a work item.
+  * If a user wants to make a change and see how that changes the overall results: This is not a standard BONSAI deliverable. Expert users can download BONSAI as a background database, and use that for experimentation. 
+  * Data added to Wikipedia is about general knowledge whereas data added to BONSAI needs to be integrated within an IO-framework; so there are more validation requirements.
+  * [[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified.
+  * We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
