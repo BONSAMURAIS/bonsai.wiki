@@ -12,6 +12,7 @@ Working with graph databases:
   * Matching graphs across different levels of aggregation (industry flows to process data)
   * See [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] project for an example of RDF database development.
   * Keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
+  * Stop making names binding for markets, i.e. allow different products to be substitutable (or complementary) on the same market. Example: sofa in the couch market. This information can be stored in a product-by-product table ("Cross-elasticities table")
 
 Procedure to create [[common ontology]]:
      *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
