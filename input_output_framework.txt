@@ -1,6 +1,6 @@
 ====== IO and SUT harvesting ======
 
-  * Choice of MRIO for beta testing: WIOD/EXIOBASE
+  * Choice of MRIO for beta testing WIOD/EXIOBASE: [[http://www.wiod.org/new_site/database/int_suts.htm|SUTs for WIOD]]. Konstantin will investigate if we can be allowed to use the SUTs behind EXIOBASE:  EXIOBASE MRSUTs are available from exiobase.eu with the same licencing as for the MRIO tables. However, if EXIOBASE can be included in the 'official' or beta BONSAI version needs to be clarified with the EXIOBASE consortium.
   * Policy aspect: First WG meeting next week
   * Traceable link to national statistical agencies
   * Establish networks of global open source data advocates, esp. detailed SUTs (long term): Overcome language barriers, input to scraper building
