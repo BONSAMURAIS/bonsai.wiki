@@ -28,6 +28,6 @@ All balances do not have to be complete in order to get sensible reults: Thus al
   * If a user wants to make a change and see how that changes the overall results: This is not a standard BONSAI deliverable. Expert users can download BONSAI as a background database, and use that for experimentation. 
   * Data added to Wikipedia is about general knowledge whereas data added to BONSAI needs to be integrated within an IO-framework; so there are more validation requirements.
 
-//What sort of provenance checks need to be done on publix edits?//
+//What sort of provenance checks need to be done on public edits?//
   * [[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified.
   * We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
