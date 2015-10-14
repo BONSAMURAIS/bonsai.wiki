@@ -10,6 +10,9 @@
   * Assist with matching of classifications.
   * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this.
   * Follow the limitation of ecoinvent that only accepts datasets that cover a time period of minimum 1 year.
+  * [[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified.
+  * We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
+
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
   - Just store additional data without user refinement), 
