@@ -6,7 +6,3 @@ There are two views on this - 1) standardizing on the terms that people use and 
 
 Main difference is the open data. The combination of completeness with detail will also be unique. Having nice low-barrier interfaces is required to stimulate data supply and increase usage. By the end of the week, the modular approach to software design was also mentioned as a unique feature enabled by the open data approach. 
 
-//If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?//
-
-Suggestion to map based on data for countries with more detailed data (look for presentation on the topic in the last IO-conf). The option for the beta-version can be to make a very simple back-calculation from WIOD - assuming no by-products exist. Research topic for the work plan (Konstantin interested in writing paper?).
-
