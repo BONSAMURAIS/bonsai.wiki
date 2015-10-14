@@ -9,6 +9,7 @@ Short-term options:
 
 Long-term requirements:
   * Traceable link to national statistical agencies
+  * Store license conditions with data to allow filtering by license type
   * Establish networks of global open source data advocates, esp. detailed SUTs (long term): Overcome language barriers, input to scraper building
   * Systematic identification and filling of data gaps
   * Trade linking:  What is a meaningful linking mechanism? Attributional trade linking (UN Comtrade) can inform about market scopes (size of regional markets), then comes the identification of marginal suppliers. 
