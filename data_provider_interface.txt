@@ -31,3 +31,10 @@ All balances do not have to be complete in order to get sensible reults: Thus al
 //What sort of provenance checks need to be done on public edits?//
   * [[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified.
   * We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
+
+//How to incentivize editing?  Can people get credit in a way that can benefit their career?//
+  * make a list of top contributors
+  * with company data when then want to promote their products
+  * relate to publications: add DOI that refers to your contribution
+  * relate to ResearchGate, Github etc. where you can publish your contributions
+  * GWAP (game with a purpose), making it something ordinary people would like to work on http://www.pnas.org/content/112/3/679.abstract
