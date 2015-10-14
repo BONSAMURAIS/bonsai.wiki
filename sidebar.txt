@@ -1,5 +1,7 @@
 [[Community]]
 
+[[Developer community]]
+
 [[Licensing conditions]]
 
 [[Deadlines]]
