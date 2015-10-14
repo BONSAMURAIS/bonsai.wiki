@@ -1,10 +1,10 @@
-====== IO and SUT harvesting ======
+====== IO and Supply and Use Tables (SUTs) harvesting ======
 
   * Policy aspect: First WG meeting next week
 
 Options:
   * [[http://www.wiod.org/new_site/database/int_suts.htm|WIOD SUTs]] available for commercial use.
-  * [[http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set|Exiobase MRSUTs]] available with the same licencing as for the MRIO tables. Konstantin will investigate if we can be allowed to use the SUTs behind EXIOBASE. However, if EXIOBASE can be included in the BONSAI version needs to be clarified with the EXIOBASE consortium.
+  * [[http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set|Exiobase Multi Regional SUTs]] available with the same licencing as for the MRIO tables. Konstantin will investigate if we can be allowed to use the SUTs behind EXIOBASE. However, if EXIOBASE can be included in the BONSAI version needs to be clarified with the EXIOBASE consortium.
   * The Eora MRIO is free for academic (university or grant-funded) work at degree-granting institutions. All other uses require a data license before the results are shared.
   * Collect tables ourselves
 
