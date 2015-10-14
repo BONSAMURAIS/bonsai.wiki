@@ -28,7 +28,9 @@ To learn how to make SPARQL queries on RDF stores:
   * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
   * The speed could be a limitation but there are possibilities to reduce the file size.
 
-Implement tool for handling geographical location; Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
+Implement tool for handling geographical location; Geographical location issues: How to define the Rest of the World? Global? or Europe without Switzerland?
+Chris Mutel made a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|"topology-journal.rst"]] for instructions and journal of what was done and why.
+Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
 
 Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio (part of beta, use existing tools). Visualize the meaning of negative flows in an intuitive way (part of beta).
 
