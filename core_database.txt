@@ -1,3 +1,11 @@
 
 ==Core Issues & Overall Design for Bonsai==
 {{:proof-of-concept.png?800|}}
+
+
+
+== Minimum features and algorithms in beta version ==
+  * Completely open CC-BY
+  * Search engine
+  * Possibility to upload new data
+  * No editing options at first
