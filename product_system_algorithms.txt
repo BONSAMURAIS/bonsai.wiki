@@ -20,3 +20,5 @@ All work on the RDF level:
   * Procedures for generating data for future macroeconomic scenarios
   * Conversion of SUT to IO table (csv file)
 
+===== Existing code =====
+Make explicit the currently applied procedures to identify missing data and correct errors (Konstantin and Stefano)
