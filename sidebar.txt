@@ -8,11 +8,9 @@
 
 [[Working Groups]]
 
-  * [[harvest_data|Harvest data]]
-  * [[ensure_data_quality|Ensure data quality]]
-  * [[Product System Algorithms]]
-  * [[Data access]]
-  * [[User Community group]]
+  * [[harvest_data|Harvest Data]]
+  * [[ensure_data_quality|Ensure Data Quality]]
+  * [[make_data_usable|Make Data Usable]]
 
 [[FAQ]]
 
