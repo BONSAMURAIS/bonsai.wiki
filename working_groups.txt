@@ -1,4 +1,4 @@
-We identified for each Working Group what pieces of data /software is available or missing.
+The rest of the work can be distributed in three action areas. More specifically, we identified for each Working Group what pieces of data /software is available or missing.
 
 [[Harvest data]]
 
