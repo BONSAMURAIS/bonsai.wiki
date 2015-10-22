@@ -1,5 +1,0 @@
-===== Deadlines =====
-
-  * Within the coming month a prototype database will be set up, including Input-Output format and field naming conventions, to allow experimenting with the different features described above.
-
-  * We aim at making a beta-version publicly available within the next year. The first public beta-version needs to demonstrate proof-of-concept of the key aspects that differentiate BONSAI from other similar databases. This includes the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final natural language footprint query interface and the transparency of the underlying data and routines. 
