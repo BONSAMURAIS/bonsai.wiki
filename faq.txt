@@ -1,3 +1,6 @@
+====== FAQ ======
+
+
 //What is the purpose of an ontology and do we need it?//
 
 There are two views on this - 1) standardizing on the terms that people use and 2) creating a data structure that meets the data retrieval use cases that people have (i.e. what are the linkages between different types of data that we want to make?)
