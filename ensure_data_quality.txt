@@ -3,3 +3,8 @@
 
   * Regionalization of Impact Assessment, temporal aspects of Impact Assessment, refer to dedicated Working Group
   * Allow for flexible system boundary between nature and culture
+
+====== Uncertainty ======
+
+  * EcoSpold uncertainty format. Refer to UNEP/SETAC working group for input. Andreas Ciroth
+  * How to include uncertainties in SUTs tables?
