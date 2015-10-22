@@ -9,9 +9,6 @@
 [[Working Groups]]
 
   * [[harvest_data|Harvest data]]
-  * [[Input/output framework]]
-  * [[Big Data Harvesting]]
-  * [[Data provider interface]]
   * [[Global Impact Assessment]]
   * [[Uncertainty]]
   * [[Validation]]
