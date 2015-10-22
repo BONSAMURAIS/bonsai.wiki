@@ -1,5 +1,22 @@
 ====== Input Output Framework ======
+* Policy aspect: First WG meeting next week
 
+Short-term options:
+  * [[http://www.wiod.org/new_site/database/int_suts.htm|WIOD SUTs]] available for commercial use.
+  * [[http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set|Exiobase Multi Regional SUTs]] available with the same licencing as for the MRIO tables. Konstantin will investigate if we can be allowed to use the SUTs behind EXIOBASE. However, if EXIOBASE can be included in the BONSAI version needs to be clarified with the EXIOBASE consortium.
+  * [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]] is free for academic (university or grant-funded) work at degree-granting institutions. All other uses require a data license before the results are shared.
+
+Long-term requirements:
+  * Traceable link to national statistical agencies
+  * Store license conditions with data to allow filtering by license type
+  * Establish networks of global open source data advocates, esp. detailed SUTs (long term): Overcome language barriers, input to scraper building
+  * Systematic identification and filling of data gaps
+  * Trade linking:  What is a meaningful linking mechanism? Attributional trade linking (UN Comtrade) can inform about market scopes (size of regional markets), then comes the identification of marginal suppliers. 
+  * Data sources to identify marginal suppliers: ecoinvent technology level, cross-elasticity information (products substitutability and complementarity): Scientifically credible approach to consequential modeling
+
+//If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?//
+
+Suggestion to map based on data for countries with more detailed data (look for presentation on the topic in the last IO-conf). The option for the beta-version can be to make a very simple back-calculation from WIOD - assuming no by-products exist. Research topic for the work plan (Konstantin interested in writing paper?).
 
 ====== Big Data Harvesting ======
 
