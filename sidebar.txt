@@ -19,7 +19,6 @@
   * [[Data access]]
   * [[User Community group]]
 
+[[FAQ]]
 
 [[Licensing conditions]]
-
-[[FAQ]]
