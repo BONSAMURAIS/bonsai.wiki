@@ -4,6 +4,3 @@ The board proposed: Use the 10 WG structure as basic structure of the Wiki, one 
   * [[Harvest data]]
   * [[Ensure data quality]]
   * [[Make data usable]]
-  * [[Product System Algorithms]]
-  * [[Data access]]
-  * [[User Community group]]
