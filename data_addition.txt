@@ -28,7 +28,10 @@ Users should be allowed to upload new data and these will be integrated in calcu
   * Assist with matching of classifications.
   * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this. Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info
 
-For the beta version:
+===== For Beta version =====
+
+  * Within the coming month a prototype database will be set up, including Input-Output format and field naming conventions, to allow experimenting with the different features described above.
+  * We aim at making a beta-version publicly available within the next year. The first public beta-version needs to demonstrate proof-of-concept of the key aspects that differentiate BONSAI from other similar databases. This includes the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final natural language footprint query interface and the transparency of the underlying data and routines. 
   * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
   * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
   * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
