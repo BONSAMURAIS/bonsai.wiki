@@ -1,9 +1,5 @@
 [[Developer community]]
 
-[[Licensing conditions]]
-
-[[Deadlines]]
-
 [[Core database]]
 
   * [[Data storage]]
@@ -22,5 +18,8 @@
   * [[Product System Algorithms]]
   * [[Data access]]
   * [[User Community group]]
+
+
+[[Licensing conditions]]
 
 [[FAQ]]
