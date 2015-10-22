@@ -23,3 +23,13 @@ All work on the RDF level:
 Existing code
 
 Make explicit the currently applied procedures to identify missing data and correct errors in SUTs (Konstantin and Stefano)
+
+====== Data access ======
+
+  * Download database, Application Programming Interface (part of beta)
+  * SPARQL interface (part of beta)
+  * Footprinting from free text search: match and lighter interface: Free text interface with query parser on pre-calculated footprints (part of beta)
+  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio (part of beta, use existing tools). Visualize the meaning of negative flows in an intuitive way (part of beta)
+  * Extract data from SUT, using graphical user interface with pre-defined queries (longer term) users only see the download link
+
+Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [[http://www.wolframalpha.com/participate/factsfigures.html|Wolfram Alpha]] (open for any additional data source).
