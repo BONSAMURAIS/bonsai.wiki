@@ -2,9 +2,6 @@ The board proposed: Use the 10 WG structure as basic structure of the Wiki, one 
 
 
   * [[Harvest data]]
-  * [[Input/output framework]]
-  * [[Big Data Harvesting]]
-  * [[Data provider interface]]
   * [[Ensure data quality]]
   * [[Global Impact Assessment]]
   * [[Uncertainty]]
