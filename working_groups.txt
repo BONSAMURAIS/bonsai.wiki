@@ -1,6 +1,20 @@
-The board proposed: Use the 10 WG structure as basic structure of the Wiki, one page for each, linked from front page. For each WG: What pieces of data /software is available or missing.
+We identified for each Working Group what pieces of data /software is available or missing.
 
+[[Harvest data]]
 
-  * [[Harvest data]]
-  * [[Ensure data quality]]
-  * [[Make data usable]]
+  * Input Output Framework
+  * Big Data harvesting
+  * Data Provider Interface
+
+[[Ensure data quality]]
+
+  * Global Impact Assessment
+  * Uncertainty
+  * Validation
+  * Data review
+
+[[Make data usable]]
+
+  * Product System Algorithms
+  * Data Access
+  * User Communities
