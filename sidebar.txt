@@ -9,10 +9,7 @@
 [[Working Groups]]
 
   * [[harvest_data|Harvest data]]
-  * [[Global Impact Assessment]]
-  * [[Uncertainty]]
-  * [[Validation]]
-  * [[Data review]]
+  * [[ensure_data_quality|Ensure data quality]]
   * [[Product System Algorithms]]
   * [[Data access]]
   * [[User Community group]]
