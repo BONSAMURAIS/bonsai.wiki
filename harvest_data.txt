@@ -20,5 +20,12 @@ Suggestion to map based on data for countries with more detailed data (look for 
 
 ====== Big Data Harvesting ======
 
+Different levels of harvesting
+  * Scraping of bulk data sources
+  * Text mining of specific data sources, corporate sustainability reports. Also, for understanding in amore structured way the raw text aready contained in LCA data.
+  * 100% Manual digging and parsing of data: gaming approach
+Potential to assign tasks to Master students, group work, classroom projects
+One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
 
+Harvesting data on process description from existing literature. The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
 ====== Data Provider Interface ======
