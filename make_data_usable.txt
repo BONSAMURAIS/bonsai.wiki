@@ -33,3 +33,9 @@ Make explicit the currently applied procedures to identify missing data and corr
   * Extract data from SUT, using graphical user interface with pre-defined queries (longer term) users only see the download link
 
 Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [[http://www.wolframalpha.com/participate/factsfigures.html|Wolfram Alpha]] (open for any additional data source).
+
+====== User community group ======
+
+  * The purpose of establish strong links to user communities, is that the more users, the stronger the interest in maintaining and improving the database (long term) 
+  * Address CGE modellers: cross-elasticities can be interesting, dynamic aspects, scenario vs. short-term perturbation
+  * Address detailed IAM modellers: MARKAL, IMAGE, ...
