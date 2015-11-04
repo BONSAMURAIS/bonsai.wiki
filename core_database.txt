@@ -1,17 +1,20 @@
 
-==Core Issues & Overall Design for Bonsai==
+====== Core Issues & Overall Design for Bonsai ======
+
 {{:proof-of-concept.png?800|}}
 
 
 
-== Minimum features and algorithms in beta version ==
+====== Minimum features and algorithms in beta version ======
+
   * Completely open CC-BY
   * Search engine
   * Possibility to upload new data
   * No editing options at first
 
 
-== Mapping of the data and tools available and the missing parts ==
+====== Mapping of the data and tools available and the missing parts ======
+
 
 Proposal from the BONSAI Board: To motivate community involvement, make a (graphical) mapping of what data and tools already exists, mirroring the 10 BONSAI working groups, and describe as detailed as possible the missing pieces of the puzzle. Use the wiki for this. Breakout group later this week will make a first outline.
   * Map stuff out (Graphviz at first -> wiki inputs that link to graph) 
