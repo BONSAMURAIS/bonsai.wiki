@@ -19,6 +19,9 @@ Long-term requirements:
 Suggestion to map based on data for countries with more detailed data (look for presentation on the topic in the last IO-conf). The option for the beta-version can be to make a very simple back-calculation from WIOD - assuming no by-products exist. Research topic for the work plan (Konstantin interested in writing paper?).
 
 ====== Big Data Harvesting ======
+Different data:
+  * [[https://ecoquery.ecoinvent.org/Account/LogOn?ReturnUrl=%2f|ecoinvent]]
+  * [[http://www.iea.org/statistics/|IEA|]]
 
 Different levels of harvesting
   * Scraping of bulk data sources
