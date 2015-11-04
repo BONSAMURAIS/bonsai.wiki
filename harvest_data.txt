@@ -35,6 +35,12 @@ Potential to assign tasks to Master students, group work, classroom projects
 One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
 
 Harvesting data on process description from existing literature. The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
+
+====== Interlinking process-based data to IO-tables ======
+
+Linking monetary to physical units, we are using an embedded hybrid approach since this is the only one that can ensure continuous improvement of the database
+
+
 ====== Data Provider Interface ======
 
 * Make it simple to add data to database. Facilitate uploading of incomplete or conflicting datasets. Use templates.
