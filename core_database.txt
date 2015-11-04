@@ -22,3 +22,4 @@ Proposal from the BONSAI Board: To motivate community involvement, make a (graph
   * Map stuff out (Graphviz at first -> wiki inputs that link to graph) 
   * See if we can put different people responsible for collecting each missing point
   * Identifying current limitations and biases in data and prioritising alleviating activities. Stefano could provide the list on hybrid tables (mass balance), Konstantin documented other issues on monetary tables (monetary balance). Can we have this as explicit and harmonized assumptions in BONSAI (lessons learned from exiobase)? Suggestion: differentiate assumptions depending on data types (currently general assumptions are applied to simplify data manipulation). General rule: The number of assumptions increases with the level of disaggregation you want to reach
+  * See [[LOD2|http://www.w3.org/2011/gld/wiki/images/9/98/LOD2-Linked-Open-Data-Lifecycle.jpg]] attempt at mapping the life cycle of linked data.
