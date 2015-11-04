@@ -21,7 +21,10 @@ Suggestion to map based on data for countries with more detailed data (look for 
 ====== Big Data Harvesting ======
 Different data:
   * [[https://ecoquery.ecoinvent.org/Account/LogOn?ReturnUrl=%2f|ecoinvent]]
-  * [[http://www.iea.org/statistics/|IEA|]]
+  * [[http://www.iea.org/statistics/|IEA]]
+  * Unit conversion factors: using property information to estimate from e.g. monetary to physical/energy layer)
+  * User data - public editing can start here
+  * User may submit "patch to existing data or data that needs to be reworked into the existing schema in order to be incorporated.
 
 Different levels of harvesting
   * Scraping of bulk data sources
