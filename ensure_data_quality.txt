@@ -18,6 +18,7 @@
   * Validation results need to be reported to provider and reviewers in a comprehensive and useful manner (Central, already part of beta version) 
   * Not fully validated datasets can be 'parked' for further review.
   * Derive new validation rules based on previous errors (long-term).
+  * Managing provenance and traceability of edits to large datasets
 
 ====== Data review ======
 
