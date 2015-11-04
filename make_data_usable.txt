@@ -20,6 +20,7 @@ All work on the RDF level:
   * Procedures for generating data for future macroeconomic scenarios
   * Conversion of SUT to IO table (csv file)
   * How to create more efficient algorithms?  Much of machine learning relies on gradient descent algorithms that run on GPUs, and there are many packages that allow for working with matrix data directly [[https://github.com/torch/torch7/blob/master/doc/maths.md|see Torch packages maths.md]].  Are there aspects of these that can be reused?
+  * Using algorithms for quality scoring and consolidation
 
 Existing code
 
