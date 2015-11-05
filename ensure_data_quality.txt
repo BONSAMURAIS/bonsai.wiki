@@ -11,6 +11,9 @@ Need minimum data for beta implementation
   * EcoSpold uncertainty format. Refer to UNEP/SETAC working group for input. Andreas Ciroth
   * How to include uncertainties in SUTs tables?
 
+**Action points:**
+Discussion and documentation of available and assumed model uncertainty (Andreas Ciroth)
+
 ====== Validation ======
 
   * ecoinvent registered more than 100 validation rules, including formatting rules, internal consistency checks, consistency against the database, mass balance checks. Without any additional knowledge. 
