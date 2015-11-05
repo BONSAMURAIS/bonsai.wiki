@@ -46,7 +46,7 @@ Make explicit the currently applied procedures to identify missing data and corr
 
 
 ====== Data access ======
-How should the different kind of data be accessible for viewing and editing (wiki-interfaces and other interactions)?
+//How should the different kind of data be accessible for viewing and editing (wiki-interfaces and other interactions)?//
 
   * Download database, Application Programming Interface (part of beta)
   * SPARQL interface (part of beta) - add possibility to filter by license, be able to include only free information, only get data by a particular user (include reprocessing of data after filtering)
