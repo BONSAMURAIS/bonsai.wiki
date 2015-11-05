@@ -54,9 +54,6 @@ Linking monetary to physical units, we are using an embedded hybrid approach sin
   * USDA data?
 
 
-====== Interlinking process-based data to IO-tables ======
-
-Linking monetary to physical units, we are using an embedded hybrid approach since this is the only one that can ensure continuous improvement of the database see [[make_data_usable|Product System Algorithms]]
 
 
 ====== Data Provider Interface ======
