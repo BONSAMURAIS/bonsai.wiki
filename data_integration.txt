@@ -42,5 +42,7 @@ Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice 
 
 Next challenge would be to match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC Rev. 4]], although it groups multiple ISIC codes into single codes (are these derived from [[http://www.euklems.net/eukISIC4.shtml|KLEMS]]? compare [[http://www.euklems.net/data/09i/sources/readme_09i.txt|KLEMS codes]] to [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2|ISIC Rev. 3]]).  Then to do the disaggregation using the new dataset.
 
+Convert RDF to CSV format for matrix inversion
+
 
 Aim: Search engine where people can obtain answers to simple queries like the "What is best: A match or a lighter?"
