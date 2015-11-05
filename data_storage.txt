@@ -22,3 +22,7 @@
 We might need to think about database size. Exiobase is already a Giga in size.
 Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a differential of the data?
 Basically have something that can record the changes that have been done without having to store a wholde new copy in the database.
+
+No work on the backend (e.g. how to get data in from different national SUTs)
+
+Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. WIOD seems to use ISIC (http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), although it groups multiple ISIC codes into single codes (are these derived from KLEMS? http://www.euklems.net/eukISIC4.shtmlcompare http://www.euklems.net/data/09i/sources/readme_09i.txt to http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2).  Then to do the disaggregation using the new dataset.
