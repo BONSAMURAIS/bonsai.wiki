@@ -8,7 +8,7 @@
   * A separate flow-by-flow matrix will store information on complementarity and substitutability between products.
   * Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data.
   * From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the “product footprints”, which will be stored as csv files.
-  * Also store matrices made with assumptions?
+  * Also store matrices made with assumptions? equivalent to storing two data types, one on data and the other on the modelling e.g. if we have data on consumption but no data on production then we need import data.The assumptions can also be stored in the data cloud
 
 ===== Existing parts =====
 
