@@ -43,9 +43,7 @@ The beta needs to demonstrate proof-of-concept of the key aspects that different
   * Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT  
   * Convert SUT to DRM and Leontief inverse table     
   * Access to RDF database: SPARQL interface
-  * Footprinting from free text search: "match and lighter" interface (part of beta)
-  * See [[http://dbpedia.org/page/Couch|redirects]] for one means of building up a synonym list
-  * [[https://www.wikidata.org/wiki/Q219059|This wiki page]] which contains some identifiers.  By traversing the hierarchy of categories, we may be able to find more useful identifiers.
+  * Footprinting from free text search: "match and lighter" interface (part of beta). See [[http://dbpedia.org/page/Couch|redirects]] for one means of building up a synonym list. Also, [[https://www.wikidata.org/wiki/Q219059|this wiki page]] which contains some identifiers.  By traversing the hierarchy of categories, we may be able to find more useful identifiers.
 
 
 
