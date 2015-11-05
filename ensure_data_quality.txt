@@ -38,3 +38,7 @@ Discussion and documentation of available and assumed model uncertainty (Andreas
   * For large datasets, an expert reviewer rather than 'gamers' would be needed. Reviewers should be supported by software that screen the dataset for strange things.
   * For the beta version: Reviewer logs in and acknowledges or dis-acknowledges the dataset. The gaming approach could also be implemented for the beta version. 
   * Anonymous reviewing could be allowed if the impact of the dataset on the regional totals is below a certain threshold.
+
+**Action points:**
+  * Allow editing of user contributed data (these need to be tagged in order to keep separate from data scraped from external databases): Consider if this should for the beta only be via uploading a correcting excel file, or if editing via Wiki is an option
+  * Possibility for a simple 'game' (only yes/no decisions) for review at the data point / field level. Store these in a log entry. 
