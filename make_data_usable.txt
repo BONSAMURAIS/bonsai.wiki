@@ -62,6 +62,9 @@ Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to ot
   * SPARQL interface
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio, visualize the meaning of negative flows in an intuitive way
   * "match and lighter" interface: Free text interface with query parser on pre-calculated footprints(person yet unidentified)
+  * Extract data from SUT, using graphical user interface with pre-defined queries; users only see the download link
+  * Generally improve interfaces
+
 
 
 ====== User community group ======
