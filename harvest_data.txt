@@ -19,7 +19,7 @@ Long-term requirements:
 Suggestion to map based on data for countries with more detailed data (look for presentation on the topic in the last IO-conf). The option for the beta-version can be to make a very simple back-calculation from WIOD - assuming no by-products exist. Research topic for the work plan (Konstantin interested in writing paper?).
 
 **Action points:**
-  * Interface for parsing supply-use tables to RDF store (Konstantin) //before data release//
+  * Interface for parsing supply-use tables to RDF store (Konstantin) //before beta release//
   * Small research project: Procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available (Konstantin?)
   * Small research project: Document and justify procedures for data processing to produce balanced hybrid tables (experiences from EXIOBASE). Make explicit the currently applied procedures to identify and correct missing data. (Stefano & Konstantin) 
   * Establish a global network of open source advocates (to improve quality and open access to supply-use data in each country; local language; receiving education on IO via webinar-based courses/workshops; assisting with implementation of automated data harvest; assisting with consistency checks and obtaining supplementary data)
