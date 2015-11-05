@@ -13,3 +13,6 @@ The necessary identifiers for data (beyond system model and versioning) were ill
   * **Stock**: A specific property/attribute of an activity
   * **Time**: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
 
+References under writing: 
+"Toward a Practical Ontology for Socioeconomic Metabolism", Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015), JIE, forthcoming.
+"Contributions to an ontology for life cycle impact modelling" Weidema, Schmidt, Fantke, Janowitch , Pauliuk (and possibly more co-authors); manuscript in preparation.
