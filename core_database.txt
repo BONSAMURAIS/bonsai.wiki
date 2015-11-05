@@ -45,5 +45,9 @@ The beta needs to demonstrate proof-of-concept of the key aspects that different
   * Access to RDF database: SPARQL interface
   * Footprinting from free text search: "match and lighter" interface (part of beta). See [[http://dbpedia.org/page/Couch|redirects]] for one means of building up a synonym list. Also, [[https://www.wikidata.org/wiki/Q219059|this wiki page]] which contains some identifiers.  By traversing the hierarchy of categories, we may be able to find more useful identifiers.
 
+//Before beta-release//:
+  * Impact assessment data needed for beta 
+  * Discussion and Documentation of available and assumed model uncertainty (1 week)
+  * Access to RDF database: download, API (part of beta)
 
 
