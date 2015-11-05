@@ -17,7 +17,7 @@ All work on the RDF level:
 ∑	Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
   * Routines for markets and marginal production mixes (Marginal suppliers as weighted average of the suppliers that can change their capacity)   
   * Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
-  * Balancing, validation, reprocessing occuring after filtering. Mass balance check (cross check with FAO stats). Give feedback to the filtering mechanism. Avoiding double counting.
+  * Balancing, validation, reprocessing occuring after filtering. Mass balance check (cross check with FAO stats). Give feedback to the filtering mechanism. Avoiding double counting. All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
   * Analyzing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
   * Procedures for generating data for future macroeconomic scenarios
   * Conversion of SUT to IO table (csv file)
