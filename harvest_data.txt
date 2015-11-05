@@ -44,6 +44,11 @@ One of the flow-property layers has to be defined as the natural unit for each p
 
 Harvesting data on process description from existing literature. The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
 
+**Action points:**
+  * Should we integrate FAO already in beta, just to show what is possible? 
+  * USDA data?
+
+
 ====== Interlinking process-based data to IO-tables ======
 
 Linking monetary to physical units, we are using an embedded hybrid approach since this is the only one that can ensure continuous improvement of the database see [[make_data_usable|Product System Algorithms]]
