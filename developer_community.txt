@@ -8,7 +8,7 @@ The expert activists defined the scope of the data and algorithms to be stored a
   *     Chris Davis from University of Groningen
   *     Chris Mutel from PSI/Brightway
   *     Konstantin Stadler from NTNU
-  *     Marie de Saxce from 2.-0 LCA consultants
+  *     Marie de Saxcé from 2.-0 LCA consultants
   *     Stefano Merciai from 2.-0 LCA consultants
   *     Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 
