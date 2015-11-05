@@ -47,6 +47,13 @@ How should the different kind of data be accessible for viewing and editing (wik
 
 Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [[http://www.wolframalpha.com/participate/factsfigures.html|Wolfram Alpha]] (open for any additional data source).
 
+**Action points:**
+  * Option to download database, API
+  * SPARQL interface
+  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio, visualize the meaning of negative flows in an intuitive way
+  * "match and lighter" interface: Free text interface with query parser on pre-calculated footprints(person yet unidentified)
+
+
 ====== User community group ======
 
   * The purpose of establish strong links to user communities, is that the more users, the stronger the interest in maintaining and improving the database (long term) 
