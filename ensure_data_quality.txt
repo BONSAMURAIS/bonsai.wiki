@@ -25,6 +25,13 @@ Discussion and documentation of available and assumed model uncertainty (Andreas
   * Derive new validation rules based on previous errors (long-term).
   * Managing provenance and traceability of edits to large datasets
 
+**Action points:**
+  * Define minimum validation requirements. Implement ontological validation, validation of the formal structure (string format, number format, units, ...) (Stefan)
+  * "Parking" of not fully validated datasets (wiki?)
+  * Procedure to indicate and validate natural unit for each flow 
+  * Reporting of validation results to provider and reviewers in a comprehensive and useful manner
+
+
 ====== Data review ======
 
   * Integral part of the 'game' for supplying new data. Validation at the data point / field level. Only yes/no decisions. Review also suggestions from automatic routines. Make corrections and store these in a log entry.
