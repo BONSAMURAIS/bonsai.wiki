@@ -96,3 +96,10 @@ All balances do not have to be complete in order to get sensible reults: Thus al
   * relate to ResearchGate, Github etc. where you can publish your contributions
   * GWAP (game with a purpose), making it something ordinary people would like to work on 
   * See [[http://www.pnas.org/content/112/3/679.abstract|Crowd science user contribution patterns and their implications]]
+
+**Action points:**
+  * Excel template --> parsing to RDF store (Stefan)
+  * Ecospold2 files --> parsing to RDF store (Chris Mutel)
+  * ILCD files --> parsing to RDF store? (start with https://github.com/cbdavis/ILCD-to-RDF)
+  * Browser-integration of the above
+
