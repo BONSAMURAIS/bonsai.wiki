@@ -19,10 +19,7 @@
 
 ===== Missing parts =====
 
-We might need to think about database size. Exiobase is already a Giga in size.
-Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a differential of the data?
-Basically have something that can record the changes that have been done without having to store a wholde new copy in the database.
-
-No work on the backend (e.g. how to get data in from different national SUTs)
-
-Differentiate 0 from non-available data ("not available") in RDF store
+  * We might need to think about database size. Exiobase is already a Giga in size. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a differential of the data?
+  * Basically have something that can record the changes that have been done without having to store a wholde new copy in the database.
+  * No work on the backend (e.g. how to get data in from different national SUTs)
+  * Differentiate 0 from non-available data ("not available") in RDF store
