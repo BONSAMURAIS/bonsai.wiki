@@ -32,7 +32,17 @@ Make explicit the currently applied procedures to identify missing data and corr
   * Routine to convert RDF to csv format for matrix inversion; Implement matrix inversion routine (Chris Mutel)
   * Disaggregation (subtraction) and gap-filling algorithms (for creation of complete matrix; does not have to be stored in RDF store): Use breakdowns of products and activities from countries with detailed data, and store these in RDF store as global vectors that would be applicable to all countries. Algorithms could be made more sector- or country-specific when this is thought to improve the quality of the estimates. Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [[http://dx.doi.org/10.1080/09535314.2014.987731|Wenz et al 2015]] and [[http://www.mdpi.com/2071-1050/7/1/138|Wood et al 2014]] to get started.
   * Store balancing errors as separate vectors (re-balancing only used as last resort).
-  * Implement validations required to deal with all possible co-production situations. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT. (Bo, Stefan, Konstantin, Stefano) 
+  * Implement validations required to deal with all possible co-production situations. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT. (Bo, Stefan, Konstantin, Stefano)
+  * Attaching quality-scores to conflicting data from competing sources
+  * Handling interaction between flow-property layers 
+  * Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
+  * Interaction between datasets for different time periods (now-casting and forecasting)
+  * Interaction between global and local datasets  (handles production volume conflicts)
+  * Temporal linking (stock modelling): Temporal linking of (waste treatment) datasets (handles flows between activities with different time periods), Handling of temporal delays in impact pathways
+  * Propagation of uncertainty (from raw data to calculated/reconciled data)
+  * Propagation of flow properties (propagates e.g. wood density; heating values from supplying activity to receiving activity or vice versa and handles conflicts between such property information)
+  * Procedures for generating data for future macroeconomic scenarios
+ 
 
 
 ====== Data access ======
