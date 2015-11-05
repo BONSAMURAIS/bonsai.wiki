@@ -30,7 +30,7 @@ Make explicit the currently applied procedures to identify missing data and corr
 How should the different kind of data be accessible for viewing and editing (wiki-interfaces and other interactions)?
 
   * Download database, Application Programming Interface (part of beta)
-  * SPARQL interface (part of beta) - add possibility to filter by license, be able to include only free information, only get data by a particular user
+  * SPARQL interface (part of beta) - add possibility to filter by license, be able to include only free information, only get data by a particular user (include reprocessing of data after filtering)
   * Footprinting from free text search: match and lighter interface: Free text interface with query parser on pre-calculated footprints (part of beta)
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio (part of beta, use existing tools). Visualize the meaning of negative flows in an intuitive way (part of beta)
   * Extract data from SUT, using graphical user interface with pre-defined queries (longer term) users only see the download link
