@@ -14,6 +14,7 @@
 
   * The format does not really matter, we just need a mapping for format conversions. All formats are text based.[[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. 
   * For now, we are using a box account (for up to 100GB)
+  * Using WIOD 2011, making the initial assumption that by-products do not exist i.e. that the IOT is a SUT.
   * Using R, Chris Davis converted the WIOD file to RDF and placed a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, and showed how this allowed queries to be made on the RDF database.
 
 ===== Missing parts =====
