@@ -55,8 +55,13 @@ Harvesting data on process description from existing literature. The [[http://de
 Linking monetary to physical units, we are using an embedded hybrid approach since this is the only one that can ensure continuous improvement of the database see [[make_data_usable|Product System Algorithms]]
 
 **Action points:**
-  * Should we integrate FAO already in beta, just to show what is possible? 
+  * We should integrate FAO already in beta, just to show what is possible
   * USDA data?
+  * Data Harvesting Scripts / Scrapers
+  * Text mining of specific data sources, corp. sustainability reports
+  * Manual digging and parsing of data: gaming approach
+  * Opportunities for machine learning & trying to (semi-)automate areas that currently need human intervention
+
 
 
 
