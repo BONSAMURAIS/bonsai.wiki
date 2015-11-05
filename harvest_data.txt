@@ -29,6 +29,7 @@ Different data:
   * User may submit "patch" to existing data or data that needs to be reworked into the existing schema in order to be incorporated.
   * Conversion Factors, property relations (see assumptions discussion further below - monetary to physical/energy units). These could be filtered based on the level of detail - search for the industrial sector, then see if specific country is matched, then year. In practice, the SPARQL OPTIONAL with SORT could be used for this - this would prioritize conversion factors that have the most amount of filled in detail. Attributes - like assumptions (Dry matter content - transfer coefficients, HHV, grade of ores, supplemental clarifying information). Extra supporting information to aid with balancing (originating activity -> consuming activity; Macroeconomic data Country GDP - data that gives information about how the flows should add up; Would be good to tie this into knowledge about classifications, how to convert between them). Could initially dump these on the wiki until we figure out how to formalize these and link to other aspects that could help to automate processing.
   * Translation between classifications
+  * Metadata - For user data entry to keep track of who did what and when. Everything that is not needed to make data useful.
 
 Different levels of harvesting
   * Scraping of bulk data sources
