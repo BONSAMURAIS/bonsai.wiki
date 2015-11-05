@@ -24,3 +24,5 @@ Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a different
 Basically have something that can record the changes that have been done without having to store a wholde new copy in the database.
 
 No work on the backend (e.g. how to get data in from different national SUTs)
+
+Differentiate 0 from non-available data ("not available") in RDF store
