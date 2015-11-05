@@ -12,6 +12,8 @@
   * [[ensure_data_quality|Ensure Data Quality]]
   * [[make_data_usable|Make Data Usable]]
 
+[[Action points]]
+
 [[FAQ]]
 
 [[Licensing conditions]]
