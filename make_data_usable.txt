@@ -28,6 +28,13 @@ Existing code
 
 Make explicit the currently applied procedures to identify missing data and correct errors in SUTs (Konstantin and Stefano)
 
+**Action points:**
+  * Routine to convert RDF to csv format for matrix inversion; Implement matrix inversion routine (Chris Mutel)
+  * Disaggregation (subtraction) and gap-filling algorithms (for creation of complete matrix; does not have to be stored in RDF store): Use breakdowns of products and activities from countries with detailed data, and store these in RDF store as global vectors that would be applicable to all countries. Algorithms could be made more sector- or country-specific when this is thought to improve the quality of the estimates. Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See Wenz et al 2015 (http://dx.doi.org/10.1080/09535314.2014.987731) and Wood et al 2014 (http://www.mdpi.com/2071-1050/7/1/138) to get started.
+  * Store balancing errors as separate vectors (re-balancing only used as last resort).
+  * Implement validations required to deal with all possible co-production situations. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT. (Bo, Stefan, Konstantin, Stefano) 
+
+
 ====== Data access ======
 How should the different kind of data be accessible for viewing and editing (wiki-interfaces and other interactions)?
 
