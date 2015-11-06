@@ -1,24 +1,26 @@
 ====== Developer Community ======
 
 
-The expert activists defined the scope of the data and algorithms to be stored and handled by BONSAI:
+List of the developers who defined the scope of the data and algorithms to be stored and handled by BONSAI:
 
-  *     Ben Zhu from TU Delft
-  *     Bo Weidema from Aalborg University
-  *     Chris Davis from University of Groningen
-  *     Chris Mutel from PSI/Brightway
-  *     Konstantin Stadler from NTNU
-  *     Marie de Saxcé from 2.-0 LCA consultants
-  *     Stefano Merciai from 2.-0 LCA consultants
-  *     Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
+  * Ben Zhu from TU Delft
+  * Bo Weidema from Aalborg University
+  * Chris Davis from University of Groningen
+  * Chris Mutel from PSI/Brightway
+  * Konstantin Stadler from NTNU
+  * Marie de Saxcé from 2.-0 LCA consultants
+  * Stefano Merciai from 2.-0 LCA consultants
+  * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 
 The other involved developers are:
 
-  *     Radek Lonka from Norwegian University of Science and Technology, Trondheim
-  *     Richard Wood from NTNU
-  *     João Rodrigues, Leiden University
-  *     Tomas Navarrete, Luxembourg Institute of Science & Technology
-  *     Andreas Ciroth, from GreenDelta/OpenLCA
+  * Radek Lonka from Norwegian University of Science and Technology, Trondheim
+  * Richard Wood from NTNU
+  * João Rodrigues, Leiden University
+  * Tomas Navarrete, Luxembourg Institute of Science & Technology
+  * Andreas Ciroth, from GreenDelta/OpenLCA
+  * Pascal Lesage, from école Polytechnique de Montréal
+  * Tom Gloria, from Industrial Ecology
 
 
 Contact points:
