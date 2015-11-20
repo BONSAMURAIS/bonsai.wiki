@@ -82,12 +82,6 @@ Three options:
   - Just store additional data without user refinement), 
   - Discard additional information
 
-For the beta version:
-  * Some kind of xls parser should be there. Identify numbers, system location (six dimensions), and metadata, and display the parsed inforamtion to the user for additional corrections. For the beta version the work amount should be less than what is required for a master thesis.
-  * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
-  * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
-
-
 //How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?// 
 
 All balances do not have to be complete in order to get sensible reults: Thus allow data entry without editing (but with validation/plausibility check) and store mis-balances as a work item.
