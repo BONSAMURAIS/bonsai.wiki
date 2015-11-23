@@ -19,8 +19,7 @@ References under writing:
 
 
 Existing ontology:
-http://greendelta.github.io/olca-schema
-Some calsses are already documented more extensively
-http://greendelta.github.io/olca-schema/html/FlowPropertyFactor.html
+  * The schema for OpenLCA is documented [[http://greendelta.github.io/olca-schema|here]]
+  * Some classes are already documented more extensively [[http://greendelta.github.io/olca-schema/html/FlowPropertyFactor.html]]
 
 
