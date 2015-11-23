@@ -50,7 +50,7 @@ Make explicit the currently applied procedures to identify missing data and corr
 **Action points:**
   * Option to download database, Application Programming Interface (part of beta)
   * SPARQL interface - (part of beta) - add possibility to filter by license, be able to include only free information, only get data by a particular user (include reprocessing of data after filtering)
-  * [[https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf|Research Data Alliance recommendations on Data citation of evolving data]]
+  * See [[https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf|Research Data Alliance recommendations on Data citation of evolving data]]
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio, visualize the meaning of negative flows in an intuitive way
   * "match and lighter" interface: Free text interface with query parser on pre-calculated footprints(person yet unidentified)
   * Extract data from SUT, using graphical user interface with pre-defined queries; users only see the download link
