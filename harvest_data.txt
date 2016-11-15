@@ -74,7 +74,7 @@ Linking monetary to physical units, we are using an embedded hybrid approach sin
   * That helps the data provider as well, as it provides feedback on the readability of data.
   * Bonsai should provide data templates and sample datasets to set a standard.
   * Assist with matching of classifications.
-  * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this.
+  * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF ([[https://www.w3.org/RDF/]]) can handle this.
   * Follow the limitation of ecoinvent that only accepts datasets that cover a time period of minimum 1 year.
 
 Three options: 
@@ -102,5 +102,4 @@ All balances do not have to be complete in order to get sensible reults: Thus al
   * Expanding parsing to cover other file types than Excel
   * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
   * Incentivize editing: Make a list of top contributors, With company data when then want to promote their products, Relate to publications: add DOI that refers to your contribution, Relate to ResearchGate, Github etc. where you can publish your contributions, GWAP (game with a purpose), making it something ordinary people would like to work on, see [[http://www.pnas.org/content/112/3/679.abstract|Crowd science user contribution patterns and their implications]]
-
 
