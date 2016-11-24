@@ -1,12 +1,24 @@
 
 [[https://bonsai.uno/|BONSAI]]
 
-  * This wiki is used to communicate decisions and development issues to the involved developer community. 
-  * It also provides descriptions and links to relevant existing software code and data.
-  * It outlines the missing parts of the database system.
+BONSAI - Big Open Network for Sustainability Information (www.bonsai.uno)
 
+This wiki is the result of the collective intelligence of a community of developers. Its purpose is to:
 
+  * keep the community constantly aligned and updated;
+  * communicate decisions and development issues to the BONSAI developer community;
+  * provide descriptions and links to relevant existing software code and data;
+  * outline the missing parts of the database system, action to be taken, define and organize tasks.
 
+Please observe the following rules facilitating the participation to the community:
+  * Write in a simple language; give sentences a clear and simple structure, making them complete and easy to read;
+  * Contribute to answer FAQ and to define or edit the definition of key terms in the Glossary for internal alignment and clarity; 
+  * We would like to extend the participation to the highest possible number of developers, which may have very different (and helpful) backgrounds. Thus, a basic principle is that everybody should be able to understand the content of the wiki or find links to documents where concepts are better explained;
+  * Write topics/tasks under the appropriate working group (WG) and working package (WP). Topics concerning more than a WG are listed under "Core Database"
+  * In order to make the project operational, contribute to define, for each Task (action point):
+  - priority (Beta Version or Release Candidate), 
+  - necessary technical specifications for developers (e.g. required inputs, tools, output from other  tasks and expected outcome/functions delivered to other tasks)
+  - estimation of work load (man-hour)
 
 
 
