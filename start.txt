@@ -1,7 +1,6 @@
 
 [[https://bonsai.uno/|BONSAI]]
-
-BONSAI - Big Open Network for Sustainability Information (www.bonsai.uno)
+Big Open Network for Sustainability Information
 
 This wiki is the result of the collective intelligence of a community of developers. Its purpose is to:
 
