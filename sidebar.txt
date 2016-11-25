@@ -6,7 +6,7 @@
 
 [[Core database]]
 
-**Issues across WG**
+**Issues across WGs**
   * [[Data storage]]
   * [[Data addition]]
   * [[Data integration]]
