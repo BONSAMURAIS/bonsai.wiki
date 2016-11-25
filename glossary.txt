@@ -20,6 +20,9 @@ Property stable acrossall identifying dimensions, only needs to bestored once fo
 **Flow:**
 Causal, directional relationship betweentwo activities. Synonym of exchange.
 
+**GS1:**
+...
+
 **Price:**
 Price of the commodity in €
 
