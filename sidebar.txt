@@ -11,7 +11,7 @@
   * [[harvest_data|Harvest Data]]
   * [[ensure_data_quality|Ensure Data Quality]]
   * [[make_data_usable|Make Data Usable]]
-  * 
+
 [[Glossary]]
 
 [[FAQ]]
