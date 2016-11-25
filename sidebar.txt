@@ -9,7 +9,8 @@
   * [[Data addition]]
   * [[Data integration]]
 
-**Working Groups and Work Packages**
+**Working Groups &
+Work Packages**
 
 [[Working Groups:]]
 
