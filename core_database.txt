@@ -3,12 +3,8 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
 
 ====== Minimum requirements of the beta version ======
 
-
-
-
 <file>
  ===== Template - Replace with task's name =====
-
 
 **Priority:** ...
 
