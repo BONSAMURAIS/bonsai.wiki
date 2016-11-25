@@ -7,15 +7,12 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
  ===== Template - Replace with task's name =====
 
 **Priority:** Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
 **Estimated man-hour:** ...
-
 **Volunteer(s):** ...
-
-**Description of task:** ...
-
-**Technical specifications:** ...
-
+**Description of task:** 
+...
+**Technical specifications:** 
+...
 **Questions/Discussions:** (To make the issue more visible, write it in FAQ or Bonsamurai pad specifying WG,WP and TASK first. here, you simply copy the link)
 
 </file>
