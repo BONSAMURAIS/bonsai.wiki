@@ -1,7 +1,10 @@
 [[Developer community]]
 
+**Beta Version**
+
 [[Core database]]
 
+**Issues across WG**
   * [[Data storage]]
   * [[Data addition]]
   * [[Data integration]]
