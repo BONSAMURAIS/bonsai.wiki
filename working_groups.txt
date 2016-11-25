@@ -1,4 +1,6 @@
-The rest of the work can be distributed in three action areas. More specifically, we identified for each Working Group which pieces of data /software was available or missing.
+The rest of the work is distributed in three Working  Groups (WGs) corresponding to three action areas. 
+Each WG is divided in Work Packages (WPs).
+We divide the WPs in tasks and, for each task, we aim at specifying as precisely as possible we which pieces of data /software was available or missing.
 
 [[Harvest data]]
 
