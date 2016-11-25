@@ -9,7 +9,7 @@
   * [[Data addition]]
   * [[Data integration]]
 
-Working Groups and Work Packages
+**Working Groups and Work Packages**
 
 [[Working Groups:]]
 
@@ -17,7 +17,7 @@ Working Groups and Work Packages
   * [[ensure_data_quality|Ensure Data Quality]]
   * [[make_data_usable|Make Data Usable]]
 
-General Information
+**General Information**
 
 [[Developer community]]
 
