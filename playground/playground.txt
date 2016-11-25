@@ -1,5 +1,3 @@
-[[some:namespaces]]
-
 **My playground**
 
 ====== Title 1 ======
