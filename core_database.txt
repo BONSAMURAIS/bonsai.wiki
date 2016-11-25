@@ -1,35 +1,45 @@
-====== Core Issues & Overall Design for Bonsai ======
+The BONSAI beta version reppresent a the proof-of-concept and it is essential for fund raising activities and community involvement. 
+It intend to demonstrate to the public the concept and potentials of BONSAI and its main feautures, e.g. the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final footprint query interface and the transparency of the underlying data and routines.
 
+====== Minimum requirements of the beta version ======
+
+
+
+
+<file>
+ ===== Template - Replace with task's name =====
+
+
+**Priority:** ...
+
+**Estimated man-hour:** ...
+
+**Volunteer(s):** ...
+
+**Description:** ...
+
+**Technical specifications:** ...
+
+</file>
+
+===== Template - Replace with task's name =====
+
+
+**Priority:** ...
+
+**Estimated man-hour:** ...
+
+**Volunteer(s):** ...
+
+**Description:** ...
+
+**Technical specifications:** ...
 
 
 {{:proof-of-concept.png?800|}}
 
 
 
-====== Minimum features and algorithms in beta version ======
-
-
-  * Completely open CC-BY
-  * Search engine
-  * Possibility to upload new data
-  * No editing options at first
-
-
-====== Mapping of the data and tools available and the missing parts ======
-
-
-Proposal from the BONSAI Board: To motivate community involvement, make a (graphical) mapping of what data and tools already exists, mirroring the 10 BONSAI working groups, and describe as detailed as possible the missing pieces of the puzzle. Use the wiki for this. Breakout group later this week will make a first outline.
-  * Map stuff out (Graphviz at first -> wiki inputs that link to graph) 
-  * See if we can put different people responsible for collecting each missing point
-  * Identifying current limitations and biases in data and prioritising alleviating activities. Stefano could provide the list on hybrid tables (mass balance), Konstantin documented other issues on monetary tables (monetary balance). Can we have this as explicit and harmonized assumptions in BONSAI (lessons learned from exiobase)? Suggestion: differentiate assumptions depending on data types (currently general assumptions are applied to simplify data manipulation). General rule: The number of assumptions increases with the level of disaggregation you want to reach
-  * See [[http://www.w3.org/2011/gld/wiki/images/9/98/LOD2-Linked-Open-Data-Lifecycle.jpg|LOD2]] attempt at mapping the life cycle of linked free data.
-
-====== Requirements for the beta ======
-
-  * Within the coming month a prototype database will be set up, including Input-Output format and field naming conventions, to allow experimenting with the different features described above.
-  * We aim at making a beta-version publicly available within the next year.
-
-The beta needs to demonstrate proof-of-concept of the key aspects that differentiate BONSAI from other similar databases, i.e. the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final footprint query interface and the transparency of the underlying data and routines.
   * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
   * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
   * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
@@ -58,4 +68,6 @@ The beta needs to demonstrate proof-of-concept of the key aspects that different
   * Discussion and Documentation of available and assumed model uncertainty (1 week)
   * Access to RDF database: download, API (part of beta)
 
-
+Suggestions/Questions:
+Stefano could provide the list on hybrid tables (mass balance), Konstantin documented other issues on monetary tables (monetary balance). Can we have this as explicit and harmonized assumptions in BONSAI (lessons learned from exiobase)? Suggestion: differentiate assumptions depending on data types (currently general assumptions are applied to simplify data manipulation). General rule: The number of assumptions increases with the level of disaggregation you want to reach
+  * See [[http://www.w3.org/2011/gld/wiki/images/9/98/LOD2-Linked-Open-Data-Lifecycle.jpg|LOD2]] attempt at mapping the life cycle of linked free data.
