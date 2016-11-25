@@ -1,7 +1,9 @@
+====== Minimum requirements of the 
+Beta version ======
+
 The BONSAI beta version reppresent a the proof-of-concept and it is essential for fund raising activities and community involvement. 
 It intend to demonstrate to the public the concept and potentials of BONSAI and its main feautures, e.g. the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final footprint query interface and the transparency of the underlying data and routines.
 
-====== Minimum requirements of the beta version ======
 
 <file>
  ===== Template - Replace with task's name =====
