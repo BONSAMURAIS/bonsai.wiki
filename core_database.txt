@@ -4,45 +4,51 @@
 The BONSAI beta version reppresent a the proof-of-concept and it is essential for fund raising activities and community involvement. 
 It intend to demonstrate to the public the concept and potentials of BONSAI and its main feautures, e.g. the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final footprint query interface and the transparency of the underlying data and routines.
 
+
+{{:proof-of-concept.png?800|}}
+
+
 ===== Minimum requirements of the Beta version =====
 
 <file>
- ==== Template - Replace with task's name ====
+ ==== Template - Replace with new task's name ====
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
 **Priority:** Beta Version = High; Release Candidate = Itermediate; General availability = Low
+
 **Estimated man-hour:** ...
-**Volunteer(s):** ...
+
+**Volunteer(s)/Candidate(s):** ...
+
 **Description of task:** 
 ...
 **Technical specifications:** 
 ...
-**Questions/Discussions:** (To make the issue more visible, write it in FAQ or Bonsamurai pad specifying WG,WP and TASK first. here, you simply copy the link)
+**Questions/Discussions:** 
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 </file>
 
-===== Template - Replace with task's name =====
+==== Web interface ====
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
+**Priority:**  High
+**Estimated man-hour:** 250
+**Volunteer(s)/Candidate(s):** Manuel Klarmann (eathernity);
+**Description of task:** 
+Search, find, display and edit datasets.
+It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
 
-**Priority:** ...
-
-**Estimated man-hour:** ...
-
-**Volunteer(s):** ...
-
-**Description:** ...
-
-**Technical specifications:** ...
-
-
-{{:proof-of-concept.png?800|}}
-
+**Technical specifications:** 
+...
+**Questions/Discussions:** 
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
   * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
   * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
   * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
 
-===== For Beta version =====
 
 //Top priority//:
   * Core database, incl. I/O format (field naming), and minimum security issues (100 h) 
