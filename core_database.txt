@@ -9,11 +9,12 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
 {{:proof-of-concept.png?800|}}
 
 
-===== Minimum requirements of the Beta version =====
+====== Minimum requirements of the Beta version ======
+
 
 <file>
 
-==== Template - Replace with new task's name ====
+===== Template - Replace with new task's name =====
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
 //Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
@@ -33,7 +34,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 
 </file>
 
-==== Web interface ====
+===== Web interface =====
 
 //Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
@@ -52,7 +53,7 @@ It provides, for queries concerning a single product, externalities expressed as
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
-==== IO database ====
+===== IO database =====
 //Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
 //Priority:// High;
@@ -70,7 +71,7 @@ It provides, for queries concerning a single product, externalities expressed as
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
- ==== Name matching ====
+===== Name matching =====
 //Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
 //Priority:// High
@@ -89,7 +90,7 @@ It provides, for queries concerning a single product, externalities expressed as
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
- ==== Linking algorithm  ====
+===== Linking algorithm  =====
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
 //Priority:// High 
@@ -108,7 +109,7 @@ Construction of product recipes. Links a product to a set of products. This is t
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
-=== Linking data sources===
+==== Linking data sources====
 
 //Priority:// High 
 
@@ -128,7 +129,7 @@ Matching geographically specified data (???More precise, clearer?)
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
  
---------------------
+-------------------- rest of the page to be cleaned and sorted
 
 //Medium priority//:
   * Table of products substitutability and complementarity  ("Elasticities") (40 h)
