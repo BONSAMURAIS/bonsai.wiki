@@ -1,14 +1,15 @@
+
 **My playground**
 
 ====== Title 1 ======
-dd
+dd 
 ===== Title 2 =====
 dd
 ==== Title 3 ====
 dd
 ====== Title levels ======
 dd
-
+[[:new|Try linking]]
 [[:start|Try linking]]
 Linking to other stuff [[https://pad.riseup.net/p/bonsamurais]]
 Linking to other stuff [[https://bonsai.uno/]]
