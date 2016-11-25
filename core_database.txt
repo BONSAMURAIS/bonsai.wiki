@@ -1,3 +1,4 @@
+
 ====== BONSAI Beta version ======
 
 
@@ -11,48 +12,83 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
 ===== Minimum requirements of the Beta version =====
 
 <file>
- ==== Template - Replace with new task's name ====
-//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
-**Priority:** Beta Version = High; Release Candidate = Itermediate; General availability = Low
+==== Template - Replace with new task's name ====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
-**Estimated man-hour:** ...
+//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
 
-**Volunteer(s)/Candidate(s):** ...
+//Estimated man-hour:// ...
 
-**Description of task:** 
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
 ...
-**Technical specifications:** 
+
+//Technical specifications://
 ...
-**Questions/Discussions:** 
+
+//Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 </file>
 
 ==== Web interface ====
+
 //Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
 
-**Priority:**  High
-**Estimated man-hour:** 250
-**Volunteer(s)/Candidate(s):** Manuel Klarmann (eathernity);
-**Description of task:** 
+//Priority://  High
+
+//Estimated man-hour:// 250h
+
+//Volunteer(s)/Candidate(s):// Manuel Klarmann (eathernity);
+
+//Description of task://
 Search, find, display and edit datasets.
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
 
-**Technical specifications:** 
+//Technical specifications://
 ...
-**Questions/Discussions:** 
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+==== IO database ====
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
+
+//Priority:// High;
+
+//Estimated man-hour:// 150h
+//Volunteer(s)/Candidate(s):// Stefano, Michele
+
+//Description of task://
+ Core database IO format and minimum security issues. we are currently investigating the possibility to use EXIOBASE as a starting point.
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
-  * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
-  * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
-  * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
+ ==== Name matching ====
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
+
+//Priority:// High
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+...
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
-//Top priority//:
-  * Core database, incl. I/O format (field naming), and minimum security issues (100 h) 
-  * Assist with matching of classifications (Product GS1+ to our output: see what is already out there?);  
   * See [[http://product-open-data.com/]] for data (40 h + NL 200 h)
   * Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (200h)
   * Matching geographically specified data  (80 hours) 
@@ -73,5 +109,10 @@ It provides, for queries concerning a single product, externalities expressed as
   * Access to RDF database: download, API (part of beta)
 
 Suggestions/Questions:
+
+  * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
+  * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
+  * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
+
 Stefano could provide the list on hybrid tables (mass balance), Konstantin documented other issues on monetary tables (monetary balance). Can we have this as explicit and harmonized assumptions in BONSAI (lessons learned from exiobase)? Suggestion: differentiate assumptions depending on data types (currently general assumptions are applied to simplify data manipulation). General rule: The number of assumptions increases with the level of disaggregation you want to reach
   * See [[http://www.w3.org/2011/gld/wiki/images/9/98/LOD2-Linked-Open-Data-Lifecycle.jpg|LOD2]] attempt at mapping the life cycle of linked free data.
