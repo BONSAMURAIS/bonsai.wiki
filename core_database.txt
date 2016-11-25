@@ -89,9 +89,46 @@ It provides, for queries concerning a single product, externalities expressed as
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
-  * See [[http://product-open-data.com/]] for data (40 h + NL 200 h)
-  * Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (200h)
-  * Matching geographically specified data  (80 hours) 
+ ==== Linking algorithm  ====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+
+//Priority:// High 
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// Stefano
+
+//Description of task://
+
+Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+=== Linking data sources===
+
+//Priority:// High 
+
+//Estimated man-hour:// 350
+
+//Volunteer(s)/Candidate(s):// Stefano
+
+//Description of task://
+
+Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (???More precise, clearer?)
+Matching geographically specified data (???More precise, clearer?)
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+ 
+--------------------
 
 //Medium priority//:
   * Table of products substitutability and complementarity  ("Elasticities") (40 h)
@@ -99,7 +136,7 @@ It provides, for queries concerning a single product, externalities expressed as
   * Define minimal validation requirements. Implement ontological validation, validation of the formal structure (string format, number format, units, ...). "Parking" of not fully validated datasets.
   * Build disaggregation routines for industries, commodities, regions, ... (subtracting and filling blanks...) (200 hours)
   * Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT  
-  * Convert SUT to DRM and Leontief inverse table     
+  * Convert SUT to DRM  **(???)** and Leontief inverse table     
   * Access to RDF database: SPARQL interface
   * Footprinting from free text search: "match and lighter" interface (part of beta). See [[http://dbpedia.org/page/Couch|redirects]] for one means of building up a synonym list. Also, [[https://www.wikidata.org/wiki/Q219059|this wiki page]] which contains some identifiers.  By traversing the hierarchy of categories, we may be able to find more useful identifiers.
 
@@ -116,3 +153,4 @@ Suggestions/Questions:
 
 Stefano could provide the list on hybrid tables (mass balance), Konstantin documented other issues on monetary tables (monetary balance). Can we have this as explicit and harmonized assumptions in BONSAI (lessons learned from exiobase)? Suggestion: differentiate assumptions depending on data types (currently general assumptions are applied to simplify data manipulation). General rule: The number of assumptions increases with the level of disaggregation you want to reach
   * See [[http://www.w3.org/2011/gld/wiki/images/9/98/LOD2-Linked-Open-Data-Lifecycle.jpg|LOD2]] attempt at mapping the life cycle of linked free data.
+  * See [[http://product-open-data.com/]] for data (40 h + NL 200 h)
