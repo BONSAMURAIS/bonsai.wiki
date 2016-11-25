@@ -1,6 +1,6 @@
 
 [[https://bonsai.uno/|BONSAI]]
-Big Open Network for Sustainability Assesment Information
+**Big Open Network for Sustainability Assesment Information**
 
 This wiki is the result of the collective intelligence of a community of developers. Its purpose is to:
 
@@ -9,16 +9,16 @@ This wiki is the result of the collective intelligence of a community of develop
   * provide descriptions and links to relevant existing software code and data;
   * outline the missing parts of the database system, action to be taken, define and organize tasks.
 
-Please observe the following rules facilitating the participation to the community:
+**Please observe the following rules facilitating the participation to the community:**
   * Write in a simple language; give sentences a clear and simple structure, making them complete and easy to read;
   * Contribute to answer [[faq|FAQ]] and to define or edit the definition of key terms in the Glossary for internal alignment and clarity; 
   * We would like to extend the participation to the highest possible number of developers, which may have very different (and helpful) backgrounds. Thus, a basic principle is that everybody should be able to understand the content of the wiki or find links to documents where concepts are better explained;
-  * Write topics/tasks under the appropriate Working Group (WG) and Work Package (WP) under each WG. Topics concerning more than a WG are listed under "Core Database"
+  * Write topics/tasks under the appropriate **Working Group** (WG) and **Work Package** (WP) under each WG. Topics concerning more than a WG are listed under "Core Database"
   * For chats, discussion and sketches you may want to use [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]]
   * In order to make the project operational, contribute to define, for each Task (action point):
   - priority (//Beta Version// = **High**; //Release Candidate// = **Itermediate**; //General availability// = **Low**), 
-  - necessary technical specifications for developers (e.g. required inputs from other tasks, tools, resources AND/OR expected outcome/functions deliverables useful for other tasks)
-  - estimation of work load (man-hour)
+  - specify the necessary **technical specifications** for developers (e.g. required inputs from other tasks, tools, resources AND/OR expected outcome/functions deliverables useful for other tasks)
+  - estimation of work load (**man-hour**)
 
 
 
