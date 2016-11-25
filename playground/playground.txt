@@ -1,3 +1,4 @@
+[[some:namespaces]]
 
 **My playground**
 
