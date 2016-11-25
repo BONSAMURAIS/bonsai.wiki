@@ -1,8 +1,6 @@
-[[Developer community]]
 
-[[Glossary]]
 
-**Beta Version**
+**BONSAI Beta Version**
 
 [[Core database]]
 
@@ -11,11 +9,19 @@
   * [[Data addition]]
   * [[Data integration]]
 
-[[Working Groups]]
+Working Groups and Work Packages
+
+[[Working Groups:]]
 
   * [[harvest_data|Harvest Data]]
   * [[ensure_data_quality|Ensure Data Quality]]
   * [[make_data_usable|Make Data Usable]]
+
+General Information
+
+[[Developer community]]
+
+[[Glossary]]
 
 [[FAQ]]
 
