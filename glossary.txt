@@ -17,6 +17,8 @@ Property stable acrossall identifying dimensions, only needs to bestored once fo
 Causal, directional relationship betweentwo activities. Synonym of exchange.
 **Price:**
 Price of the commodity in €
+**Priority:**
+Priority Level of a task indicated according to the following scale: //Beta Version// = **High**; //Release Candidate// = **Itermediate**; //General availability// = **Low**
 **Products:**
 Any item explicitel included in the database
 **Property:**
@@ -24,3 +26,4 @@ Attributes/characteristics ofactivities or flows
 **Recipe:** 
 Mix of materials/products/services necessary for manufacturing a determined item contained in the database
 **State:** product, etc.?
+
