@@ -14,7 +14,7 @@ Please observe the following rules facilitating the participation to the communi
   * Contribute to answer FAQ and to define or edit the definition of key terms in the Glossary for internal alignment and clarity; 
   * We would like to extend the participation to the highest possible number of developers, which may have very different (and helpful) backgrounds. Thus, a basic principle is that everybody should be able to understand the content of the wiki or find links to documents where concepts are better explained;
   * Write topics/tasks under the appropriate working group (WG) and working package (WP). Topics concerning more than a WG are listed under "Core Database"
-  * For chats, discussion and sketches you may want to use [[https://pad.riseup.net/p/Bonsamurais|bonsamurais]]
+  * For chats, discussion and sketches you may want to use [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]]
   * In order to make the project operational, contribute to define, for each Task (action point):
   - priority (Beta Version or Release Candidate), 
   - necessary technical specifications for developers (e.g. required inputs from other tasks, tools, resources AND/OR expected outcome/functions deliverables useful for other tasks)
