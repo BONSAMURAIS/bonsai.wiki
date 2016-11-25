@@ -6,7 +6,7 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
 <file>
  ===== Template - Replace with task's name =====
 
-**Priority:** ...
+**Priority:** Beta Version = High; Release Candidate = Itermediate; General availability = Low
 
 **Estimated man-hour:** ...
 
