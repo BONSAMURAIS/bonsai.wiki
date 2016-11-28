@@ -16,7 +16,7 @@ This wiki is the result of the collective intelligence of a community of develop
   * Write topics/tasks under the appropriate **Working Group** (WG) and **Work Package** (WP) under each WG. Topics concerning more than a WG are listed under "Core Database"
   * For chats, discussion and sketches you may want to use [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]]
   * In order to make the project operational, contribute to define, for each Task (action point):
-  - priority (//Beta Version// = **High**; //Release Candidate// = **Itermediate**; //General availability// = **Low**), 
+  - priority (//Beta Version// = **High**; //Release Candidate// = **Intermediate**; //General availability// = **Low**), 
   - specify the necessary **technical specifications** for developers (e.g. required inputs from other tasks, tools, resources AND/OR expected outcome/functions deliverables useful for other tasks)
   - estimation of work load (**man-hour**)
 
