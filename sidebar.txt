@@ -20,10 +20,10 @@ Work Packages**
 
 **General Information**
 
+[[FAQ & Discussions]]
+
 [[Developer community]]
 
 [[Glossary]]
-
-[[FAQ]]
 
 [[Licensing conditions]]
