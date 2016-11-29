@@ -1,15 +1,19 @@
 ====== Discussions ======
 
-Please give a number to each question to facilitate its identification and follow the format below
+Please give a number to each topic and refer to specific Working Group (WG) and Work PAckage (WP) or Data Management Architecture (DMA) in order to contextualize the discussion. Follow the format below.
 
-=== TOPIC #1: refer to specific WG and WP or Data Management Architecture (DMA) issue ===
+=== TOPIC #1: refer to specific WG and WP or DMA issue ===
  
 -> user 1
+
 -> user 2
+
 -> ...
 
 === TOPIC #2: refer to specific WG and WP or Data Management Architecture (DMA) issue ===
  
 -> user 3
+
 -> user 2
+
 -> ...
