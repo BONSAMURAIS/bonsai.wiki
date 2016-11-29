@@ -22,10 +22,10 @@ Work Packages**
 
 [[FAQ]]
 
+[[Glossary]]
+
 [[Discussions]]
 
 [[Developer community]]
-
-[[Glossary]]
 
 [[Licensing conditions]]
