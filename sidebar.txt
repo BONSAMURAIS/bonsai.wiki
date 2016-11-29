@@ -4,7 +4,7 @@
 
 [[Core database]]
 
-**Data Management architecture**
+**Data Management Architecture**
   * [[Data storage]]
   * [[Data addition]]
   * [[Data integration]]
