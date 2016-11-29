@@ -1,3 +1,15 @@
 ====== Discussions ======
 
-ddd
+Please give a number to each question to facilitate its identification and follow the format below
+
+=== TOPIC #1: refer to specific WG and WP or Data Management Architecture (DMA) issue ===
+ 
+-> user 1
+-> user 2
+-> ...
+
+=== TOPIC #2: refer to specific WG and WP or Data Management Architecture (DMA) issue ===
+ 
+-> user 3
+-> user 2
+-> ...
