@@ -20,9 +20,9 @@ Work Packages**
 
 **General Information**
 
-[[FAQ & Discussions]]
-
 [[FAQ]]
+
+[[Discussions]]
 
 [[Developer community]]
 
