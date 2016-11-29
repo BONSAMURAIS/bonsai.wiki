@@ -4,7 +4,7 @@
 
 [[Core database]]
 
-**Issues across WGs**
+**Data Management architecture**
   * [[Data storage]]
   * [[Data addition]]
   * [[Data integration]]
