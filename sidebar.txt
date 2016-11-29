@@ -24,7 +24,7 @@ Work Packages**
 
 [[Glossary]]
 
-[[Discussions]]
+[[Open Discussions]]
 
 [[Developer community]]
 
