@@ -22,6 +22,8 @@ Work Packages**
 
 [[FAQ & Discussions]]
 
+[[FAQ]]
+
 [[Developer community]]
 
 [[Glossary]]
