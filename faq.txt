@@ -1,4 +1,4 @@
-====== FAQ ======
+====== FAQ & Discussions ======
 
 
 //What is the purpose of an ontology and do we need it?//
