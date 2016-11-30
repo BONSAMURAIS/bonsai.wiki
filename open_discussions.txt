@@ -18,7 +18,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 
 
-=== TOPIC 1: DMA - Data Storage ===
+=== TOPIC 1: DMA - Data Addition ===
  
 -> Mic: how to get data in from different national SUTs? No work/discussion on the backend so far
 
