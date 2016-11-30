@@ -102,10 +102,16 @@ Should the system also store matrices made with assumptions? equivalent to stori
 //Volunteer(s)/Candidate(s):// Chris Davis
 
 //Description of task://
+It allows users to query the database on the web interface. Just as SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
+
 Example: Using R, is possible to convert the WIOD database files to RDF and, placeing a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, it is possible to query on the RDF database.
 
 //Technical specifications://
-...
+How to make SPARQL queries on RDF stores: 
+  * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
+  * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
+  * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
+  * The speed could be a limitation but there are possibilities to reduce the file size.
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
