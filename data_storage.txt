@@ -36,13 +36,14 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 //Description of task://
 Data format should be RDF (Resource Description Framework), subject - predicate - object, to assign to a subject a property stated by the object; e.g.: "Production of 1 kg steel - has input of - 2 kg coal".
 The RDF contains supply-use data with unit and uncertainty. Units types and unit conversions shall be defined.
-Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected.
+Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected. 
 
 Each data entry could also be specified by location, time and determined macro-economic scenario (the latter only relevant for forecasted data to allow scenario analyses)
 
 //Technical specifications://
 ...
-Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met.
+Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
+For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
 
 === Data Storage ===
 Database size issue  Exiobase is already a Giga in size. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a differential of the data? Basically have something that can record the changes that have been done without having to store a whole new copy in the database.
