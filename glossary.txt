@@ -6,16 +6,9 @@
 **Property:**
 Attributes/characteristics ofactivities or flows
 
-**Recipe:** 
-Mix of materials/products/services necessary for manufacturing a determined item contained in the database
-
-**State:** product, etc.?
-
-
   * **Activity**: making or doing something. Activities include human activities (production, consumption, market transactions, accumulation of stocks) and environmental mechanisms, irrespective of their economic significance.
   * **Datapoint**: Quantification of a specific property of a specific flow or activity, geographically and temporally specified. Includes amount, unit and uncertainty.
-  * **Externalities (environmental):**
-Monetarised damage caused by production activity not included in the product price
+  * **Externalities (environmental):** Monetarised damage caused by production activity not included in the product price
   * **Fixed property**: A flow-property that is stable across all identifying dimensions, and which therefore need only to be stored once for the flow or activity it belongs to, separately from the individual datapoints.
   * **Flows**: Causal, directional relationship between two activities.  Flow and exchange are synonyms.
   * **Flow-properties**: Properties of flows. This includes balanceable properties, properties for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). Other flow-properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while others may vary and therefore need to be recorded with the specific datapoint.
@@ -31,6 +24,7 @@ Priority Level of a task indicated according to the following scale:
   * **Products:** Any item explicitly included in the database
   * **Property**: Attributes/characteristics of activities or flows
   * **Raw data**: Non-raw data are defined by their explicit traceability - From what other data was this data calculated? If you cut the explicit connection then it becomes raw data again.
+  * **Recipe:** Mix of materials/products/services necessary for manufacturing a determined item contained in the database
   * **Stock**: A specific property/attribute of an activity
   * **Time**: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
 
