@@ -6,7 +6,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 <file>
 
-=== TOPIC #: rplace with specific WG and WP or DMA issue ===
+=== TOPIC #: replace with specific WG and WP or DMA issue ===
  
 -> user 1
 
@@ -14,7 +14,9 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 -> ...
 
-<file>
+</file>
+
+
 
 === TOPIC 1: DMA - Data Storage ===
  
