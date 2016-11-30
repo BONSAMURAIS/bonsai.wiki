@@ -99,7 +99,8 @@ Should the system also store matrices made with assumptions? equivalent to stori
 //Volunteer(s)/Candidate(s):// Chris Davis
 
 //Description of task://
-Using R, Chris Davis has converted the WIOD file to RDF and placed a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, and showed how this allowed queries to be made on the RDF database.
+Example: Using R, is possible to convert the WIOD database files to RDF and, placeing a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, it is possible to query on the RDF database.
+
 //Technical specifications://
 ...
 
