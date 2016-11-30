@@ -83,8 +83,8 @@ It provides, for queries concerning a single product, externalities expressed as
 //Description of task://
 Allow users to query the database using natural language free-text search
 
-//Technical specifications://
-...
+//Technical specifications:// 
+To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
