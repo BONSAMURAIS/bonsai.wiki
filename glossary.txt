@@ -2,38 +2,6 @@
 
 **PLEASE INSERT NEW ITEMS IN ALPHABETIC ORDER!** 
 
-**Activity:** 
-Making or doing something,include human activities (production,consumption, market transactions, accumulation of stocks) and environmentalmechanisms, irrespective of their economic significance
-
-**Datapoint:**
-Quantification of a specificproperty of a specific flow or activity, geographically and temporallyspecified. Includes amount, unit and uncertainty.
-
-**Dataset:** 
-...
-
-**Externalities (environmental):**
-Monetarised damage caused by production activity not included in the product price
-
-**Fixed property:**
-Property stable acrossall identifying dimensions, only needs to bestored once for the flow or activity it belongs to e.g. properties of the substance,chemical properties,etc.
-
-**Flow:**
-Causal, directional relationship betweentwo activities. Synonym of exchange.
-
-**GS1:**
-...
-
-**Price:**
-Price of the commodity in €
-
-**Priority:**
-Priority Level of a task indicated according to the following scale: 
-  * //Beta Version// = **High**; 
-  * //Release Candidate// = **Itermediate**; 
-  * //General availability// = **Low**
-
-**Products:**
-Any item explicitel included in the database
 
 **Property:**
 Attributes/characteristics ofactivities or flows
@@ -42,4 +10,36 @@ Attributes/characteristics ofactivities or flows
 Mix of materials/products/services necessary for manufacturing a determined item contained in the database
 
 **State:** product, etc.?
+
+
+  * **Activity**: making or doing something. Activities include human activities (production, consumption, market transactions, accumulation of stocks) and environmental mechanisms, irrespective of their economic significance.
+  * **Datapoint**: Quantification of a specific property of a specific flow or activity, geographically and temporally specified. Includes amount, unit and uncertainty.
+  * **Externalities (environmental):**
+Monetarised damage caused by production activity not included in the product price
+  * **Fixed property**: A flow-property that is stable across all identifying dimensions, and which therefore need only to be stored once for the flow or activity it belongs to, separately from the individual datapoints.
+  * **Flows**: Causal, directional relationship between two activities.  Flow and exchange are synonyms.
+  * **Flow-properties**: Properties of flows. This includes balanceable properties, properties for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). Other flow-properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while others may vary and therefore need to be recorded with the specific datapoint.
+  * **GS1:** ...
+  * **Location**: Point, line or face (see presentation of Chris Mutel Wednesday on defining GLO and ROW)
+  * **Macro-economic scenario**: Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the ecoinvent terminology, it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that says e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. If you want to store the results, raw data are always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
+  * **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint
+  * **Priority:**
+Priority Level of a task indicated according to the following scale: 
+ //Beta Version// = **High**; 
+ //Release Candidate// = **Itermediate**; 
+ //General availability// = **Low**
+  * **Products:** Any item explicitly included in the database
+  * **Property**: Attributes/characteristics of activities or flows
+  * **Raw data**: Non-raw data are defined by their explicit traceability - From what other data was this data calculated? If you cut the explicit connection then it becomes raw data again.
+  * **Stock**: A specific property/attribute of an activity
+  * **Time**: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
+
+References under writing: 
+  * "Toward a Practical Ontology for Socioeconomic Metabolism", Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015), JIE, forthcoming.
+  * "Contributions to an ontology for life cycle impact modelling" Weidema, Schmidt, Fantke, Janowitch , Pauliuk (and possibly more co-authors); manuscript in preparation.
+
+
+Existing ontology:
+  * The schema for OpenLCA is documented [[http://greendelta.github.io/olca-schema|here]]
+  * Some classes are already documented more extensively [[http://greendelta.github.io/olca-schema/html/FlowPropertyFactor.html]]
 
