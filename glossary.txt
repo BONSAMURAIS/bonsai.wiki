@@ -2,10 +2,6 @@
 
 **PLEASE INSERT NEW ITEMS IN ALPHABETIC ORDER!** 
 
-
-**Property:**
-Attributes/characteristics ofactivities or flows
-
   * **Activity**: making or doing something. Activities include human activities (production, consumption, market transactions, accumulation of stocks) and environmental mechanisms, irrespective of their economic significance.
   * **Datapoint**: Quantification of a specific property of a specific flow or activity, geographically and temporally specified. Includes amount, unit and uncertainty.
   * **Externalities (environmental):** Monetarised damage caused by production activity not included in the product price
@@ -16,8 +12,7 @@ Attributes/characteristics ofactivities or flows
   * **Location**: Point, line or face (see presentation of Chris Mutel Wednesday on defining GLO and ROW)
   * **Macro-economic scenario**: Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the ecoinvent terminology, it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that says e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. If you want to store the results, raw data are always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
   * **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint
-  * **Priority:**
-Priority Level of a task indicated according to the following scale: 
+  * **Priority:**Priority Level of a task indicated according to the following scale: 
  //Beta Version// = **High**; 
  //Release Candidate// = **Itermediate**; 
  //General availability// = **Low**
