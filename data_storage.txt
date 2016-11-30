@@ -61,7 +61,8 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task://
-All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format
+All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
+See [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] project for an example of RDF database development.
 
 //Technical specifications://
 
