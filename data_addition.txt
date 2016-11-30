@@ -1,6 +1,6 @@
 ====== Data addition ======
 
-
+=== Key concepts ===
   *     The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data.
   *     The requirements on data will be kept as low as possible to stimulate data supply.
   *     Quality of the data will instead be scored and reviewed subsequently.
@@ -8,23 +8,37 @@
   *     Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
   *     Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
-===== Existing code =====
+===== Data Upload Template =====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+
+//Priority:// High
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+
+Users can upload new data by following a temtemplate sample dataset to set a standard. Data will be integrated in calculations if fulfilling validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
+
+The template should provide the uploader with the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. 
+
+**Assist with matching of classifications: ** 
+The browser-based interface should allow to upload and parse xls files with process information. 
+The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine her or his process description. That helps the data provider by providing feedback on the readability of data before uploading.
+  
+Template parser should keep comments and annotations to encourage experts to supply extra information (RDF can handle this). Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info
+
+//Technical specifications://
 
   * Register multiple conflicting values for one data point with version control, any data could be mapped to a root classification (the user then defines filters, we can also define an algorithm to reach a preferred ideal version)
   * The Wikidata project has an interesting way of dealing with this - "facts" are represented as claims with a "preferred" fact being shown on Wikipedia. For data, this isn't completely about revision control - not about having a final version and then going back to previous versions, but more like having branches, multiple values from different sources.  What matters is filtering - how to pick the "preferred" data and be able to retrieve the other data for comparison. Ideas on how to do RDF with version control:[[http://answers.semanticweb.com/questions/453/how-to-implement-semantic-data-versioning|how to implemeent semantic data versioning]], [[https://www.repository.cam.ac.uk/bitstream/handle/1810/223838/ieee-lensfield.pdf;jsessionid=D06756A6053D2422EEE4EDD9D1B23CFF?sequence=1|semantic publication for vernacular e-science]], [[http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.156.6980|version control for RDF triple stores]], [[https://stackoverflow.com/questions/2116582/triplestore-with-revisions|triplestore with revisions]] and [[https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed|version control strategies]].
   * Batch editing (across activities, across flows) needs to be supported. Wikis work well for editing one page at a time; other platforms/techniques will be needed for batch editing, the [[https://github.com/cbdavis/RSemanticMediaWikiBot|R Semantic Media Wiki Bot]] by Chris Davis offers a solution.
 
-===== Missing parts =====
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
-Option to edit data
-Users should be allowed to upload new data and these will be integrated in calculations if they fulfill our validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
 
-  * Make it simple to add data to DB. Facilitate uploading of incomplete or conflicting datasets. Use templates.
-  * Browser-based interface to upload and parse xls files with process information.
-  * Specify requirements to uploader regarding the formatting of the raw data.
-  * The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine her or his process description.
-  * That helps the data provider as well, as it provides feedback on the readability of data.
-  * Bonsai should provide data templates and sample datasets to set a standard.
-  * Assist with matching of classifications.
-  * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF can handle this. Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info
+
+
 
