@@ -12,10 +12,7 @@
   * **Location**: Point, line or face (see presentation of Chris Mutel Wednesday on defining GLO and ROW)
   * **Macro-economic scenario**: Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the ecoinvent terminology, it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that says e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. If you want to store the results, raw data are always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
   * **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint
-  * **Priority:**Priority Level of a task indicated according to the following scale: 
- //Beta Version// = **High**; 
- //Release Candidate// = **Itermediate**; 
- //General availability// = **Low**
+  * **Priority:**Priority Level of a task indicated according to the following scale: //Beta Version// = **High**; //Release Candidate// = **Itermediate**; //General availability// = **Low**
   * **Products:** Any item explicitly included in the database
   * **Property**: Attributes/characteristics of activities or flows
   * **Raw data**: Non-raw data are defined by their explicit traceability - From what other data was this data calculated? If you cut the explicit connection then it becomes raw data again.
