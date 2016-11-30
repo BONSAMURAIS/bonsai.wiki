@@ -6,7 +6,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 <file>
 
-=== TOPIC #: replace with specific WG and WP or DMA issue ===
+==== TOPIC #: replace with specific WG and WP or DMA issue ====
  
 -> user 1
 
@@ -18,14 +18,14 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 
 
-=== TOPIC 1: DMA - Data Addition ===
+==== TOPIC 1: DMA - Data Addition ====
  
 -> Mic: how to get data in from different national SUTs? No work/discussion on the backend so far
 
 -> 
 
 
-=== TOPIC 2: DMA - Data Storage ===
+==== TOPIC 2: DMA - Data Storage ====
  
 -> Mic: How to differentiate 0 from non-available data ("not available") in RDF format?
 
