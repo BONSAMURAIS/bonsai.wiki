@@ -1,6 +1,6 @@
 ====== Data addition ======
 
-//**IMPORTANT:** DO NOT DUPLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTOM OF THE PAGE//
+// Please avoid duplicating task, check if a task is already existing before adding a new one. If necessary, add new tasks following the template provided at the bottom of the page.//
 
 === Key concepts ===
   *     The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data.
