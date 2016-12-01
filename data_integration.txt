@@ -23,7 +23,8 @@ Since there is no flow property that is common to all flows, the final direct re
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
--------------
+
+----------------
 
 ===== Semi authomatic matching =====
 
@@ -87,10 +88,8 @@ Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|rep
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
+----------------------
 
-===== Missing parts =====
-
-  * Unordered List ItemNext challenge would be to match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC Rev. 4]], although it groups multiple ISIC codes into single codes (are these derived from [[http://www.euklems.net/eukISIC4.shtml|KLEMS]]? compare [[http://www.euklems.net/data/09i/sources/readme_09i.txt|KLEMS codes]] to [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2|ISIC Rev. 3]]).  Then to do the disaggregation using the new dataset.
 
 
 <file>
