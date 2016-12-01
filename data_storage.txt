@@ -12,11 +12,9 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 
 //Volunteer(s)/Candidate(s):// ...
 
-//Description of task://
+//Description of task:// Data format should be RDF (Resource Description Framework), subject - predicate - object, to assign to a subject a property stated by the object; e.g.: "Production of 1 kg steel - has input of - 2 kg coal". The RDF contains supply-use data with unit and uncertainty. 
 
-Data format should be RDF (Resource Description Framework), subject - predicate - object, to assign to a subject a property stated by the object; e.g.: "Production of 1 kg steel - has input of - 2 kg coal".
-The RDF contains supply-use data with unit and uncertainty. 
-Units types and unit conversions shall be defined.
+Units types and unit conversions shall be defined. 
 Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected. 
 
 Each data entry could also be specified by location, time and determined macro-economic scenario (the latter only relevant for forecasted data to allow scenario analyses)
