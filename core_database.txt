@@ -66,6 +66,9 @@ Allow users to query the database using natural language free-text search
 //Technical specifications:// 
 To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
 
+See [[http://dbpedia.org/page/Couch|redirects]] for one means of building up a synonym list. Also, [[https://www.wikidata.org/wiki/Q219059|this wiki page]] which contains some identifiers.  
+By traversing the hierarchy of categories, we may be able to find more useful identifiers. **(???)**
+
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
