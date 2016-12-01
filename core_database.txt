@@ -11,28 +11,7 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
 
 ====== Minimum requirements of the Beta version ======
 
-
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
+//**IMPORTANT:** DO NOT DUPLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTO OF THE PAGE//
 
 ===== Web interface =====
 
