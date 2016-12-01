@@ -1,5 +1,6 @@
 ====== Data integration ======
 
+//**IMPORTANT:** DO NOT DUBLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTO OF THE PAGE//
 
 ===== Correspondence tables =====
 
@@ -13,12 +14,12 @@
 
 The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables (tables of products substitutability and complementarity) that can translate between the different naming and classifications of activities and flows. 
 
-
 Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
 
 //Technical specifications://
   * A [[glossary|common ontology]] is necessary to facilitate the integration of different data sources. A starting point could be building on existing data structures, such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
-  * Keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
+  * It is suggested to keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
+  * It is suggested to avoid making names binding for specific markets (i.e. allow different products to be substitutable, or complementary, on the same market). Example: sofa in the couch market. This information could be stored in a product-by-product table ("Cross-elasticities table").
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
@@ -49,17 +50,17 @@ Automated tools may be supplemented by gaming to complete and validate the match
 
 ===== Disaggregation routinnes =====
 
-//Priority:// Low
+//Priority:// Intermediate
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 250
 
 //Volunteer(s)/Candidate(s):// ...
 
-//Description of task://
-...
+//Description of task:// 
+Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blanks 
 
-//Technical specifications://
-...
+//Technical specifications:// 
+Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
@@ -72,6 +73,35 @@ Automated tools may be supplemented by gaming to complete and validate the match
 
 //Estimated man-hour:// ...
 
+//Volunteer(s)/Candidate(s):// Chris Mutel
+
+//Description of task:// 
+Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
+
+Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
+
+//Technical specifications://
+
+Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|topology-journal.rst]] for instructions and journal of what was done and why.
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+
+===== Missing parts =====
+
+  * Unordered List ItemNext challenge would be to match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC Rev. 4]], although it groups multiple ISIC codes into single codes (are these derived from [[http://www.euklems.net/eukISIC4.shtml|KLEMS]]? compare [[http://www.euklems.net/data/09i/sources/readme_09i.txt|KLEMS codes]] to [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2|ISIC Rev. 3]]).  Then to do the disaggregation using the new dataset.
+
+
+<file>
+
+===== Template - Replace with new task's name =====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+
+//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
+
+//Estimated man-hour:// ...
+
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task://
@@ -83,33 +113,4 @@ Automated tools may be supplemented by gaming to complete and validate the match
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
---------------------
- 
-
-Working with graph databases:
-  * LCA harmonization can be seen as part graph traversal (Is this one process represented as one or multiple connected processes in this other database?) and part text mining (Are these flows without standard identifiers nearly equivalent?)
-  * 
-
-  * Stop making names binding for markets, i.e. allow different products to be substitutable (or complementary) on the same market. Example: sofa in the couch market. This information can be stored in a product-by-product table ("Cross-elasticities table")
-
-     
-     *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
-     *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
-
-
-
-Implement tool for handling geographical location e.g. How to define the Rest of the World? Global? or Europe without Switzerland?
-  * Chris Mutel made a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|topology-journal.rst]] for instructions and journal of what was done and why.
-  * Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
-
-Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio (part of beta, use existing tools). Visualize the meaning of negative flows in an intuitive way (part of beta).
-
-
-===== Missing parts =====
-
-  * Unordered List ItemNext challenge would be to match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC Rev. 4]], although it groups multiple ISIC codes into single codes (are these derived from [[http://www.euklems.net/eukISIC4.shtml|KLEMS]]? compare [[http://www.euklems.net/data/09i/sources/readme_09i.txt|KLEMS codes]] to [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2|ISIC Rev. 3]]).  Then to do the disaggregation using the new dataset.
-  * Rules to apply on disaggregation: Misaligned classifications issue - half overlapping classifications, disaggregation would solve that, needs to be solved for beta version (Konstantin has a PIK reference for an algorithm)
-  * Convert RDF to CSV format for matrix inversion
-
-
-Aim: Search engine where people can obtain answers to simple queries like the "What is best: A match or a lighter?"
+</file>
