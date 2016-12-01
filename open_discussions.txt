@@ -1,12 +1,12 @@
 ====== Discussions ======
 //
-Please give a number to each topic and refer to specific Working Group (**WG**) and Work PAckage (**WP**) or Data Management Architecture (**DMA**) in order to contextualize the discussion. Follow the format below.//
+Please give a number to each topic and refer to specific Working Group (**WG**) and Work PAckage (**WP**) or Core Database Architecture (**CDA**) in order to contextualize the discussion. Follow the format below.//
 
 **TEMPLATE:**
 
 <file>
 
-==== TOPIC #: replace with specific WG and WP or DMA issue ====
+==== TOPIC #: replace with specific WG and WP or CDA issue ====
  
 -> user 1
 
@@ -18,20 +18,20 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 
 
-==== TOPIC 1: DMA - Data Addition ====
+==== TOPIC 1: CDA - Data Addition ====
  
 -> Mic: how to get data in from different national SUTs? No work/discussion on the backend so far
 
 -> 
 
 
-==== TOPIC 2: DMA - Data Storage ====
+==== TOPIC 2: CDA - Data Storage ====
  
 -> Mic: How to differentiate 0 from non-available data ("not available") in RDF format?
 
 -> 
 
-==== TOPIC 3: Cleaning DMA ====
+==== TOPIC 3: Cleaning CDA ====
  
 -> Mic: the text below has been cut and pasted here while sorting out the content of DMA pages; I could not elaborate and clarify the text myself and thus I was not able to re-use it in a meaningful way and /or write clear sentences to add those lines in a specific task under the DMA pages. Is anybody able to recycle the text explaining what it meant? If so delete the lines below and included them in one of the existing DMA tasks. :)
 
