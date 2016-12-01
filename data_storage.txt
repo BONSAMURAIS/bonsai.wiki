@@ -1,6 +1,6 @@
 ====== Data Storage ======
 
-//**IMPORTANT:** DO NOT DUBLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTOM OF THE PAGE//
+// Please avoid duplicating task, check if a task is already existing before adding a new one. If necessary, add new tasks following the template provided at the bottom of the page.//
 
 ===== Data format and storage =====
 
