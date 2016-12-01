@@ -6,7 +6,7 @@
 
 //Priority:// Itermediate
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 100
 
 //Volunteer(s)/Candidate(s):// ...
 
