@@ -63,6 +63,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 
 //Description of task://
 All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
+Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
 
 //Technical specifications://
