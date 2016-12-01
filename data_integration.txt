@@ -1,35 +1,102 @@
 ====== Data integration ======
 
-**Key concepts:**
-  *     The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables that can translate between the different naming and classifications of activities and flows.
-  *     Different options for software-assisted matching of data entries to the existing classifications were suggested for further investigation, both to classify data input and for querying the database using natural language free-text search.
-  *     The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
-  *     Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
+
+===== Correspondence tables =====
+
+//Priority:// Itermediate
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+
+The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables (tables of products substitutability and complementarity) that can translate between the different naming and classifications of activities and flows. 
+
+
+Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
+
+//Technical specifications://
+  * A [[glossary|common ontology]] is necessary to facilitate the integration of different data sources. A starting point could be building on existing data structures, such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
+  * Keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+-------------
+
+===== Semi authomatic matching =====
+
+//Priority:// Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
+Semi authomatic matching routinnes facilitate matching when no correspondence table exists, e.g. [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
+Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
+
+//Technical specifications://
+Example of translation  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
+
+Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+--------------------
+
+===== Disaggregation routinnes =====
+
+//Priority:// Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+...
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+------------------------
+
+ ===== Generation of custom geographic data =====
+
+//Priority:// Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+...
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+--------------------
+ 
 
 Working with graph databases:
   * LCA harmonization can be seen as part graph traversal (Is this one process represented as one or multiple connected processes in this other database?) and part text mining (Are these flows without standard identifiers nearly equivalent?)
-  * Matching graphs across different levels of aggregation (industry flows to process data)
-  * Keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
+  * 
+
   * Stop making names binding for markets, i.e. allow different products to be substitutable (or complementary) on the same market. Example: sofa in the couch market. This information can be stored in a product-by-product table ("Cross-elasticities table")
-  * Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
-===== Existing code =====
-
-Procedure to create [[glossary|common ontology]]:
-     *  Build on existing data structures such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
-     *  Translate XML schemas to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
+     
      *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
      *  Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
-     * Enter a piece of text and try to find the industrial classification that matches the queries. Facilitates semi automatic matching when no correspondence table exists, see example with [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
-     * To translate  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
-     * To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
-     * See [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] project for an example of RDF database development.
 
-To learn how to make SPARQL queries on RDF stores: 
-  * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
-  * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
-  * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
-  * The speed could be a limitation but there are possibilities to reduce the file size.
+
 
 Implement tool for handling geographical location e.g. How to define the Rest of the World? Global? or Europe without Switzerland?
   * Chris Mutel made a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|topology-journal.rst]] for instructions and journal of what was done and why.
