@@ -41,6 +41,8 @@ Template parser should keep comments and annotations to encourage experts to sup
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
+-----------------------------------
+
 
 <file>
 
