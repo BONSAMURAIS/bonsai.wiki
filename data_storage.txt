@@ -1,27 +1,6 @@
 ====== Data Storage ======
 
-
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
+//**IMPORTANT:** DO NOT DUBLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTO OF THE PAGE//
 
 ===== Data format and storage =====
 
@@ -53,8 +32,6 @@ Database size issue  Exiobase is already a Giga in size. Possibility to use [[ht
 
 ===== Data format converter =====
 
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
 //Priority:// High;
 
 //Estimated man-hour:// ...
@@ -74,8 +51,6 @@ Data format conversion is also required to convert RDF to CSV format for matrix 
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 ===== Storage of calculated product footprints data =====
-
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
 //Priority:// High;
 
@@ -133,4 +108,27 @@ A separate flow-by-flow matrix should store information on complementarity and s
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+
+<file>
+
+===== Template - Replace with new task's name =====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+
+//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+...
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+</file>
 
