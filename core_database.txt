@@ -11,7 +11,7 @@ It intend to demonstrate to the public the concept and potentials of BONSAI and 
 
 ====== Minimum requirements of the Beta version ======
 
-//**IMPORTANT:** DO NOT DUPLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTO OF THE PAGE//
+//**IMPORTANT:** DO NOT DUPLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTOM OF THE PAGE//
 
 ===== Web interface =====
 
@@ -121,17 +121,25 @@ Matching geographically specified data (???More precise, clearer?)
   * Access to RDF database: SPARQL interface
   * Footprinting from free text search: "match and lighter" interface (part of beta). See [[http://dbpedia.org/page/Couch|redirects]] for one means of building up a synonym list. Also, [[https://www.wikidata.org/wiki/Q219059|this wiki page]] which contains some identifiers.  By traversing the hierarchy of categories, we may be able to find more useful identifiers.
 
-//Before beta-release//:
-  * Impact assessment data needed for beta 
-  * Discussion and Documentation of available and assumed model uncertainty (1 week)
-  * Access to RDF database: download, API (part of beta)
+<file>
 
-Suggestions/Questions:
+===== Template - Replace with new task's name =====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
-  * Some kind of xls parser should be there. Identify numbers, system location (six dims), and metadata, and display the parsed info to the user for additional corrections. For the beta version the work amount should be less than what is required for an MSc thesis.
-  * Result: parsed dataset, unvalidated (except by uploader) and not matched to the rest of the data.
-  * Use rigid xls template for showing the parsed data, user confirms and then the template content is converted to RDF
+//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
 
-Stefano could provide the list on hybrid tables (mass balance), Konstantin documented other issues on monetary tables (monetary balance). Can we have this as explicit and harmonized assumptions in BONSAI (lessons learned from exiobase)? Suggestion: differentiate assumptions depending on data types (currently general assumptions are applied to simplify data manipulation). General rule: The number of assumptions increases with the level of disaggregation you want to reach
-  * See [[http://www.w3.org/2011/gld/wiki/images/9/98/LOD2-Linked-Open-Data-Lifecycle.jpg|LOD2]] attempt at mapping the life cycle of linked free data.
-  * See [[http://product-open-data.com/]] for data (40 h + NL 200 h)
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+...
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+</file>
+
