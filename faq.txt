@@ -1,12 +1,11 @@
 ====== FAQ ======
 //Please give a number to each question to facilitate its identification and follow the format below//
 
-=== 1 What is the purpose of an ontology and do we need it? ===
+=== 1 What is the purpose of an ontology and why do we need it? ===
 
 There are two views on this - 1) standardizing on the terms that people use and 2) creating a data structure that meets the data retrieval use cases that people have (i.e. what are the linkages between different types of data that we want to make?)
 
 === 2 How different will BONSAI be from ecoinvent and LCI databases? and how different will it be from product footprint calculators available on the net? ===
-
 
 Main difference is the open data. The combination of completeness with detail will also be unique. Having nice low-barrier interfaces is required to stimulate data supply and increase usage. By the end of the week, the modular approach to software design was also mentioned as a unique feature enabled by the open data approach. 
 
