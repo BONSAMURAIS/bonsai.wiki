@@ -1,6 +1,6 @@
 ====== Data Storage ======
 
-//**IMPORTANT:** DO NOT DUBLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTO OF THE PAGE//
+//**IMPORTANT:** DO NOT DUBLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTOM OF THE PAGE//
 
 ===== Data format and storage =====
 
@@ -78,7 +78,6 @@ Should the system also store matrices made with assumptions? equivalent to stori
 //Volunteer(s)/Candidate(s):// Chris Davis
 
 //Description of task://
-Search engine where users can obtain answers to simple queries to compare product footprints, such as compare match with lighter"
 It allows users to query the database on the web interface. Just as SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
 
 Example: Using R, is possible to convert the WIOD database files to RDF and, placeing a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, it is possible to query on the RDF database.
