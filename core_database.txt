@@ -2,135 +2,23 @@
 ====== BONSAI Beta version ======
 
 
-The BONSAI beta version reppresent a the proof-of-concept and it is essential for fund raising activities and community involvement. 
-It intend to demonstrate to the public the concept and potentials of BONSAI and its main feautures, e.g. the modular approach to software design, the low barrier to data entry with subsequent open review, the completeness (integrating MRIO and detailed data), the final footprint query interface and the transparency of the underlying data and routines.
+The BONSAI beta version reppresent a proof-of-concept and it is essential for increase community involvement and for fund raising activities. 
 
+It intends to demonstrate to the public the concept and potentials of BONSAI and its main feautures:
+  * the low barrier to data entry supported by an open data review process;
+  * the completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
+  * the final product footprint query interface;
+  * the transparency of the underlying data and routines;
+  * the modular approach to software design
+
+The picture below shows a graphical representation of the Beta version core architecture.
 
 {{:proof-of-concept.png?800|}}
 
+The following pages are dedicated to the fundamental tasks for the completion of the Beta version. Some of the tasks belong entirely or in part to Working Groups and the respective Work Packages. In this case, the task description of the Work Package would refer to the page below:
 
-====== Minimum requirements of the Beta version ======
+  * [[data_access|Data access]]
+  * [[data_addition|Data addition]]
+  * [[data_integration|Data integration]]
 
-//**IMPORTANT:** DO NOT DUPLICATE TASK. TRY TO COMPLETE/REFINE EXISTING TASKS. IF IT IS STRICTLY NECESSARY TO INCLUDE A NEW TASK DESCRIPTION THEN COPY PASTE THE TEMPLATE AT THE BOTTOM OF THE PAGE//
-
-===== Web interface =====
-
-//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
-
-//Priority://  High
-
-//Estimated man-hour:// 250h
-
-//Volunteer(s)/Candidate(s):// Manuel Klarmann (eathernity);
-
-//Description of task://
-Search, find, display and edit datasets.
-It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-===== IO database =====
-//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
-
-//Priority:// High;
-
-//Estimated man-hour:// 150h
-//Volunteer(s)/Candidate(s):// Stefano, Michele
-
-//Description of task://
- Core database IO format and minimum security issues. we are currently investigating the possibility to use EXIOBASE as a starting point.
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-
-===== Name matching =====
-//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
-
-//Priority:// High
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-Allow users to query the database using natural language free-text search
-
-//Technical specifications:// 
-To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-
-===== Linking algorithm  =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// High 
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// Stefano
-
-//Description of task://
-
-Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-==== Linking data sources====
-
-//Priority:// High 
-
-//Estimated man-hour:// 350
-
-//Volunteer(s)/Candidate(s):// Stefano
-
-//Description of task://
-
-Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (???More precise, clearer?)
-Matching geographically specified data (???More precise, clearer?)
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-  
-
--------------------------------
-
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
 
