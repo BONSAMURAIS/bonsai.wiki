@@ -1,10 +1,11 @@
+**BONSAI's wiki**
+
 [[start|Home]]
 
-**BONSAI Beta Version**
-
-[[Core database]]
-
 **Core Database Architecture**
+
+[[Core database| BONSAI Beta version]]
+
   * [[Data storage]]
   * [[Data addition]]
   * [[Data integration]]
