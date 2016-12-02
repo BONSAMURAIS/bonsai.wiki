@@ -2,6 +2,9 @@
 
 // Please avoid duplicating task, check if a task is already existing before adding a new one. If necessary, add new tasks following the template provided at the bottom of the page.//
 
+--------------------------------------------------------
+
+
 ===== Correspondence tables =====
 
 //Priority:// Itermediate
@@ -47,7 +50,55 @@ Automated tools may be supplemented by gaming to complete and validate the match
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
---------------------
+
+------------------------------------------------------------
+
+
+===== Linking algorithm  =====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+
+//Priority:// High 
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// Stefano
+
+//Description of task://
+
+Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+
+---------------------------------------------------------
+
+
+==== Linking data sources ====
+
+//Priority:// High 
+
+//Estimated man-hour:// 350
+
+//Volunteer(s)/Candidate(s):// Stefano, ...
+
+//Description of task://
+
+Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (???More precise, clearer?)
+Matching geographically specified data (???More precise, clearer?)
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+
+--------------------------------------------------
+
 
 ===== Disaggregation routinnes =====
 
