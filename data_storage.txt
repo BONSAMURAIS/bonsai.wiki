@@ -1,6 +1,46 @@
 ====== Data Storage ======
 
-// Please avoid duplicating task, check if a task is already existing before adding a new one. If necessary, add new tasks following the template provided at the bottom of the page.//
+// Please avoid duplicating task, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
+
+===== IO database =====
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
+
+//Priority:// High;
+
+//Estimated man-hour:// 150h
+//Volunteer(s)/Candidate(s):// Stefano, Michele
+
+//Description of task://
+ Core database IO format and minimum security issues. we are currently investigating the possibility to use EXIOBASE as a starting point.
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+--------------------------------------------------------
+
+
+===== Name matching =====
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
+
+//Priority:// High
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+Allow users to query the database using natural language free-text search
+
+//Technical specifications:// 
+To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+--------------------------------------------------------
 
 ===== Data format and storage =====
 
@@ -24,11 +64,14 @@ Each data entry could also be specified by location, time and determined macro-e
 Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
 For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
 
+//Questions/Discussions://
+
 === Data Storage ===
 Database size issue  Exiobase is already a Giga in size. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a differential of the data? Basically have something that can record the changes that have been done without having to store a whole new copy in the database.
 
-//Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+------------------------------------------------
 
 ===== Data format converter =====
 
@@ -50,6 +93,9 @@ Data format conversion is also required to convert RDF to CSV format for matrix 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
+
+------------------------------------------------
+
 ===== Storage of calculated product footprints data =====
 
 //Priority:// High;
@@ -69,6 +115,8 @@ Besides the core database BONSAI will store algorithms and software code for est
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 Should the system also store matrices made with assumptions? equivalent to storing two data types, one on data and the other on the modelling e.g. if we have data on consumption but no data on production then we need import data.The assumptions can also be stored in the data cloud
 
+
+----------------------------------------------------------------
 ===== Query parsel =====
 
 //Priority:// High;
