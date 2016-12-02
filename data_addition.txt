@@ -10,6 +10,36 @@
   *     Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
   *     Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
+-----------------------------------------------------
+
+===== Web interface =====
+
+//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
+
+//Priority://  High
+
+//Estimated man-hour:// 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)
+
+//Volunteer(s)/Candidate(s):// (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann
+
+//Description of task://
+Search, find, display and edit datasets.
+It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
+
+//Technical specifications://
+
+Graphics :
+  * visualizing the two products side by side.
+  * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
+  * visualizing one product in comparison with the best performing 20% of all products of the same category
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+
+-----------------------------------------------------------
+
+
 ===== Data Upload Template =====
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
