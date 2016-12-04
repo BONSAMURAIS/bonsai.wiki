@@ -1,6 +1,6 @@
 ====== Data Storage ======
 
-// Please avoid duplicating task, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
+// Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
 
 ===== IO database =====
 //Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
