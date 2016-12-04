@@ -1,6 +1,6 @@
 ====== GLOSSARY ======
 
-**PLEASE INSERT NEW ITEMS IN ALPHABETIC ORDER!** 
+//Please insert new items in alphabetic order. Thank you.//
 
   * **Activity**: making or doing something. Activities include human activities (production, consumption, market transactions, accumulation of stocks) and environmental mechanisms, irrespective of their economic significance.
   * **Datapoint**: Quantification of a specific property of a specific flow or activity, geographically and temporally specified. Includes amount, unit and uncertainty.
