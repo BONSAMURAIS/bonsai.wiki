@@ -6,7 +6,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 <file>
 
-==== # replace with specific WG and WP or CDA issue ====
+==== # specify WG and WP or CDA issue ====
  
 -> user 1
 
