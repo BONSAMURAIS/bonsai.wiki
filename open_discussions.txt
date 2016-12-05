@@ -36,7 +36,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ==== TOPIC 3: Cleaning CDA ====
  
--> Mic: the text below has been cut and pasted here while sorting out the content of DMA pages; I could not elaborate and clarify the text myself and thus I was not able to re-use it in a meaningful way and /or write clear sentences to add those lines in a specific task under the DMA pages. Is anybody able to recycle the text explaining what it meant? If so delete the lines below and included them in one of the existing DMA tasks. :)
+-> Mic: the text below has been cut and pasted here while sorting out the content of CDA pages; I could not elaborate and clarify the text myself and thus I was not able to re-use it in a meaningful way and /or write clear sentences to add those lines in a specific task under the CDA pages. Is anybody able to recycle the text explaining what it meant? If so delete the lines below and included them in one of the existing CDA tasks. :)
 
   * Unordered List ItemAdd-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
   * Unordered List ItemExamples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
