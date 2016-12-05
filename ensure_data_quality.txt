@@ -60,10 +60,7 @@ http://dx.doi.org/10.1162%2F10881980052541981
 
 
 
-===== Template - Replace with new task's name =====
-
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
+//Priority:// Itermediate;
 
 //Estimated man-hour:// ...
 
