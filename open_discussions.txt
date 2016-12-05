@@ -64,7 +64,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ==== 6 CDA, Data upload ====
 
--> Manuel: How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?
+-> How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?
 
 -> All balances do not have to be complete in order to get sensible reults: Thus allow data entry without editing (but with validation/plausibility check) and store mis-balances as a work item
   * If a user wants to make a change and see how that changes the overall results: This is not a standard BONSAI deliverable. Expert users can download BONSAI as a background database, and use that for experimentation. 
@@ -73,9 +73,12 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
 
-==== 7 ... ====
+==== 7 CDA, Data upload ====
 
--> 
+-> What sort of provenance checks need to be done on public edits?
+
+->[[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
+We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
 ------------------------------------------------------------
 ==== 8 ... ====
