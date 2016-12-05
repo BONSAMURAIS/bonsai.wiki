@@ -32,7 +32,7 @@
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task://
-Allow users to query the database using natural language free-text search
+Match between user querys and the database available products. Allow users to query the database using natural language free-text search
 
 //Technical specifications:// 
 To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
