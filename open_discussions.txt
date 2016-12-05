@@ -62,9 +62,9 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
 
-==== TOPIC 6: ... ====
+==== TOPIC 6: CDA, Data upload ====
 
--> 
+-> Manuel: How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?
 
 ------------------------------------------------------------
 
