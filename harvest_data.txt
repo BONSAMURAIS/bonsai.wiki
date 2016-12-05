@@ -154,30 +154,15 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 
  ====== Data Provider Interface ======
 
-* Make it simple to add data to database. Facilitate uploading of incomplete or conflicting datasets. Use templates.
-  * Browser-based interface to upload and parse xls files with process information.
-  * Specify requirements to uploader regarding the formatting of the raw data.
-  * The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the database parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine her or his process description.
-  * That helps the data provider as well, as it provides feedback on the readability of data.
-  * Bonsai should provide data templates and sample datasets to set a standard.
-  * Assist with matching of classifications.
-  * Try to encourage experts to supply extra information: Template parser should keep comments and annotations. RDF ([[https://www.w3.org/RDF/]]) can handle this.
-  * Follow the limitation of ecoinvent that only accepts datasets that cover a time period of minimum 1 year.
+ ===== Data upload template =====
 
-Three options: 
-  - Take extra data, user provides label (suggestions are provided from drop-down), 
-  - Just store additional data without user refinement), 
-  - Discard additional information
+See Task **Data upload template** in [[data_addition|Data addition]]
 
-//How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?// 
+ ====== Data upload ======
 
-All balances do not have to be complete in order to get sensible reults: Thus allow data entry without editing (but with validation/plausibility check) and store mis-balances as a work item.
-  * If a user wants to make a change and see how that changes the overall results: This is not a standard BONSAI deliverable. Expert users can download BONSAI as a background database, and use that for experimentation. 
-  * Data added to Wikipedia is about general knowledge whereas data added to BONSAI needs to be integrated within an IO-framework; so there are more validation requirements.
+See Task **Data upload interface** in [[data_addition|Data addition]]
 
-//What sort of provenance checks need to be done on public edits?//
-  * [[https://www.mediawiki.org/wiki/Extension:FlaggedRevs|Flagged reviews]] is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified.
-  * We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
+
 
 **Action points:**
   * Excel template --> parsing to RDF store (Stefan)
