@@ -27,7 +27,7 @@
 
 //Priority:// High
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 120
 
 //Volunteer(s)/Candidate(s):// ...
 
@@ -48,7 +48,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 
 //Priority:// High;
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 70
 
 //Volunteer(s)/Candidate(s):// ...
 
@@ -77,7 +77,7 @@ Database size issue  Exiobase is already a Giga in size. Possibility to use [[ht
 
 //Priority:// High;
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 100
 
 //Volunteer(s)/Candidate(s):// ...
 
@@ -100,7 +100,7 @@ Data format conversion is also required to convert RDF to CSV format for matrix 
 
 //Priority:// High;
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 50
 
 //Volunteer(s)/Candidate(s):// ...
 
@@ -121,7 +121,7 @@ Should the system also store matrices made with assumptions? equivalent to stori
 
 //Priority:// High;
 
-//Estimated man-hour:// ...
+//Estimated man-hour:// 150
 
 //Volunteer(s)/Candidate(s):// Chris Davis
 
