@@ -28,7 +28,10 @@
 
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
 
-//Technical specifications://
+//Technical specifications:// Graphics:
+  * visualizing the two products side by side.
+  * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
+  * visualizing one product in comparison with the best performing 20% of all products of the same category
 
 //Questions/Discussions:// 
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
@@ -38,10 +41,7 @@ It provides, for queries concerning a single product, externalities expressed as
 
 //Description of task:// Search, find, display and edit datasets.
 
-//Technical specifications:// Graphics:
-  * visualizing the two products side by side.
-  * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
-  * visualizing one product in comparison with the best performing 20% of all products of the same category
+//Technical specifications:// 
 
 //Questions/Discussions://
 
