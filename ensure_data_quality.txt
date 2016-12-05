@@ -96,16 +96,33 @@ http://dx.doi.org/10.1162%2F10881980052541981
 
 ====== Data review ======
 
-  * Integral part of the 'game' for supplying new data. Validation at the data point / field level. Only yes/no decisions. Review also suggestions from automatic routines. Make corrections and store these in a log entry.
-  * For large datasets, an expert reviewer rather than 'gamers' would be needed. Reviewers should be supported by software that screen the dataset for strange things.
-  * For the beta version: Reviewer logs in and acknowledges or dis-acknowledges the dataset. The gaming approach could also be implemented for the beta version. 
-  * Anonymous reviewing could be allowed if the impact of the dataset on the regional totals is below a certain threshold.
+===== Data review procedure =====
 
-**Action points:**
-  * Allow editing of user contributed data (these need to be tagged in order to keep separate from data scraped from external databases): Consider if this should for the beta only be via uploading a correcting excel file, or if editing via Wiki is an option
-  * Possibility for a simple 'game' (only yes/no decisions) for review at the data point / field level. Store these in a log entry.
-  * For additions and edits that change results beyond a set threshold: Define the threshold and review requirements
-  * Reviews should be supported by software that screen the dataset for strange things.
+//Priority:// Intermediate
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task:// 
+A crucial feature to supply new data is to allow editing of user contributed data. User contribution should be tagged in order to distinguish them from data scraped from external databases.
+
+For validation at the data point/field level, review should be a simple yes/no decisions based on a gaming approach. Once corrections are made they are recorded in a log entry. Anonymous reviewing could be allowed if the impact of the dataset on the regional totals is below a certain threshold. A threshold and review requirements should threfore be defined.
+
+Review of large datasets should instead be performed by expert reviewer rather than through a gaming approach. 
+
+Reviewers should be supported by software that screen the dataset detecting anomalous data. 
+To provide incentive to review data, a reviewer's log should also be present to record users' feedback, i.e. the user acknowledge/dis-acknowledges the dataset. 
+
+
+//Technical specifications://
+  * Designing software scanning for anomalies in the datasets to be submitted to users for validation/correction.
+  * Investigate potential for from automatic corrections routines.
+
+//Questions/Discussions://
+Would data editing possibly be supported by the wiki?
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
 
 ----------------------------------------------
 
