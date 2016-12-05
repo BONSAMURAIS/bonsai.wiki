@@ -61,6 +61,8 @@ Each data entry could also be specified by location, time and determined macro-e
 
 //Technical specifications://
 
+User data entry should include Metadata to keep track of who did what and when. Everything that is not needed to make data useful.
+
 Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
 For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
 
