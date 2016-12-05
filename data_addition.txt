@@ -113,12 +113,14 @@ XML schemas can  be translated to RDF/OWL via XSLT [[https://github.com/cbdavis/
   * Excel template --> parsing to RDF store (Stefan)
   * Ecospold2 files --> parsing to RDF store (Chris Mutel) 
   * ILCD files --> parsing to RDF store? (start with https://github.com/cbdavis/ILCD-to-RDF)
+Browser-integration of the above is required.
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
 ------------------------------------------------
+
 
 <file>
 
