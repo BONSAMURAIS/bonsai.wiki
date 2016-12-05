@@ -1,19 +1,18 @@
 **BONSAI**
 
-[[start|Home]]
+**[[start|Home]]**
 
 **Core Database Architecture**
 
-[[Core database| BONSAI Beta version]]
+**[[Core database| BONSAI Beta version]]**
 
   * [[Data storage]]
   * [[Data addition]]
   * [[Data integration]]
 
-**Working Groups &
-Work Packages**
+**Working Groups & Work Packages**
 
-[[Working Groups:]]
+**[[Working Groups:]]**
 
   * [[harvest_data|Harvest Data]]
   * [[ensure_data_quality|Ensure Data Quality]]
