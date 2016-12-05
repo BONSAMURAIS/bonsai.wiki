@@ -6,7 +6,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 <file>
 
-==== TOPIC #: replace with specific WG and WP or CDA issue ====
+==== # replace with specific WG and WP or CDA issue ====
  
 -> user 1
 
@@ -18,7 +18,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
 
-==== TOPIC 1: CDA - Data Addition ====
+==== 1 CDA - Data Addition ====
  
 -> Mic: how to get data in from different national SUTs? No work/discussion on the backend so far
 
@@ -26,7 +26,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
 
-==== TOPIC 2: CDA - Data Storage ====
+==== 2 CDA - Data Storage ====
  
 -> Mic: How to differentiate 0 from non-available data ("not available") in RDF format?
 
@@ -34,7 +34,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
 
-==== TOPIC 3: Cleaning CDA ====
+==== 3 Cleaning CDA ====
  
 -> Mic: the text below has been cut and pasted here while sorting out the content of CDA pages; I could not elaborate and clarify the text myself and thus I was not able to re-use it in a meaningful way and /or write clear sentences to add those lines in a specific task under the CDA pages. Is anybody able to recycle the text explaining what it meant? If so delete the lines below and included them in one of the existing CDA tasks. :)
 
@@ -48,7 +48,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
  
-==== TOPIC 4: WG Harvest data; WP IO database ====
+==== 4 WG Harvest data; WP IO database ====
  
 -> Manuel: If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?
 
@@ -56,35 +56,35 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 ------------------------------------------------------------
 
-==== TOPIC 5: WG IO Framework, WP Unit converter ====
+==== 5 WG IO Framework, WP Unit converter ====
 
 -> edit technical specification; could not make sense of the old text;
 
 ------------------------------------------------------------
 
-==== TOPIC 6: CDA, Data upload ====
+==== 6 CDA, Data upload ====
 
 -> Manuel: How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?
 
 ------------------------------------------------------------
 
-==== TOPIC 7: ... ====
+==== 7 ... ====
 
 -> 
 
 ------------------------------------------------------------
-==== TOPIC 8: ... ====
+==== 8 ... ====
 
 -> 
 
 ------------------------------------------------------------
-==== TOPIC 9: ... ====
+==== 9 ... ====
 
 -> 
 
 ------------------------------------------------------------
 
-==== TOPIC 10: ... ====
+==== 1: ... ====
 
 -> 
 
