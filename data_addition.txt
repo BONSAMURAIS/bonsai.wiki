@@ -60,7 +60,7 @@ Three options:
 
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
-//Questions/Discussions://
+//Questions/Discussions:// [[open_discussions|Discussions]] #6, #7
 
 -----------------------------------------------------------
 
