@@ -50,8 +50,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task://
-
-Users can upload new data by following a temtemplate sample dataset to set a standard. Data will be integrated in calculations if fulfilling validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
+The template facilitates users' data upload to database. Users should be able to upload new data by following a temtemplate sample dataset to set a standard. Data will be integrated in calculations if fulfilling validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
 
 The template should provide the uploader with the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. 
 
