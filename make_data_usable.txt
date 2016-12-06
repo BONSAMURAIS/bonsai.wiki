@@ -1,50 +1,115 @@
 ====== Product System Algorithms ======
 
 
-All work on the RDF level:
-  * Interaction between global and local datasets  (handles production volume conflicts)
-  * Interaction between datasets for different time periods (forecasting)
-  * Temporal linking (stock modelling)
-∑	Temporal linking of (waste treatment) datasets (handles flows between activities with different time periods)
-∑	Handling of temporal delays in impact pathways
-  * Propagation of uncertainty (from raw data to calculated/reconciled data)
-  * Propagation of flow properties (propagates e.g. wood density; heating values from supplying activity to receiving activity or vice versa and handles conflicts between such property information)
-  * Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database 
-∑	Disaggregation (subtraction) routines for industries, commodities, ...
-∑	Gap-filling algorithms
-∑	Attaching quality-scores to conflicting data from competing sources
-∑	Handling interaction between flow-property layers 
-∑	Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
-  * Routines for markets and marginal production mixes (Marginal suppliers as weighted average of the suppliers that can change their capacity)   
-  * Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
-  * Balancing, validation, reprocessing occuring after filtering. Mass balance check (cross check with FAO stats). Give feedback to the filtering mechanism. Avoiding double counting. All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
+// Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
+
+------------------------------------------------------
+
+===== Datasets interaction algorithms =====
+
+Algothms handling the interaction between:
+  * global and local datasets, e.g. production volume conflicts;
+  * datasets for different time periods for now-casting and scenarios forecasting purposes and the temporal linkinkg of data for stock modelling (see "Storing stock data" in [[harvest_data|Big Data Harvesting]]. 
+  * the temporal linking of waste treatment datasets, e.g. handles flows between activities with different time periods
+  * Handling of temporal delays in impact pathways
+
+------------------------------------------------------
+
+===== Uncertainty & flow properties propagation =====
+
+//Priority:// Itermediate;
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s)://
+
+//Description of task://
+
+Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
+
+===== Disaggregation routinnes =====
+See Disaggregation routinnes in [[data_integration|Data integration]]
+
+===== Re-balancing routinnes =====
+
+//Priority:// Low;
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s)://
+
+//Description of task://
+
+Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
+Balancing, validation, reprocessing occuring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
+
+//Technical specifications://
+Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
+//Questions/Discussions://
+
+===== SUT gap-filling & correction routinnes =====
+
+//Priority:// Itermediate;
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// Stefano, Konstantin
+
+//Description of task://
+
+Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
+Make explicit the currently applied procedures to identify missing data and correct errors in SUTs (Konstantin and Stefano)
+
+Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format shoul then be store in RDF as global vectors applicable to all countries. 
+Algorithms could be made more sector or country-specific to improve the quality of the estimates.
+
+//Technical specifications://
+
+Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [[http://dx.doi.org/10.1080/09535314.2014.987731|Wenz et al 2015]] and [[http://www.mdpi.com/2071-1050/7/1/138|Wood et al 2014]] to get started.
+
+//Questions/Discussions://
+
+--------------------------------------------------------------
+
+ ===== Generation of custom geographic data =====
+
+//Priority:// Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// Chris Mutel
+
+//Description of task:// 
+Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
+
+Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
+
+//Technical specifications://
+
+Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|topology-journal.rst]] for instructions and journal of what was done and why.
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+----------------------
+  * Routines for markets and marginal production mixes (Marginal suppliers as weighted average of the suppliers that can change their capacity)
+  * 
   * Analyzing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
-  * Procedures for generating data for future macroeconomic scenarios
-  * Conversion of SUT to IO table (csv file)
+
   * How to create more efficient algorithms?  Much of machine learning relies on gradient descent algorithms that run on GPUs, and there are many packages that allow for working with matrix data directly [[https://github.com/torch/torch7/blob/master/doc/maths.md|see Torch packages maths.md]].  Are there aspects of these that can be reused?
   * Using algorithms for quality scoring and consolidation
 
-Existing code
-
-Make explicit the currently applied procedures to identify missing data and correct errors in SUTs (Konstantin and Stefano)
-
 **Action points:**
   * Routine to convert RDF to csv format for matrix inversion; Implement matrix inversion routine (Chris Mutel)
-  * Disaggregation (subtraction) and gap-filling algorithms (for creation of complete matrix; does not have to be stored in RDF store): Use breakdowns of products and activities from countries with detailed data, and store these in RDF store as global vectors that would be applicable to all countries. Algorithms could be made more sector- or country-specific when this is thought to improve the quality of the estimates. Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [[http://dx.doi.org/10.1080/09535314.2014.987731|Wenz et al 2015]] and [[http://www.mdpi.com/2071-1050/7/1/138|Wood et al 2014]] to get started.
+  * 
   * Store balancing errors as separate vectors (re-balancing only used as last resort).
   * Implement validations required to deal with all possible co-production situations. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT. (Bo, Stefan, Konstantin, Stefano)
   * Attaching quality-scores to conflicting data from competing sources
   * Handling interaction between flow-property layers 
   * Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
-  * Interaction between datasets for different time periods (now-casting and forecasting)
-  * Interaction between global and local datasets  (handles production volume conflicts)
-  * Temporal linking (stock modelling): Temporal linking of (waste treatment) datasets (handles flows between activities with different time periods), Handling of temporal delays in impact pathways
-  * Propagation of uncertainty (from raw data to calculated/reconciled data)
-  * Propagation of flow properties (propagates e.g. wood density; heating values from supplying activity to receiving activity or vice versa and handles conflicts between such property information)
-  * Procedures for generating data for future macroeconomic scenarios
+
+
  
-
-
 ====== Data access ======
 
 **Action points:**
@@ -66,3 +131,29 @@ Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to ot
   * The purpose of establish strong links to user communities, is that the more users, the stronger the interest in maintaining and improving the database (long term) 
   * Address CGE modellers: cross-elasticities can be interesting, dynamic aspects, scenario vs. short-term perturbation
   * Address detailed IAM modellers: MARKAL, IMAGE, ...
+
+
+<file>
+
+===== Template - Replace with new task's name =====
+Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+
+//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+...
+
+//Technical specifications://
+...
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+</file>
+
+
+
