@@ -119,30 +119,6 @@ Disaggregation would solve problem of misaligned classifications and/or half ove
 
 ------------------------
 
- ===== Generation of custom geographic data =====
-
-//Priority:// Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// Chris Mutel
-
-//Description of task:// 
-Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
-
-Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
-
-//Technical specifications://
-
-Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|topology-journal.rst]] for instructions and journal of what was done and why.
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-----------------------
-
-
-
 <file>
 
 ===== Template - Replace with new task's name =====
