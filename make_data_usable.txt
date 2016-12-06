@@ -163,9 +163,12 @@ See Data download interface in [[data_access|Data access]]
 
 ====== User community group ======
 
-  * The purpose of establish strong links to user communities, is that the more users, the stronger the interest in maintaining and improving the database (long term) 
+The purpose is to support specific user communities, both within the existing LCA/footprint community and outside (for example in the material flow and economic modelling communities), in designing web-tools for interacting with the basic data of the BONSAI database. A higher number of users increases the interest in maintaintn and improving the database.
+
+The aim is to allow users to specify additional data filters and system algorithms for specific needs (for example, using only data that have been additionally reviewed, algorithms that support specific legal requirements, and commercial add-ons to the otherwise Open Source database). 
+
   * Address CGE modellers: cross-elasticities can be interesting, dynamic aspects, scenario vs. short-term perturbation
-  * Address detailed IAM modellers: MARKAL, IMAGE, ...
+  * Address detailed IAM modellers: MARKAL, IMAGE. 
 
 
 ---------------------------------------------------
