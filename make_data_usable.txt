@@ -7,11 +7,24 @@
 
 ===== Datasets interaction algorithms =====
 
+//Priority:// Itermediate;
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s)://
+
+//Description of task
+
 Algothms handling the interaction between:
   * global and local datasets, e.g. production volume conflicts;
   * datasets for different time periods for now-casting and scenarios forecasting purposes and the temporal linkinkg of data for stock modelling (see "Storing stock data" in [[harvest_data|Big Data Harvesting]]. 
   * the temporal linking of waste treatment datasets, e.g. handles flows between activities with different time periods
   * Handling of temporal delays in impact pathways
+
+//Technical specifications://
+
+//Questions/Discussions://
+
 
 ------------------------------------------------------
 
@@ -27,8 +40,18 @@ Algothms handling the interaction between:
 
 Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
 
+//Technical specifications://
+
+//Questions/Discussions://
+
+----------------------------------------------------
+
 ===== Disaggregation routinnes =====
+
 See Disaggregation routinnes in [[data_integration|Data integration]]
+
+-----------------------------------------------------
+
 
 ===== Re-balancing routinnes =====
 
@@ -44,8 +67,16 @@ Routines to combine data from different sources, years, classifications, layers,
 Balancing, validation, reprocessing occuring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
 
 //Technical specifications://
-Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
+
+Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units
+
+Store balancing errors as separate vectors (re-balancing only used as last resort).
+
 //Questions/Discussions://
+
+
+----------------------------------------------------------
+
 
 ===== SUT gap-filling & correction routinnes =====
 
@@ -58,14 +89,15 @@ Give feedback to the filtering mechanism.  All balancing (mass and monetary can 
 //Description of task://
 
 Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
-Make explicit the currently applied procedures to identify missing data and correct errors in SUTs (Konstantin and Stefano)
+Make explicit the currently applied procedures to identify missing data and correct errors in SUTs 
 
 Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format shoul then be store in RDF as global vectors applicable to all countries. 
 Algorithms could be made more sector or country-specific to improve the quality of the estimates.
 
 //Technical specifications://
 
-Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [[http://dx.doi.org/10.1080/09535314.2014.987731|Wenz et al 2015]] and [[http://www.mdpi.com/2071-1050/7/1/138|Wood et al 2014]] to get started.
+  * Analyzing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
+  * Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [[http://dx.doi.org/10.1080/09535314.2014.987731|Wenz et al 2015]] and [[http://www.mdpi.com/2071-1050/7/1/138|Wood et al 2014]] to get started.
 
 //Questions/Discussions://
 
@@ -92,38 +124,41 @@ Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|rep
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 ----------------------
-  * Routines for markets and marginal production mixes (Marginal suppliers as weighted average of the suppliers that can change their capacity)
-  * 
-  * Analyzing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
-
-  * How to create more efficient algorithms?  Much of machine learning relies on gradient descent algorithms that run on GPUs, and there are many packages that allow for working with matrix data directly [[https://github.com/torch/torch7/blob/master/doc/maths.md|see Torch packages maths.md]].  Are there aspects of these that can be reused?
-  * Using algorithms for quality scoring and consolidation
-
-**Action points:**
-  * Routine to convert RDF to csv format for matrix inversion; Implement matrix inversion routine (Chris Mutel)
-  * 
-  * Store balancing errors as separate vectors (re-balancing only used as last resort).
-  * Implement validations required to deal with all possible co-production situations. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT. (Bo, Stefan, Konstantin, Stefano)
-  * Attaching quality-scores to conflicting data from competing sources
-  * Handling interaction between flow-property layers 
-  * Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
-
-
  
-====== Data access ======
+ ===== Markets and marginal production mixes routines =====
 
-**Action points:**
-  * Option to download database, Application Programming Interface (part of beta)
-  * SPARQL interface - (part of beta) - add possibility to filter by license, be able to include only free information, only get data by a particular user (include reprocessing of data after filtering)
-  * See Research Data Alliance recommendations on [[https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf|Data citation of evolving data]].
-  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio, visualize the meaning of negative flows in an intuitive way
-  * "match and lighter" interface: Free text interface with query parser on pre-calculated footprints(person yet unidentified)
-  * Extract data from SUT, using graphical user interface with pre-defined queries; users only see the download link
-  * Generally improve interfaces - User Interface Design, Human Computer Interaction - this is very complex data with very complex operations occurring on it - can we create a better way of interacting with this whole process.
+//Priority:// Low
+
+//Estimated man-hour:// ...
+
+//Volunteer(s)/Candidate(s):// Bo, Stefan, Konstantin, Stefano
+
+//Description of task:// 
+
+Routines for markets and marginal production mixes. Identify marginal suppliers as weighted average of the suppliers that can change their capacity.
+
+//Technical specifications:// 
+
+Implement validations required to deal with all possible co-production situations. 
+Represent marginal suppliers in matrix form to match SUT. 
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
-Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [[http://www.wolframalpha.com/participate/factsfigures.html|Wolfram Alpha]] (open for any additional data source).
+----------------------------------------------------------------------
+ 
+ ====== Data access ======
 
+
+ ==== Data download interface ====
+
+See Data download interface in [[data_access|Data access]]
+
+  * Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [[http://www.wolframalpha.com/participate/factsfigures.html|Wolfram Alpha]] (open for any additional data source).
+
+
+---------------------------------------------------
 
 
 ====== User community group ======
@@ -131,6 +166,9 @@ Long term: To introduce BONSAI data into wikipedia, BONSAI could be linked to ot
   * The purpose of establish strong links to user communities, is that the more users, the stronger the interest in maintaining and improving the database (long term) 
   * Address CGE modellers: cross-elasticities can be interesting, dynamic aspects, scenario vs. short-term perturbation
   * Address detailed IAM modellers: MARKAL, IMAGE, ...
+
+
+---------------------------------------------------
 
 
 <file>
