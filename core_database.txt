@@ -2,7 +2,7 @@
 ====== BONSAI Beta version ======
 
 
-The BONSAI beta version reppresent a proof-of-concept and it is essential for increase community involvement and for fund raising activities. 
+The BONSAI beta version represent a proof-of-concept and it is essential to increase community involvement and for fund raising activities. 
 
 It intends to demonstrate to the public the concept and potentials of BONSAI and its main feautures:
   * the low barrier to data entry supported by an open data review process;
