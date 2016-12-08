@@ -11,7 +11,7 @@
 //Volunteer(s)/Candidate(s):// Stefano, Michele
 
 //Description of task://
- Core database IO format and minimum security issues. we are currently investigating the possibility to use EXIOBASE as a starting point by: getting in contact with the EXIOBASE consortium; getting in contact with IEA for data copyright issues. 
+Core IO database, clarification of licensing and minimum security issues. We are currently investigating the possibility to use EXIOBASE as a starting point by: getting in contact with the EXIOBASE consortium; getting in contact with IEA for data copyright issues. 
 
 //Technical specifications://
 Alternatives to EXIOBASE should be identified as the possibility not to be granted permission for officially use the database are real. An alternative could be "re-create" EXIOBASE in house in cooperation with NTNU
