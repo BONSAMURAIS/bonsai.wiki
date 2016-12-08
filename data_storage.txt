@@ -14,7 +14,7 @@
  Core database IO format and minimum security issues. we are currently investigating the possibility to use EXIOBASE as a starting point by: getting in contact with the EXIOBASE consortium; getting in contact with IEA for data copyright issues. 
 
 //Technical specifications://
-Alternatives to EXIOBASE should be identified as the possibility not to be granted permission for officially use the database are real. An alternative could be "re-create" EXIOBASE in house starting in cooperation with NTNU
+Alternatives to EXIOBASE should be identified as the possibility not to be granted permission for officially use the database are real. An alternative could be "re-create" EXIOBASE in house in cooperation with NTNU
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
