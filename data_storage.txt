@@ -58,6 +58,8 @@ Each data entry could also be specified by location, time and determined macro-e
 
 //Technical specifications://
 
+JSON API are available for querying and accessing dataset information also in RDF format.
+    
 Units types and unit conversions shall be defined. 
 Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected.
 
