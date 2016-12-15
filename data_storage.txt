@@ -58,7 +58,8 @@ Each data entry could also be specified by location, time and determined macro-e
 
 //Technical specifications://
 
-JSON API are available for querying and accessing dataset information also in RDF format.
+Data in RDF format, e.g. data of a semantic mediawiki, do not have to remain in that format, e.g. within the wiki; they can easily be exported via formats like CSV and JSON. This enables an semanic mediawiki to serve as a data source for other applications, or, in the case of enterprise usages, to take over the role that a relational database would normally play.
+JSON API are also available for querying and accessing dataset information also in RDF format (see [[http://ckan.org/features/#store|CKAN]]).
     
 Units types and unit conversions shall be defined. 
 Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected.
