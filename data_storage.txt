@@ -165,7 +165,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 ...
 
 //Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+(To make an issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. Here, you simply copy the link)
 
 </file>
 
