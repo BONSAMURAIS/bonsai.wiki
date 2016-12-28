@@ -2,22 +2,24 @@
 
 //Please insert new items in alphabetic order. Thank you.//
 
-  * **Activity**: making or doing something. Activities include human activities (production, consumption, market transactions, accumulation of stocks) and environmental mechanisms, irrespective of their economic significance.
+  * **Activity**: making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance.
   * **Datapoint**: Quantification of a specific property of a specific object, activity or flow; geographically and temporally specified. Has amount, unit and uncertainty.
   * **Exchange**: See "Flow" 
   * **Externalities (environmental):** Monetarised damages caused by a human activity and not included in the product price
   * **Fixed property**: A flow-property that is stable across all identifying dimensions, and which therefore need only to be stored once for the object or activity it belongs to, separately from the individual datapoints.
-  * **Flows**: Causal, directional relationship between two activities.  Flow and exchange are synonyms.
+  * **Flow**: Causal, directional relationship between two activities.  Flow and exchange are synonyms. The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs.
   * **Flow-properties**: Properties of flows. This includes balanceable properties, properties for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). Other flow-properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while others may vary and therefore need to be recorded with the specific datapoint.
+  * **Impact**: Causal, directional relationship between an activity and an environmental issue of concern.
   * **Location**: Point, line or face
   * **Macro-economic scenario**: Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the [[http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf|ecoinvent terminology]], it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
   * **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint
+  * **Object:**  Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock).
   * **Priority:**Priority Level of a task indicated according to the following scale: //Beta Version// = **High**; //Release Candidate// = **Itermediate**; //General availability// = **Low**
   * **Product:** Activity output with a positive either market or non-market value (utility). Sub-divided in goods (tangible products) and services (intangible products). Examples of products with a non-market value: Household childcare; internal by-products that later are transformed to products with a market value. Products of one activity can be intermediate inputs to another activity.
   * **Production function**: The inputs and outputs of an activity, given per product output.
   * **Property**: Attributes/characteristics of objects, activities or flows
   * **Raw data**: Data that cannot be traced further back as derived from other data. Non-raw data are defined by their explicit traceability: "From what other data was this data calculated?" If you cut the explicit connection, then such data becomes raw data again (which is of course not desirable).
-  * **Stock**: A specific property/attribute of an activity
+  * **Stock**: The accumulated input minus the accumulated output of a stock accumulation activity.
   * **Time**: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
 
 References under writing: 
