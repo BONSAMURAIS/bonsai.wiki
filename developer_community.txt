@@ -12,7 +12,7 @@ List of the developers who defined the scope of the data and algorithms to be st
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
 
-The other involved developers are:
+Other involved developers are:
 
   * Radek Lonka from Norwegian University of Science and Technology, Trondheim
   * Richard Wood from NTNU
@@ -32,6 +32,4 @@ Coordination with sister initiatives:
   * Contact Computable General Equilibrium modellers
   * Contact Integrated Assessment Models modellers: MARKAL, IMAGE...
 
-Join the [[https://www.linkedin.com/company/bonsai-data|Linkedin group]] for regular automatic updates
-
-See the [[user_community_group|User community group]] if you are interested in joining a specific community
+Join the [[https://www.linkedin.com/company/bonsai-data|Linkedin group]] for automatic updates on major events of general interest.
