@@ -21,4 +21,4 @@
 
 [[Developer community]]
 
-[[License and license issues]]
+[[license_conditions|License and license issues]]
