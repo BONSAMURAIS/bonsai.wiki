@@ -2,9 +2,7 @@
 
 **[[start|Home]]**
 
-**Core Database Architecture**
-
-**[[Core database| BONSAI Beta version]]**
+**[[Core database| Core Database Architecture]]**
 
   * [[Data storage]]
   * [[Data addition]]
