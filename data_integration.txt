@@ -4,10 +4,9 @@
 
 --------------------------------------------------------
 
-
 ===== Correspondence tables =====
 
-//Priority:// Itermediate
+//Priority:// Intermediate
 
 //Estimated man-hour:// 100
 
@@ -52,6 +51,24 @@ Automated tools may be supplemented by gaming to complete and validate the match
 
 
 ------------------------------------------------------------
+===== Name matching =====
+
+//Priority:// High
+
+//Estimated man-hour:// 120
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task://
+Match between user querys and the database available products. Allow users to query the database using natural language free-text search
+
+//Technical specifications:// 
+To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
+
+//Questions/Discussions://
+(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+--------------------------------------------------------
 
 
 ===== Linking algorithm  =====
