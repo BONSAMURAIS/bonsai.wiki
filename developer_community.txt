@@ -23,7 +23,7 @@ The other involved developers are:
   * Tom Gloria, from Industrial Ecology
 
 
-Contact points:
+Coordination with sister initiatives:
   * Join one of the [[http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform|Open Supply Chain data]] working groups
   * Join the [[https://rd-alliance.org/|Research data Alliance]] next year with a Bird of Feather meeting
   * Join the [[http://openeconomics.net/about/|Open Knowledge Foundation (OKFN) working group on economics]]
