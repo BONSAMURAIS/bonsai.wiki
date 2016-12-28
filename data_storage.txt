@@ -2,41 +2,6 @@
 
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
 
-===== Clarification of minimum security issues =====
-//Priority:// High;
-
-//Estimated person-hours:// 
-
-//Volunteer(s)/Candidate(s):// 
-
-//Description of task:// 
-
-//Technical specifications://
-
-//Questions/Discussions://
-
-
---------------------------------------------------------
-
-===== Name matching =====
-
-//Priority:// High
-
-//Estimated man-hour:// 120
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-Match between user querys and the database available products. Allow users to query the database using natural language free-text search
-
-//Technical specifications:// 
-To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
---------------------------------------------------------
-
 ===== Data format and storage =====
 
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
@@ -118,6 +83,22 @@ How to make SPARQL queries on RDF stores:
 
 //Questions/Discussions://
 (To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+
+===== Clarification of minimum security issues =====
+//Priority:// High;
+
+//Estimated person-hours:// 
+
+//Volunteer(s)/Candidate(s):// 
+
+//Description of task:// 
+
+//Technical specifications://
+
+//Questions/Discussions://
+
+
+--------------------------------------------------------
 
 ===== Product's substitutability matrix =====
 
