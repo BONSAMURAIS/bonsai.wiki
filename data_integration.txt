@@ -4,7 +4,7 @@
 
 --------------------------------------------------------
 
-===== Correspondence tables =====
+===== Classifications and correspondence tables =====
 
 //Priority:// Intermediate
 
@@ -14,9 +14,9 @@
 
 //Description of task://
 
-The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables (tables of products substitutability and complementarity) that can translate between the different naming and classifications of activities and flows. 
+The integration of object/activity flow data at many different levels of (dis-)aggregation, within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of correspondence tables that can translate between the different names and classifications of objects, activities and properties. 
 
-Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
+Since there is no property that is common to all objects or flows, the Direct Requirements Table that is used for producing the Leontief inverse needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid Direct Requirements Table.
 
 //Technical specifications://
   * A [[glossary|common ontology]] is necessary to facilitate the integration of different data sources. A starting point could be building on existing data structures, such as ecoSpold, ILCD [[http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/|Minimal ontology pattern for LCA]]
@@ -28,7 +28,7 @@ Since there is no flow property that is common to all flows, the final direct re
 
 ----------------
 
-===== Semi authomatic matching =====
+===== Semi-automatic name matching =====
 
 //Priority:// Low
 
@@ -38,38 +38,24 @@ Since there is no flow property that is common to all flows, the final direct re
 
 //Description of task://
 The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
-Semi authomatic matching routinnes facilitate matching when no correspondence table exists, e.g. [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
+
+Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
+
+Semi-automatic matching routines facilitate matching when no correspondence table exists, e.g. [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
 Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
+
+Match between user querys and the database available products. Allow users to query the database using natural language free-text search
 
 //Technical specifications://
 Example of translation  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
 
+To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
+
 Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
 //Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-
-------------------------------------------------------------
-===== Name matching =====
-
-//Priority:// High
-
-//Estimated man-hour:// 120
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-Match between user querys and the database available products. Allow users to query the database using natural language free-text search
-
-//Technical specifications:// 
-To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 --------------------------------------------------------
-
 
 ===== Linking algorithm  =====
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
