@@ -7,7 +7,7 @@ The core database can be described as an RDF store, containing data (amounts, un
 
 For definitions of each of these terms, see the [[glossary|Glossary]].
 
-This implies that each datapoint is defined in terms of its flow-property, its object and its activity. Furthermore, the data on each flow can depend on the time and location, and for flows occurring in the future, also on the macro-economic scenario. We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year.
+This implies that each datapoint is defined in terms of its flow-property, its object and its activity. Furthermore, the data on each flow can depend on the time and location, and for flows occurring in the future, also on the macro-economic scenario. 
 
 Summarising, the necessary identifiers for each datapoint (beyond system model and versioning) are Activity, Flow, Flow-property, Time, Location, and Macro-economic scenario. 
 
