@@ -1,5 +1,11 @@
 
-====== BONSAI Beta version ======
+====== Core Database Architecture ======
+
+The idea behind BONSAI will not be repeated here. For a general introduction, see the BONSAI [[https://bonsai.uno/|website]].
+
+
+
+==== BONSAI Beta version ====
 
 
 The BONSAI beta version represent a proof-of-concept and it is essential to increase community involvement and for fund raising activities. 
