@@ -11,7 +11,7 @@ This implies that each datapoint is defined in terms of its flow-property, its o
 
 Summarising, the necessary identifiers for each datapoint (beyond system model and versioning) are Activity, Flow, Flow-property, Time, Location, and Macro-economic scenario. 
 
-Furthermore, metadata can be assigned to each identifier and each datapoint (e.g. author and provenance, and text descriptions, or standardised meta-data as defined e.g. in the [[http://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html|ecospold]] format.
+Furthermore, metadata can be assigned to each identifier and each datapoint (e.g. author and provenance, and text descriptions, or standardised meta-data as defined e.g. in the [[http://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html|ecospold]] format).
 
 
 
