@@ -13,11 +13,11 @@
   * [[ensure_data_quality|Ensure Data Quality]]
   * [[make_data_usable|Make Data Usable]]
 
-[[FAQ]]
+**[[FAQ]]**
 
-[[Glossary]]
+**[[Glossary]]**
 
-[[Open Discussions]]
+**[[Open Discussions]]**
 
 [[Developer community]]
 
