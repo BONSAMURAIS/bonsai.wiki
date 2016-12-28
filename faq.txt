@@ -7,5 +7,5 @@ There are two views on this - 1) standardizing on the terms that people use and 
 
 === 2 How different will BONSAI be from ecoinvent and LCI databases? and how different will it be from product footprint calculators available on the net? ===
 
-Main difference is the open data. The combination of completeness with detail will also be unique. Having nice low-barrier interfaces is required to stimulate data supply and increase usage. By the end of the week, the modular approach to software design was also mentioned as a unique feature enabled by the open data approach. 
+Main difference is the open data. The combination of completeness with detail will also be unique. Having nice low-barrier interfaces is required to stimulate data supply and increase usage. The modular approach to software design is also a unique feature enabled by the open data approach. 
 
