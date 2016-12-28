@@ -9,6 +9,7 @@
   *     Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
   *     Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
   *     Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
+  *     We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year.
 
 -----------------------------------------------------
 
