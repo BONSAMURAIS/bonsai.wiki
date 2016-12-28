@@ -17,7 +17,6 @@ The picture below shows a graphical representation of the Beta version core arch
 
 The following pages are dedicated to the fundamental tasks for the completion of the Beta version. 
 
-  * [[data_access|Data access]]
   * [[data_addition|Data addition]]
   * [[data_integration|Data integration]]
 
