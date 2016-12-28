@@ -1,5 +1,5 @@
 
-**Big Open Network for Sustainability Assesment Information [[https://bonsai.uno/|BONSAI]]**
+**Big Open Network for Sustainability Assesment Information (website: [[https://bonsai.uno/|BONSAI]])**
 
 This wiki is the result of the collective intelligence of a community of developers. Its purpose is to:
 
