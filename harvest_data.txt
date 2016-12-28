@@ -19,11 +19,7 @@ While SUTs directly from national statistical agencies will be an important sour
 
 Currently we are investigating the possibility to use [[http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set|EXIOBASE Multi Regional SUTs]] as a starting point of BONSAI. We are also clarifying copy right issues with [[http://www.iea.org/statistics/|IEA]] for energy data. Less ideal alternatives could be [[http://www.wiod.org/new_site/database/int_suts.htm|WIOD SUTs]], open also for commercial use. An alternative could also be to "re-create" EXIOBASE SUTs in cooperation with NTNU.
  
-To show the full quality potential of BONSAI it may initially be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE and/or [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]], free for universities or grant-funded research. Such more restricted data can be tagged with a reference to the license conditions, stored in same database as the open data, and filtered out for the specific calculations.
-
-(//could this sentence be clearer?//) Process-based data need to be interlinked to IO-tables: linking monetary to physical units, using an embedded hybrid approach as this is the only one that can ensure continuous improvement of the database; see [[make_data_usable|Product System Algorithms]]. 
-
-Core IO database, clarification of licensing and minimum security issues.
+To show the full quality potential of BONSAI it may initially be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE and/or [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]], both free for universities or grant-funded research). Such more restricted data can be tagged with a reference to the license conditions, stored in same database as the open data, and filtered out for the specific calculations.
 
 //Technical specifications://
 Conversion of SUT to IO table (csv file);
@@ -158,7 +154,14 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 
  ====== Data Provider Interface ======
 
- ===== Data upload template =====
+To allow detailed modelling of very specific activities, the core database needs to be open for storing data at any level of disaggregation: 
+  * For very specific industrial or household activities, 
+  * For very specific products and environmental objects, 
+  * For complete production functions of an activity,
+  * At any level of geographical detail,
+  * As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
+
+===== Data upload template =====
 
 See Task **Data upload template** in [[data_addition|Data addition]]
 
