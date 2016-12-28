@@ -23,14 +23,12 @@
   * **Raw data**: Data that cannot be traced further back as derived from other data. Non-raw data are defined by their explicit traceability: "From what other data was this data calculated?" If you cut the explicit connection, then such data becomes raw data again (which is of course not desirable).
   * **Supply Use Table (SUT)**: A matrix of flows of objects in and out of activities, with activities as columns and products as rows. Traditionally, the objects are limited to products, but in BONSAI the objects may also be environmental, i.e. without economic value. The SUT represents data for individual activities before any linking or other data manipulation. It this represents the raw starting point for product system algorithms that link the individual activity data into product systems, as represented by the Direct Requirements Matrix.
   * **Stock**: The accumulated input minus the accumulated output of a stock accumulation activity.
-  * **Time**: We may follow the limitation of ecoinvent that only accept datasets that cover a time period of minimum 1 year.
+  * **System model**: A conceptual model describing a procedure for linking activity datasets to form product systems, or more generally for transforming a Supply Use Table to a Direct Requirements Table. Synonyms used in input-output economics: Technology model/assumption/construct.
 
-References under writing: 
-  * "Toward a Practical Ontology for Socioeconomic Metabolism", Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015), JIE, forthcoming.
-  * "Contributions to an ontology for life cycle impact modelling" Weidema, Schmidt, Fantke, Janowitch , Pauliuk (and possibly more co-authors); manuscript in preparation.
-
-
-Existing ontology:
+References to existing ontologies:
+  * Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015): "[[http://onlinelibrary.wiley.com/doi/10.1111/jiec.12386/abstract|Toward a Practical Ontology for Socioeconomic Metabolism]]",  Journal of Industrial Ecology.
+  * Weidema, Schmidt, Fantke, and Pauliuk (2017). "On the boundary between economy and environment in Life Cycle Assessment" Forthcoming in International Journal of Life Cycle Assessment.
   * The schema for OpenLCA is documented [[http://greendelta.github.io/olca-schema|here]]
   * Some classes are already documented more extensively [[http://greendelta.github.io/olca-schema/html/FlowPropertyFactor.html]]
+
 
