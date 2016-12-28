@@ -3,7 +3,7 @@
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
 
 
-===== Supply Use Tables (SUT) to fill the beta version with default data =====
+===== Fill the beta version with default SUTs =====
 
 //Priority:// High;
 
@@ -13,11 +13,13 @@
 
 //Description of task://
 
-Supply Use Tables (SUTs) are the backbone of BONSAI, guaranteeing that there are default data available for any imaginable product, and that the database covers the entire global economy. Economic SUTs are produced and published by national statistical agencies, typically with 5 years intervals, and with inter- and extra-polation from aggregate data on an annual basis. 
+Supply Use Tables (SUTs) are the backbone of BONSAI, guaranteeing that there are default data available for any imaginable product, and that the database covers the entire global economy. Economic SUTs are produced and published by national statistical agencies, typically with 5 years intervals, and with inter- and extra-polation from aggregate data on an annual basis.  
 
-While SUTs directly from national statistical agencies will be an important source of data for BONSAI in the longer run, for the beta version we need to fill the database with relatively high quality data in a short time. Currently we are investigating the possibility to use [[http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set|EXIOBASE Multi Regional SUTs]] as a starting point of BONSAI. We are also clarifying copy right issues with [[http://www.iea.org/statistics/|IEA]] for energy data. Less ideal alternatives could be [[http://www.wiod.org/new_site/database/int_suts.htm|WIOD SUTs]], open also for commercial use. An alternative could also be to "re-create" EXIOBASE SUTs in cooperation with NTNU.
+While SUTs directly from national statistical agencies will be an important source of data for BONSAI in the longer run, for the beta version we need to fill the database with relatively high quality data in a short time. The data in the BONSAI database needs to be provided with a fully open license (CC-BY) that allows also commercial use.
+
+Currently we are investigating the possibility to use [[http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set|EXIOBASE Multi Regional SUTs]] as a starting point of BONSAI. We are also clarifying copy right issues with [[http://www.iea.org/statistics/|IEA]] for energy data. Less ideal alternatives could be [[http://www.wiod.org/new_site/database/int_suts.htm|WIOD SUTs]], open also for commercial use. An alternative could also be to "re-create" EXIOBASE SUTs in cooperation with NTNU.
  
-If open data are in the short term not sufficiently available for experimenting with large amounts of data, we can use EXIOBASE and/or [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]], free for university or grant-funded. 
+To show the full quality potential of BONSAI it may initially be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE and/or [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]], free for universities or grant-funded research. Such more restricted data can be tagged with a reference to the license conditions, stored in same database as the open data, and filtered out for the specific calculations.
 
 (//could this sentence be clearer?//) Process-based data need to be interlinked to IO-tables: linking monetary to physical units, using an embedded hybrid approach as this is the only one that can ensure continuous improvement of the database; see [[make_data_usable|Product System Algorithms]]. 
 
