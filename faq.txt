@@ -3,7 +3,7 @@
 
 === 1 What is the purpose of an ontology and why do we need it? ===
 
-There are two views on this - 1) standardizing on the terms that people use and 2) creating a data structure that meets the data retrieval use cases that people have (i.e. what are the linkages between different types of data that we want to make?)
+There are two views on this - 1) standardizing on the terms that people use and 2) creating a data structure that meets the data retrieval use cases that people have (i.e. what are the linkages we want to make between different types of data?)
 
 === 2 How different will BONSAI be from ecoinvent and LCI databases? and how different will it be from product footprint calculators available on the net? ===
 
