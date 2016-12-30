@@ -2,16 +2,7 @@
 
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks following the template provided at the bottom of the page.//
 
-=== Key concepts ===
-  *     The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data.
-  *     The requirements on data will be kept as low as possible to stimulate data supply.
-  *     Quality of the data will instead be scored and reviewed subsequently.
-  *     Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
-  *     Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
-  *     Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
-  *     We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year.
 
------------------------------------------------------
 
 ===== Web interface =====
 
