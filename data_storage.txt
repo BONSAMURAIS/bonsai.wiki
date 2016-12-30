@@ -13,17 +13,13 @@
 //Description of task:// Establish and maintain the core RDF triplestore and fill it with a limited amount of preliminary data showing application examples of the 6 identifying dimensions, the data format (amount, unit, uncertainty), and metadata.
 
 //Technical specifications://
+Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
 
-
-    
-Units types and unit conversions shall be defined. 
-Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected.
-
-User data entry should include Metadata to keep track of who did what and when. 
-Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
+Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
 For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
 
 //Questions/Discussions://
+
 
 ===== Further specification of data format =====
 
@@ -39,8 +35,17 @@ For an example of RDF database development see [[https://github.com/bio2rdf/bio2
       * Units
       * Uncertainty
   * The 6 identifying data dimensions:
+      * Activity
+      * Object
+      * Property
+      * Location
+      * Time
+      * Macroeconomic scenario 
   * Metadata:
-
+     * Author
+     * Provenance
+     * Structured metadata
+     * Free text
 
 //Technical specifications://
 Use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
@@ -49,27 +54,16 @@ Units: Units types and unit conversions shall be defined. Particular attention s
 
 Properties: 
 Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format.
-It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (
+It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
 
-User data entry should include Metadata to keep track of who did what and when. 
-Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
-For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
-
-
+Author and provenance: Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]]
 
 //Questions/Discussions://
 
-=== Data Storage ===
-Database size issue  Exiobase is already a Giga in size. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] with a differential of the data? Basically have something that can record the changes that have been done without having to store a whole new copy in the database.
 
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
+===== Storage of algorithms and calculated product footprints =====
 
-------------------------------------------------
-
-
-===== Storage of calculated product footprints data =====
-
-//Priority:// High;
+//Priority:// High
 
 //Estimated man-hour:// 50
 
@@ -77,15 +71,15 @@ Database size issue  Exiobase is already a Giga in size. Possibility to use [[ht
 
 //Description of task://
 
-Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the “product footprints”, which will be stored as csv files.
+Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
+
+Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 //Technical specifications://
 ...
 
 //Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-Should the system also store matrices made with assumptions? equivalent to storing two data types, one on data and the other on the modelling e.g. if we have data on consumption but no data on production then we need import data.The assumptions can also be stored in the data cloud
-
+Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
 
 ----------------------------------------------------------------
 ===== Query parsel =====
