@@ -1,10 +1,31 @@
 ====== Data Storage ======
 
-// Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page.//
+// Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page. Subtasks can be added by using lower headline levels.//
+
+===== Establish core data structure =====
+
+//Priority:// High
+
+//Estimated man-hour:// 70
+
+//Volunteer(s)/Candidate(s):// ...
+
+//Description of task:// Establish and maintain the core RDF triplestore and fill it with a limited amount of preliminary data showing application examples of the 6 identifying dimensions, the data format (amount, unit, uncertainty), and metadata.
+
+//Technical specifications://
+
+
+    
+Units types and unit conversions shall be defined. 
+Particular attention should be payed to currency conversions because change rates changes over time; currency conversion should also be inflation-corrected and purchase power corrected.
+
+User data entry should include Metadata to keep track of who did what and when. 
+Further non-balancable flow-properties and metadata could also be stored with the supply-use data. Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
+For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
+
+//Questions/Discussions://
 
 ===== Data format and storage =====
-
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
 //Priority:// High;
 
