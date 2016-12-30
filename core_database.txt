@@ -3,6 +3,9 @@
 
 The idea behind BONSAI will not be repeated here. For a general introduction, see the BONSAI [[https://bonsai.uno/|website]].
 
+
+==== Core database ====
+
 The core database can be described as an RDF triplestore, containing data (amounts, units and uncertainty) on the flow of objects between activities. Objects, activities and flows can have properties.
 
 For definitions of each of these terms, see the [[glossary|Glossary]].
@@ -18,18 +21,11 @@ The argument for using RDF is that this provides the largest flexibility in desi
 Data in RDF format, i.e. data of a semantic mediawiki, can easily be exported in other formats like CSV and JSON. This enables an semanic mediawiki to serve as a data source for other applications, or to take over the role that a relational database would normally play. A JSON API is available for querying and accessing dataset information also in RDF format (see [[http://ckan.org/features/#store|CKAN]]).
 
 
-==== BONSAI Beta version ====
+==== Data flow ====
 
-The BONSAI beta version represent a proof-of-concept and it is essential to increase community involvement and for fund raising activities. 
 
-It intends to demonstrate to the public the concept and potentials of BONSAI and its main feautures:
-  * the low barrier to data entry supported by an open data review process;
-  * the completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
-  * the final product footprint query interface;
-  * the transparency of the underlying data and routines;
-  * the modular approach to software design
 
-The picture below shows a graphical representation of the Beta version core architecture.
+(The picture below is a very early draft showing a graphical representation of the BONSAI data flow. It needs to be updated).
 
 {{:proof-of-concept.png?800|}}
 
@@ -40,4 +36,12 @@ The following pages are dedicated to the fundamental tasks for the completion of
 
 Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages. 
 In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages.
+
+==== Main distinguishing features of BONSAI ====
+
+  * Low barrier to data entry supported by an open data review process;
+  * Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
+  * The final product footprint query interface;
+  * The transparency of the underlying data and routines;
+  * The modular approach to software design
 
