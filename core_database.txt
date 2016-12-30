@@ -58,7 +58,7 @@ In this case, the task description in the Work Package is not reproduced and wil
 
   * Low barrier to data entry supported by an open data review process;
   * Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
-  * The final product footprint query interface;
+  * The natural language query interface for final product footprints;
   * The transparency of the underlying data and routines;
   * The modular approach to software design
 
