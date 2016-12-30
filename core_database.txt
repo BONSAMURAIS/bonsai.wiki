@@ -3,20 +3,22 @@
 
 The idea behind BONSAI will not be repeated here. For a general introduction, see the BONSAI [[https://bonsai.uno/|website]].
 
-The core database can be described as an RDF store, containing data (amounts, units and uncertainty) on the flow of objects between activities. Objects, activities and flows can have properties.
+The core database can be described as an RDF triplestore, containing data (amounts, units and uncertainty) on the flow of objects between activities. Objects, activities and flows can have properties.
 
 For definitions of each of these terms, see the [[glossary|Glossary]].
 
-This implies that each datapoint is defined in terms of its flow-property, its object and its activity. Furthermore, the data on each flow can depend on the time and location, and for flows occurring in the future, also on the macro-economic scenario. 
+This implies that each datapoint is defined in terms of its flow-property, its object and its activity. Furthermore, the data on each flow can depend on the time and location, and for flows occurring in the future, also on the macro-economic scenario (to distinguish between data belonging to different future scenarios). 
 
 Summarising, the necessary identifiers for each datapoint (beyond system model and versioning) are Activity, Flow, Flow-property, Time, Location, and Macro-economic scenario. 
 
 Furthermore, metadata can be assigned to each identifier and each datapoint (e.g. author and provenance, and text descriptions, or standardised meta-data as defined e.g. in the [[http://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html|ecospold]] format).
 
+The argument for using RDF is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. The triples combine to create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of the triples. Data can be added without the need to know the resulting graph structure. 
+
+Data in RDF format, i.e. data of a semantic mediawiki, can easily be exported in other formats like CSV and JSON. This enables an semanic mediawiki to serve as a data source for other applications, or to take over the role that a relational database would normally play. A JSON API is available for querying and accessing dataset information also in RDF format (see [[http://ckan.org/features/#store|CKAN]]).
 
 
 ==== BONSAI Beta version ====
-
 
 The BONSAI beta version represent a proof-of-concept and it is essential to increase community involvement and for fund raising activities. 
 
