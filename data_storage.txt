@@ -97,7 +97,7 @@ Essentially, the database only needs to store raw data and the algorithms used f
 //Description of task://
 It allows users to query the database on the web interface. 
 It should provide product footprinting from free text search, e.g. "match and lighter" interface. 
-Just as SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried. Add-ons to the "minimal ontology pattern" can be used to detail the SPARQL queries on RDF store: , OWL Time (time ontology), QUDT (Quantity, Unit, Dimension and Type ontology), etc.
+Just as SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried. Add-ons to the "minimal ontology pattern" can be used to detail the SPARQL queries on RDF store: , OWL Time (time ontology),  etc.
 
 Example: Using R, is possible to convert the WIOD database files to RDF and, placeing a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, it is possible to query on the RDF database.
 
