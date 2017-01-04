@@ -22,8 +22,8 @@ Currently we are investigating the possibility to use [[http://www.exiobase.eu/i
 To show the full quality potential of BONSAI it may initially be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE and/or [[http://www.worldmrio.com/|Eora Multi Regional Input Output table]], both free for universities or grant-funded research). Such more restricted data can be tagged with a reference to the license conditions, stored in same database as the open data, and filtered out for the specific calculations.
 
 //Technical specifications://
-Conversion of SUT to IO table (csv file);
-The mapping could be based on data for countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classification for the different countries depending on/reflecting the level of detail of data collection for each country- specific SUTs. 
+Conversion of SUT to IO table (csv file).
+The mapping could be based on countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classification for the different countries reflecting the level of detail of data collection for each country-specific SUTs. 
 For the beta-version an option could be to make a very simple back-calculation from WIOD - assuming no by-products exist.
 
 //Questions/Discussions://
