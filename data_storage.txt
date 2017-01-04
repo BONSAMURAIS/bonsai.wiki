@@ -138,7 +138,7 @@ Demonstrate SPARQL queries on the RDF store:
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task://
-A separate flow-by-flow matrix should store information on complementarity and substitutability between products.
+A separate flow-by-flow matrix should store information on complementarity and substitutability between products. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT 
 
 //Technical specifications://
 WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC Rev. 4]], although it groups multiple ISIC codes into single codes (are these derived from [[http://www.euklems.net/eukISIC4.shtml|KLEMS]]? compare [[http://www.euklems.net/data/09i/sources/readme_09i.txt|KLEMS codes]] to [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2|ISIC Rev. 3]]).
