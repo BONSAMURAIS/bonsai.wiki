@@ -80,7 +80,7 @@ We could also think of a semi-automatic way of correcting the editing that does 
 ------------------------------------------------------------
 ==== 8 CDA Data Addition, Task 'Data Upload Template' ====
 
--> Incentivize editing there could be a list of top contributors, with company data when then want to promote their products, Relate to publications; add DOI that refers to your contribution, Relate to ResearchGate, Github etc. where you can publish your contributions, GWAP (game with a purpose), making it something ordinary people would like to work on, see [[http://www.pnas.org/content/112/3/679.abstract|Crowd science user contribution patterns and their implications]]
+-> Incentivize editing there could be a list of top contributors, with company data when they want to promote their products, Relate to publications; add DOI that refers to your contribution, Relate to ResearchGate, Github etc. where you can publish your contributions, GWAP (game with a purpose), making it something ordinary people would like to work on, see [[http://www.pnas.org/content/112/3/679.abstract|Crowd science user contribution patterns and their implications]]
 
 ------------------------------------------------------------
 ==== 9 WG Making data usable; WP Product System Algorithms ====
