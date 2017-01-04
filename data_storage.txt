@@ -157,7 +157,7 @@ A separate flow-by-flow matrix should store information on complementarity and s
 ===== Template - Replace with new task's name =====
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
+//Priority:// Beta Version = High; Release Candidate = Intermediate; General availability = Low
 
 //Estimated man-hour:// ...
 
