@@ -38,7 +38,7 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
  
 -> Mic: the text below has been cut and pasted here while sorting out the content of CDA pages; I could not elaborate and clarify the text myself and thus I was not able to re-use it in a meaningful way and /or write clear sentences to add those lines in a specific task under the CDA pages. Is anybody able to recycle the text explaining what it meant? If so delete the lines below and included them in one of the existing CDA tasks. :)
 
-  * Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
+ 
   * Examples for how data is generated where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, nice visualizations, like Brandon Kuczinsky's Sankeys or pymrio (part of beta, use existing tools). Visualize the meaning of negative flows in an intuitive way (part of beta).
   * LCA harmonization can be seen as part graph traversal (Is this one process represented as one or multiple connected processes in this other database?) and part text mining (Are these flows without standard identifiers nearly equivalent?)
