@@ -55,6 +55,8 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
 -> edit technical specification; could not make sense of the old text;
 
+MS: I tried to clarify this section, let me know if it is more clear.
+
 ------------------------------------------------------------
 
 ==== 6 CDA, Data upload ====
