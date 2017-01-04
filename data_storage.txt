@@ -56,9 +56,9 @@ Properties:
 Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format.
 It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
 
-Time: We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year. Possibility
+Time: We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year. Possibility to use OWL Time (time ontology).
 
-Location: Possibility to use GeoSPARQL (geospatial ontology)
+Location: Possibility to use GeoSPARQL (geospatial ontology).
 
 Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]]
 
