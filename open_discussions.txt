@@ -40,7 +40,6 @@ Please give a number to each topic and refer to specific Working Group (**WG**) 
 
  
   * LCA harmonization can be seen as part graph traversal (Is this one process represented as one or multiple connected processes in this other database?) and part text mining (Are these flows without standard identifiers nearly equivalent?)
-  * Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT 
 
 ------------------------------------------------------------
  
