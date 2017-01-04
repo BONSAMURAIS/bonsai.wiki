@@ -136,7 +136,7 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
      * Attributes - like assumptions (Dry matter content - transfer coefficients, HHV, grade of ores, supplemental clarifying information). 
      * Extra supporting information to aid with balancing (originating activity -> consuming activity);
      * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
-   * In principle, the property information should be tied with knowledge about classifications, how to convert the flows from one activity to the other. 
+   * In principle, the property information should be tied with knowledge about classifications. 
 
 //Questions/Discussions://
 
