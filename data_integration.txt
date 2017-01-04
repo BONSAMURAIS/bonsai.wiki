@@ -112,7 +112,7 @@ Matching geographically specified data (???More precise, clearer?)
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task:// 
-Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blanks 
+Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under.  
 
 //Technical specifications:// 
 Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
