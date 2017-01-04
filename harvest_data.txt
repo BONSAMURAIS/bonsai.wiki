@@ -23,7 +23,7 @@ To show the full quality potential of BONSAI it may initially be necessary to ha
 
 //Technical specifications://
 Conversion of SUT to IO table (csv file).
-The mapping could be based on countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classification for the different countries reflecting the level of detail of data collection for each country-specific SUTs. 
+The mapping could be based on countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classifications for the different countries reflecting the detail of data collection for each country-specific SUTs. 
 For the beta-version an option could be to make a very simple back-calculation from WIOD - assuming no by-products exist.
 
 //Questions/Discussions://
