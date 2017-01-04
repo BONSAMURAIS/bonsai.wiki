@@ -58,7 +58,7 @@ It may be useful to distinguish between balanceable properties (dry mass, wet ma
 
 Time: We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year.
 
-Author and provenance: Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]] or  other examples for how data is generated, where did it come from, how was it processed, etc.: [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]] can be used for things that are subsets, related, etc.
+Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]]
 
 //Questions/Discussions://
 
