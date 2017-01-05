@@ -44,7 +44,7 @@ Different options for software-assisted matching of data entries to the existing
 Semi-automatic matching routines facilitate matching when no correspondence table exists, e.g. [[http://enipedia.tudelft.nl/ISDATAsearch.html |ISDATA search engine]].
 Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
 
-Match between user querys and the database available products. Allow users to query the database using natural language free-text search
+Match between user queries and the database available products. Allow users to query the database using natural language free-text search
 
 //Technical specifications://
 Example of translation  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
