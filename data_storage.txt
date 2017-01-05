@@ -99,7 +99,7 @@ It allows users to query the database on the web interface.
 It should provide product footprinting from free text search, e.g. "match and lighter" interface. 
 Just as SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
 
-Example: Using R, is possible to convert the WIOD database files to RDF and, placeing a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, it is possible to query on the RDF database.
+Example: Using R, is possible to convert the WIOD database files to RDF and, placing a [[http://jena.apache.org/documentation/serving_data/|Fuseki server]] in front, it is possible to query on the RDF database.
 
 //Technical specifications://
 Make JSON API available for querying and accessing the RDF store (see [[http://ckan.org/features/#store|CKAN]]).
