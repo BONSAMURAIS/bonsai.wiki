@@ -52,7 +52,7 @@ The data download interface should allow to search, find, display and edit datas
 //Technical specifications://
 
 The browser-based interface should allow to upload and parse xls files with process information. 
-The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine her or his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
+The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
   - Just store additional data without user refinement), 
