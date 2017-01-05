@@ -41,7 +41,7 @@ The data download interface should allow to search, find, display and edit datas
   * interface to show product comparison (e.g. "match vs lighter"): Free text interface with query parser on pre-calculated footprints
   * Extract data from SUT, using graphical user interface with pre-defined queries; users only see the download link
   *  See Research Data Alliance recommendations on [[https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf|Data citation of evolving data]].
-  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like Brandon Kuczinsky's Sankeys **(???)** or pymrio, visualize the meaning of negative flows in an intuitive way.
+  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [[http://www.sankey-diagrams.com/|Sankey diagrams]] or pymrio, visualize the meaning of negative flows in an intuitive way.
 
 //Questions/Discussions://
 
