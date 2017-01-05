@@ -18,7 +18,7 @@ Each object dimension must have only one unit type. One balanceable object prope
 Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
 For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
 
-Consider placing the triple-store on IPFS (see the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
+Consider placing the triple-store on IPFS. IPFS was developed out of http://dat-data.com - where the second focuses indeed specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
 //Questions/Discussions://
 
