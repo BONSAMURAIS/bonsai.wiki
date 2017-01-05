@@ -104,7 +104,7 @@ Example: Using R, is possible to convert the WIOD database files to RDF and, pla
 //Technical specifications://
 Make JSON API available for querying and accessing the RDF store (see [[http://ckan.org/features/#store|CKAN]]).
 
-Demonstrate SPARQL queries on the RDF store: 
+Demonstrate SPARQL queries on RDF store: 
   * [[http://www.cambridgesemantics.com/semantic-university/sparql-by-example|SPARQL by example by Cambridge Semantics]]
   * [[http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia|Using SPARQL with Enipedia]]
   * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
