@@ -75,9 +75,9 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 //Volunteer(s)/Candidate(s):// ...
 
 //Description of task://
-The template facilitates users' data upload to database. Users should be able to upload new data by following a temtemplate sample dataset to set a standard. Data will be integrated in calculations if fulfilling validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
+The template facilitates data uploads. Users should be able to upload new data by using a standardized template for data addition. Data will then be integrated in calculations if fulfilling the validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
 
-The template should provide the uploader with the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. A quality-score could be attached to conflicting data from competing sources.
+The template should provide the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. A quality-score could be attached to conflicting data from competing sources.
 
 Template parser should keep comments and annotations to encourage experts to supply extra information (RDF can handle this). Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info
 
