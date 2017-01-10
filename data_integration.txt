@@ -69,9 +69,6 @@ Construction of product recipes. Links a product to a set of products. This is t
 //Technical specifications://
 ...
 
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
 
 ---------------------------------------------------------
 
