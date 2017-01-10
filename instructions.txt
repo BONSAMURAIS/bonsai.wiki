@@ -1,6 +1,6 @@
 ===== Instructions on contributions to the wiki =====
 
-This wiki should contain both the BONSAI functional and technical specifications. The rough functional specifications to convince possible donnors are already presented on [[the https://bonsai.uno/|BONSAI website]].
+This wiki should contain both the BONSAI functional and technical specifications. The rough functional specifications to convince possible donnors are already presented on the [[BONSAI website | https://bonsai.uno/]].
 
 //A functional specification// describes how a product will work entirely from the user’s perspective. It doesn’t care how the thing is implemented. It talks about features. It specifies screens, menus, dialogs, and so on.
 
