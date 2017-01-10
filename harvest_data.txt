@@ -47,12 +47,9 @@ For the beta-version an option could be to make a very simple back-calculation f
 
 
 ===== Documenting procedures =====
-
-//Priority:// High;
-
-//Estimated man-hour:// 100
-
-//Volunteer(s)/Candidate(s):// Stefano, Konstantin
+  * //Priority:// High;
+  * //Estimated man-hour:// 100
+  * //Volunteer(s)/Candidate(s):// Stefano, Konstantin
 
 //Task Description:// 
 
