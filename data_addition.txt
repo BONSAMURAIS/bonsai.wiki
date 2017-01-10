@@ -5,8 +5,6 @@
 
 ===== Web interface =====
 
-//Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below//
-
 //Priority://  High
 
 ==== Results' display interface ====
