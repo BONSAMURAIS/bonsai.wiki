@@ -6,8 +6,6 @@ This wiki contains both the BONSAI functional and technical specifications.
 
 //A technical specification// describes the internal implementation of the program. It talks about data 
 
-------------------------
-
 The other purposes of the BONSAI wiki are:
 
   * communicate decisions and development issues to the BONSAI developer community;
@@ -17,6 +15,8 @@ The other purposes of the BONSAI wiki are:
 
 structures, relational database models, choice of programming languages and tools, algorithms, etc.
 
+
+------------------------
 
 Note: Go to the [[https://bonsai.uno/|BONSAI website]] if you want to read a simple description of BONSAI for fundraising.
 
