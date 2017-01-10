@@ -80,10 +80,8 @@ Data such as FAOSTAT (or USDA data?) data could be integrated first as an exampl
 
 
 ==== Text mining ====
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s)://
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s)://
 
 //Task Description://  Text mining of specific data sources, corporate sustainability reports. Also, for understanding in amore structured way the raw text aready contained in LCA data.
 To be considered, also a 100% Manual digging and parsing of data: gaming approach
