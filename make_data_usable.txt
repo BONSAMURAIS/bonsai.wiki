@@ -20,12 +20,9 @@ Algothms handling the interaction between:
 ------------------------------------------------------
 
 ===== Uncertainty & flow properties propagation =====
-
-//Priority:// Itermediate;
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s)://
+  * //Priority:// Itermediate;
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s)://
 
 //Description of task://
 
