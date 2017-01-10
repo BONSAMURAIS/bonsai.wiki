@@ -49,9 +49,6 @@ For the beta-version an option could be to make a very simple back-calculation f
 
 //Technical specifications://
 
-//Questions/Discussions://
-
-
 ----------------------------------------------------------------
 
 
@@ -94,8 +91,6 @@ Data such as FAOSTAT (or USDA data?) data could be integrated first as an exampl
 
 The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
 
-//Questions/Discussions://
-
 
 ==== Text mining ====
 
@@ -111,8 +106,6 @@ To be considered, also a 100% Manual digging and parsing of data: gaming approac
 Opportunities for machine learning & to use (semi-)automate procedures to replace activities currently requiring human intervention. A practical example could implementing text mining of specific data sources, e.g. corporate sustainability reports.
 
 Data updates and adding new data points: Potential to assign tasks to Master students, group work, classroom projects. One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
-
-//Questions/Discussions://
 
 ----------------------------------------------------------------
 
@@ -135,8 +128,6 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
      * Extra supporting information to aid with balancing (originating activity -> consuming activity);
      * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
    * In principle, the property information should be tied with knowledge about classifications. 
-
-//Questions/Discussions://
 
 ----------------------------------------------------------------
 
