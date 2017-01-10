@@ -1,7 +1,7 @@
 ====== Developer Community ======
 
 
-List of the developers who defined the scope of the data and algorithms to be stored and handled by BONSAI:
+This wiki is the result of the collective intelligence of a community of developers:
 
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
