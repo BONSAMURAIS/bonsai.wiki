@@ -115,10 +115,8 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 ----------------------------------------------------------------
 
 ===== Storing stock data =====
-
-//Priority:// Low;
-
-//Estimated man-hour:// 
+  * //Priority:// Low;
+  * //Estimated man-hour:// 
 
 //Task Description:// Storing stocks information (economic and environmental), separate from accumulation of stocks, to serve material flow community;
 
