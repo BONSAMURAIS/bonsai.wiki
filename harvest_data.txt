@@ -35,12 +35,9 @@ For the beta-version an option could be to make a very simple back-calculation f
 ----------------------------------------------------------------
 
 ===== Parsing SUT in RDF =====
-
-//Priority:// High;
-
-//Estimated man-hour:// 
-
-//Volunteer(s)/Candidate(s)://
+  * //Priority:// High;
+  * //Estimated man-hour:// 
+  * //Volunteer(s)/Candidate(s)://
 
 //Task Description:// Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [[data_storage|Data Storage]])
 
