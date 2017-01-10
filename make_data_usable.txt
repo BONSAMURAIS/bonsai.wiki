@@ -168,20 +168,3 @@ The aim is to allow users to specify additional data filters and system algorith
 
 <file>
 
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-
-
-
-
