@@ -3,12 +3,9 @@
 
 
 ===== Datasets interaction algorithms =====
-
-//Priority:// Itermediate;
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s)://
+  * //Priority:// Intermediate;
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// Stefano Merciai, Jannick Schmidt
 
 //Description of task://
 
