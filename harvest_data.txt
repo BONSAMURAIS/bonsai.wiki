@@ -163,30 +163,6 @@ See Task **Data upload template** in [[data_addition|Data addition]]
 See Task **Data upload interface** in [[data_addition|Data addition]]
 
 
-------------
 
-
-
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Intermediate; General availability = Low
-
-//Estimated person-hours:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
 
 
