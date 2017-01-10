@@ -53,19 +53,12 @@ Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was develop
      * Free text
 
 //Technical specifications://
-Use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
-
-Units: Units types and unit conversions shall be defined. Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties (??). Possibility to use: [[http://www.qudt.org/|QUDT (Quantity, Unit, Dimension and Type ontology)]]
-
-Properties: 
-Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format.
-It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
-
-Time: We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [[http://www.isi.edu/~hobbs/owl-time.html|OWL Time (time ontology)]].
-
-Location: Possibility to use [[http://www.opengeospatial.org/standards/geosparql|GeoSPARQL (geospatial ontology)]].
-
-Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]]
+We should use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
+  * Units: Units types and unit conversions shall be defined. Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties (??). Possibility to use: [[http://www.qudt.org/|QUDT (Quantity, Unit, Dimension and Type ontology)]]
+  * Properties: Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
+  * Time: We follow - for the time being - the limitation of [[http://www.ecoinvent.org/|ecoinvent]] to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [[http://www.isi.edu/~hobbs/owl-time.html|OWL Time (time ontology)]].
+  * Location: Possibility to use [[http://www.opengeospatial.org/standards/geosparql|GeoSPARQL (geospatial ontology)]].
+  * Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]]
 
 
 
