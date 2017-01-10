@@ -40,12 +40,9 @@ See Disaggregation routines in [[data_integration|Data integration]]
 
 
 ===== Re-balancing routines =====
-
-//Priority:// Low;
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s)://
+  * //Priority:// Low;
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s)://
 
 //Description of task://
 
