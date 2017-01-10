@@ -115,10 +115,6 @@ Demonstrate SPARQL queries on RDF store:
   * Dual core processors
 
   * And for the software requirements, ckan recommends: Ubuntu 14.04 64bit (deb package available). Redhat/Centos have also been tested and all main linux distributions should work.
-  * For the Web server:Apache, Nginx, for https and caching, Python 2.7.x
+  * For the Web server: Apache, Nginx, for https and caching, Python 2.7.x
   * For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
-
-
-
-
 
