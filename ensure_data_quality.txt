@@ -1,14 +1,9 @@
 ====== Global Impact Assessment (IA) ======
 
 ===== Import of IA models =====
-
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// High;
-
-//Estimated man-hour:// 50
-
-//Volunteer(s)/Candidate(s):// Stefano
+  * //Priority:// High;
+  * //Estimated man-hour:// 50
+  * //Volunteer(s)/Candidate(s):// Stefano Merciai, Marie de Saxcé, (2.-0 team)
 
 //Description of task:// Convert an impact model (e.g. STEPWISE) into a programming language that allow to use the model on the database. We could already now convert impact assessment factors to activity datasets, for inclusion in the DB matrix: if the STEPWISE formulas are available the factors could be calculated as extensions.
 
