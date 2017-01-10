@@ -94,15 +94,13 @@ Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent
 All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
 Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
-
-//Technical specifications:// 
 XML schemas can  be translated to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
   * Excel template --> parsing to RDF store (Stefan)
   * Ecospold2 files --> parsing to RDF store (Chris Mutel) 
   * ILCD files --> parsing to RDF store? (start with https://github.com/cbdavis/ILCD-to-RDF)
 Browser-integration of the above is required.
 
-//Questions/Discussions:// Further work: 
+Further work: 
 
 Interface for batch editing of RDF store, using difference files? Needs user cases and stress testing
   * Expanding Excel template parsing to cover more data fields and less well-structured files(machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine the description)
