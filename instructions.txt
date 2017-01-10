@@ -3,6 +3,11 @@
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page. Subtasks can be added by using lower headline levels.//
 
 
+
+------------------------
+
+<file>
+
 ===== Template - Replace with new task's name =====
 Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
 
