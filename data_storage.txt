@@ -70,7 +70,7 @@ Author and provenance: How data is generated? where did it come from? how was it
 
 
 
-===== Storage of algorithms and calculated product footprints =====
+===== Storage of software algorithms =====
 
 //Priority:// High
 
