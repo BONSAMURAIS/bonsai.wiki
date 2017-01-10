@@ -6,9 +6,9 @@
 
 //Estimated man-hour:// 70
 
-//Volunteer(s)/Candidate(s):// ...
+//Volunteer(s)/Candidate(s):// Chris Mutel, cKan team?
 
-//Description of task:// Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the 6 identifying dimensions, the data format (amount, unit, uncertainty), and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
+//Functional specification//: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the 6 identifying dimensions, the data format (amount, unit, uncertainty), and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
 
 //Technical specifications://
 
@@ -23,8 +23,7 @@ Another example that fulfills the triple store requirements is for example: http
 
 Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
-
-
+---------
 
 ===== Further specification of data format =====
 
@@ -32,7 +31,7 @@ Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was develop
 
 //Estimated man-hour:// 70
 
-//Volunteer(s)/Candidate(s):// ...
+//Volunteer(s)/Candidate(s):// Chris Mutel, cKan team
 
 //Description of task:// Provide further specifications for the formats of:
   * Core data:
@@ -60,16 +59,15 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
   * Location: Possibility to use [[http://www.opengeospatial.org/standards/geosparql|GeoSPARQL (geospatial ontology)]].
   * Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]]
 
+-----------
 
-
-
-===== Storage of software algorithms =====
+===== Storage of source code/software algorithms =====
 
 //Priority:// High
 
 //Estimated man-hour:// 50
 
-//Volunteer(s)/Candidate(s):// ...
+//Volunteer(s)/Candidate(s):// all developers
 
 //Description of task://
 
@@ -77,11 +75,12 @@ Besides the core database BONSAI will store algorithms and software code for est
 
 //Technical specifications:// The BONSAI source code should be made available from this public repository in Github: [[https://github.com/BONSAMURAIS]]
 
+--------
 ===== Storage of calculated product footprints =====
 
-Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
+//Functional specifications://Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
 
-Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
+//Technical specifications://Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 ----------------------------------------------------------------
 ===== Query parsel =====
@@ -108,9 +107,7 @@ Demonstrate SPARQL queries on RDF store:
   * [[https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics|SPARQL Queries for Statistics]]
   * The speed could be a limitation but there are possibilities to reduce the file size.
 
-//Questions/Discussions://
-
-
+------------
 ===== Clarification of minimum security issues =====
 //Priority:// High;
 
@@ -119,10 +116,16 @@ Demonstrate SPARQL queries on RDF store:
 //Volunteer(s)/Candidate(s):// 
 
 //Description of task:// 
+  * The Web and DB can be on same server but we recommend separation for security reasons so DB is not publicly available.
+  * As well as the production servers above we would also recommend creating a staging environment so any new development work can be tested prior to deploying to the live environment. This staging environment can use lower specification hardware but the configuration should obviously mirror the production environment.
 
-//Technical specifications://
-
-
+//Technical specifications:// cKan recommends for a city level portal with lower traffic levels:
+  * 2 * Servers with 2GB of RAM (Web and DB/solr)
+  * 80GB hard drive on both. (You may want more storage on the Web server if you intend to do a lot of file storage)
+  * Dual core processors
+And for the software requirements, ckan recommends: Ubuntu 14.04 64bit (deb package available). Redhat/Centos have also been tested and all main linux distributions should work.
+For the Web server:Apache, Nginx, for https and caching, Python 2.7.x
+For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
 
 --------------------------------------------------------
 
@@ -151,25 +154,5 @@ WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC
 
 
 
-<file>
 
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Intermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make an issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. Here, you simply copy the link)
-
-</file>
 
