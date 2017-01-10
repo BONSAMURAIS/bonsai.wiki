@@ -1,22 +1,5 @@
 ====== Discussions ======
-//
-Please give a number to each topic and refer to specific Working Group (**WG**) and Work PAckage (**WP**) or Core Database Architecture (**CDA**) in order to contextualize the discussion. Follow the format below.//
 
-**TEMPLATE:**
-
-<file>
-
-==== # specify WG and WP or CDA issue ====
- 
--> user 1
-
--> user 2
-
--> ...
-
-</file>
-
-------------------------------------------------------------
 
 ==== 1 CDA - Data Addition ====
  
