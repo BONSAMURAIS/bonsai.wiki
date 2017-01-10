@@ -9,7 +9,7 @@
 
 //Description of task://
 
-Algothms handling the interaction between:
+Algorithms handling the interaction between:
   * global and local datasets, e.g. production volume conflicts;
   * datasets for different time periods for now-casting and scenarios forecasting purposes and the temporal linkinkg of data for stock modelling (see "Storing stock data" in [[harvest_data|Big Data Harvesting]]. 
   * the temporal linking of waste treatment datasets, e.g. handles flows between activities with different time periods
