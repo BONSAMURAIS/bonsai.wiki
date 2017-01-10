@@ -72,12 +72,9 @@ Matching geographically specified data (???More precise, clearer?)
 
 
 ===== Disaggregation routines =====
-
-//Priority:// Intermediate
-
-//Estimated man-hour:// 250
-
-//Volunteer(s)/Candidate(s):// Stefano
+  * //Priority:// Intermediate
+  * //Estimated man-hour:// 250
+  * //Volunteer(s)/Candidate(s):// Stefano
 
 //Description of task:// 
 Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under.  
