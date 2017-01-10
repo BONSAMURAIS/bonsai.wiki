@@ -51,8 +51,6 @@ To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide
 
 Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
-//Questions/Discussions://
-
 --------------------------------------------------------
 
 ===== Linking algorithm  =====
