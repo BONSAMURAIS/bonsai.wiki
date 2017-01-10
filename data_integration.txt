@@ -27,15 +27,11 @@ WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC
 ----------------
 
 ===== Semi-automatic name matching =====
+  * //Priority:// Low
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// Stefano Merciai, Jannick Schmidt
 
-//Priority:// Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
+//Functional specifications:// The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
 
 Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
 
