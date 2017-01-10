@@ -69,10 +69,8 @@ Large amounts of footprint-relevant data are available in the public domain, but
 //Priority:// intermediate;
 
 ==== Data scraping ====
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s)://
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s)://
 
 //Task Description:// Data Harvesting Scripts / Scrapers (Scraping of bulk data sources). 
 Harvesting data on process description from existing literature.  
