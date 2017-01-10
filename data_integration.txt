@@ -36,12 +36,10 @@ Matching is also required when databases have different levels of aggregation (e
 
 Match between user queries and the database available products. Allow users to query the database using natural language free-text search
 
-//Technical specifications://
-Example of translation  between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]
-
-To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
-
-Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
+//Technical specifications://Example of translation between numerous industrial classification codes, see [[http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1|unstats example]]. 
+  * WIOD seems to use [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27|ISIC Rev. 4]], although it groups multiple ISIC codes into single codes (are these derived from [[http://www.euklems.net/eukISIC4.shtml|KLEMS]]? compare [[http://www.euklems.net/data/09i/sources/readme_09i.txt|KLEMS codes]] to [[http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2|ISIC Rev. 3]]).
+  * To deal with synonyms, see [[https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html|elastic search]]. 
+  * Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
 --------------------------------------------------------
 
