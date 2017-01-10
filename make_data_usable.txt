@@ -59,12 +59,9 @@ Store balancing errors as separate vectors (re-balancing only used as last resor
 
 
 ===== SUT gap-filling & correction routines =====
-
-//Priority:// Intermediate;
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// Stefano, Konstantin
+  * //Priority:// Intermediate;
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// Stefano, Konstantin
 
 //Description of task://
 
