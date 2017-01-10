@@ -117,30 +117,6 @@ Interface for batch editing of RDF store, using difference files? Needs user cas
   * Expanding parsing to cover other file types than Excel
   * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
 
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
-------------------------------------------------
 
-
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
