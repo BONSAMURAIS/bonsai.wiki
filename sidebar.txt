@@ -22,3 +22,5 @@
 [[Developer community]]
 
 [[licensing_conditions|License and license issues]]
+
+** Instructions **
