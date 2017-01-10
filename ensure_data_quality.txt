@@ -17,12 +17,9 @@ Further work for future task:
 
 
 ====== Uncertainty ======
-
-//Priority:// Low;
-
-//Estimated man-hour:// 150
-
-//Volunteer(s)/Candidate(s):// 
+  * //Priority:// Low/Intermediate
+  * //Estimated man-hour:// 150
+  * //Volunteer(s)/Candidate(s):// 
 
 //Description of task://Calculation of uncertainties; 
 Follow up: Discussion and documentation of available and assumed model uncertainty (Andreas Ciroth)
