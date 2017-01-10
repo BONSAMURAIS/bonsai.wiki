@@ -1,7 +1,6 @@
 ** Instructions on how to fill the wiki **
 
-//For Questions and Discussions//
-To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.
+For Questions and Discussions to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.
 
 ----------------------------------------------------------------
 
