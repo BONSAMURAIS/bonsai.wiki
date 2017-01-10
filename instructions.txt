@@ -6,6 +6,7 @@ This wiki should contain both the BONSAI functional and technical specifications
 
 //A technical specification// describes the internal implementation of the program. It talks about data structures, relational database models, choice of programming languages and tools, algorithms, etc.
 
+------------------------
 
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. Subtasks can be added by using lower headline levels.//
 
