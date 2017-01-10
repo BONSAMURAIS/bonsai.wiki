@@ -3,7 +3,7 @@
 
 
 ===== Classifications and correspondence tables =====
-  * //Priority:// Intermediate/High
+  * //Priority:// Intermediate
   * //Estimated man-hour:// 100
   * //Volunteer(s)/Candidate(s):// Stefano Merciai
 
