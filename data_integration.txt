@@ -57,12 +57,9 @@ Construction of product recipes. Links a product to a set of products. This is t
 
 
 ==== Linking data sources ====
-
-//Priority:// High 
-
-//Estimated man-hour:// 350
-
-//Volunteer(s)/Candidate(s):// Stefano, ...
+  * //Priority:// High 
+  * //Estimated man-hour:// 350
+  * //Volunteer(s)/Candidate(s):// Stefano Merciai, Jannick Schmidt
 
 //Description of task://
 
