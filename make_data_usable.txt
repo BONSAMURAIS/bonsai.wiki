@@ -22,9 +22,7 @@
   * //Estimated man-hour:// ...
   * //Volunteer(s)/Candidate(s)://
 
-//Description of task://
-
-Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
+//Description of task:// Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
 
 //Technical specifications://
 
