@@ -79,12 +79,9 @@ Algorithms could be made more sector or country-specific to improve the quality 
 --------------------------------------------------------------
 
  ===== Generation of custom geographic data =====
-
-//Priority:// Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// Chris Mutel
+  * //Priority:// Low
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// Chris Mutel
 
 //Description of task:// 
 Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
