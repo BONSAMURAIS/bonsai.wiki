@@ -1,9 +1,9 @@
 ** Instructions on how to fill the wiki **
 
 
-// Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page. Subtasks can be added by using lower headline levels.//
+// Please avoid duplicating tasks, check if a task is already existing before adding a new one. Subtasks can be added by using lower headline levels.//
 
-------------------------
+//Use the Template below when adding a new task://
 
 <file>
 
