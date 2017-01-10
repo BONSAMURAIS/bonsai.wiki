@@ -18,7 +18,7 @@ For an example of RDF database development see [[https://github.com/bio2rdf/bio2
 
 Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
-//Questions/Discussions://
+
 
 
 ===== Further specification of data format =====
