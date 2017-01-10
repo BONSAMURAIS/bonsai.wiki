@@ -61,15 +61,10 @@ Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent
 
 
 ===== Data Upload Template =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// High
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
+  * //Priority:// High
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// ...
+//Functional specifications://
 The template facilitates data uploads. Users should be able to upload new data by using a standardized template for data addition. Data will then be integrated in calculations if fulfilling the validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
 
 The template should provide the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. A quality-score could be attached to conflicting data from competing sources.
