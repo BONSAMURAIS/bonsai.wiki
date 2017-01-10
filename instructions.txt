@@ -34,7 +34,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 
 ------------------------
 
-//On the Discussion page, please give a number to each topic and refer to specific Working Group (**WG**) and Work PAckage (**WP**) or Core Database Architecture (**CDA**) in order to contextualize the discussion. Follow the format below://
+//On the Discussion page, please give a number to each topic and refer to specific Working Group (WG) and Work PAckage (WP) or Core Database Architecture (CDA) in order to contextualize the discussion. Follow the format below://
 
 <file>
 
