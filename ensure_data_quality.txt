@@ -66,8 +66,6 @@ http://dx.doi.org/10.1162%2F10881980052541981
   * Not fully validated datasets can be 'parked' for further review.
   * Derive new validation rules based on previous errors (long-term).
   * Managing provenance and traceability of edits to large datasets
-
-//Questions/Discussions://
   * ecoinvent registered more than 100 validation rules, including formatting rules, internal consistency checks, consistency against the database, mass balance checks. Without any additional knowledge. 
 
 
