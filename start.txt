@@ -4,7 +4,7 @@ This wiki contains both the BONSAI functional and technical specifications.
 
 //A functional specification// describes how a product will work entirely from the user’s perspective. It doesn’t care how the thing is implemented. It talks about features. It specifies screens, menus, dialogs, and so on.
 
-//A technical specification// describes the internal implementation of the program. It talks about data 
+//A technical specification// describes the internal implementation of the program. It talks about data structures, relational database models, choice of programming languages and tools, algorithms, etc.
 
 The other purposes of the BONSAI wiki are:
 
@@ -12,8 +12,6 @@ The other purposes of the BONSAI wiki are:
   * keep the community constantly aligned and updated;
   * provide descriptions and links to relevant existing software code and data;
   * outline the missing parts of the database system, action to be taken, define and organize tasks.
-
-structures, relational database models, choice of programming languages and tools, algorithms, etc.
 
 
 ------------------------
