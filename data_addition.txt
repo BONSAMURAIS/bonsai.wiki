@@ -19,9 +19,6 @@ It provides, for queries concerning a single product, externalities expressed as
   * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
   * visualizing one product in comparison with the best performing 20% of all products of the same category
 
-//Questions/Discussions:// 
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
 
 ==== Data download interface ====
 
