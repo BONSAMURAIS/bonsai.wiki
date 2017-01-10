@@ -13,8 +13,9 @@
 //Technical specifications://
 Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
 
-    The triple format allows for utmost flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text).
-    The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This design enables a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. 
+The triple format allows for utmost flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text).
+
+The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This design enables a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. 
 
 Metadata can be stored as [[https://en.wikipedia.org/wiki/Named_graph|graphs]] and as [[https://jena.apache.org/documentation/query/property_paths.html|property paths queries]]. These allow you to traversal a network of facts until some sort of terminating condition is met. 
 For an example of RDF database development see [[https://github.com/bio2rdf/bio2rdf-scripts/wiki|Bio2RDF]] 
