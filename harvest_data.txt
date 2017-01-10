@@ -76,9 +76,7 @@ Large amounts of footprint-relevant data are available in the public domain, but
 Harvesting data on process description from existing literature.  
 Data such as FAOSTAT (or USDA data?) data could be integrated first as an example.  
 
-//Technical specifications://
-
-The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
+//Technical specifications:// The [[http://deepdive.stanford.edu/|DeepDive]] project is quite interesting for this and has already been applied for tasks such as [[http://arxiv.org/abs/1406.2963|improving paleological databases]].
 
 
 ==== Text mining ====
