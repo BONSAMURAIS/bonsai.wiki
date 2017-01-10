@@ -8,7 +8,7 @@ Here a few suggestions to facilitate the collaboration within the community:
   * Write topics/tasks under the appropriate **Working Group** (WG) and **Work Package** (WP) under each WG. Tasks concerning more than a WG are listed under "Core Database Architecture" (CDA)
   * For chats, discussion and sketches you may also use [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]]
   * In order to make the project operational, if possible, it would help to suggest for each task:
-      * technical specifications for developers (e.g. required inputs from other tasks, tools, resources AND/OR expected outcome/functions deliverables useful for other tasks)
+      * technical specifications for developers (e.g. required inputs from other tasks, tools, resources and/or expected outcome/functions deliverables useful for other tasks)
       * estimation of work load (in man-hour)
 
 ------------------------
