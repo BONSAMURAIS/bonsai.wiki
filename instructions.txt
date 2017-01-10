@@ -30,7 +30,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 </file>
 ------------------------
 
-//For Questions and Discussions to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.//
+//For questions and discussions, to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.//
 
 ------------------------
 
