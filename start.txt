@@ -1,7 +1,15 @@
 
 **Big Open Network for Sustainability Assesment Information (website: [[https://bonsai.uno/|BONSAI]])**
 
-This wiki is the result of the collective intelligence of a community of developers. Its purpose is to:
+This wiki should contain both the BONSAI functional and technical specifications. The rough functional specifications to convince possible donnors are already presented on the [[https://bonsai.uno/|BONSAI website]].
+
+//A functional specification// describes how a product will work entirely from the user’s perspective. It doesn’t care how the thing is implemented. It talks about features. It specifies screens, menus, dialogs, and so on.
+
+//A technical specification// describes the internal implementation of the program. It talks about data structures, relational database models, choice of programming languages and tools, algorithms, etc.
+
+------------------------
+
+The other purposes are:
 
   * communicate decisions and development issues to the BONSAI developer community;
   * keep the community constantly aligned and updated;
