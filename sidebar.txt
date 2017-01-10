@@ -7,6 +7,8 @@
 
 [[Instructions]]
 
+**[[Glossary]]**
+
 **[[Core database| Core Database Architecture]]**
 
   * [[Data storage]]
@@ -20,7 +22,5 @@
   * [[make_data_usable|Make Data Usable]]
 
 **[[FAQ]]**
-
-**[[Glossary]]**
 
 **[[Open Discussions]]**
