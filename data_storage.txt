@@ -44,6 +44,7 @@ Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was develop
      * Provenance
      * Structured metadata
      * Free text
+   * A separate flow-by-flow matrix should store information on complementarity and substitutability between products.
 
 //Technical specifications://
 We should use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
