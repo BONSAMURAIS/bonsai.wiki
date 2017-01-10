@@ -61,7 +61,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 -----------
 
-===== Storage of source code/software algorithms =====
+===== Storage of source code =====
 
 //Priority:// High
 
@@ -69,9 +69,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 //Volunteer(s)/Candidate(s):// all developers
 
-//Description of task://
-
-Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
+//Description of task:// Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
 
 //Technical specifications:// The BONSAI source code should be made available from this public repository in Github: [[https://github.com/BONSAMURAIS]]
 
