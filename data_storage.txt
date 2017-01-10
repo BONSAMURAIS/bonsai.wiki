@@ -77,8 +77,7 @@ Besides the core database BONSAI will store algorithms and software code for est
 
 Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
-//Technical specifications://
-...
+//Technical specifications:// The BONSAI source code should be made available from this public repository in Github: [[https://github.com/BONSAMURAIS]]
 
 //Questions/Discussions://
 Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
