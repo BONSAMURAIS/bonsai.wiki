@@ -3,6 +3,8 @@
 
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. Subtasks can be added by using lower headline levels.//
 
+------------------------
+
 //Use the Template below when adding a new task://
 
 <file>
