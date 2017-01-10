@@ -5,8 +5,6 @@
 
 ===== Web interface =====
 
-//Priority://  High
-
 ==== Results' display interface ====
   * Priority: High
   * //Estimated man-hour:// 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)
