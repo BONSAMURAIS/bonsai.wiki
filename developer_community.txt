@@ -11,9 +11,6 @@ This wiki is the result of the collective intelligence of a community of develop
   * Marie de Saxcé from 2.-0 LCA consultants
   * Stefano Merciai from 2.-0 LCA consultants
   * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
-
-Other involved developers are:
-
   * Radek Lonka from Norwegian University of Science and Technology, Trondheim
   * Richard Wood from NTNU
   * João Rodrigues, Leiden University
@@ -21,6 +18,7 @@ Other involved developers are:
   * Andreas Ciroth, from GreenDelta/OpenLCA
   * Pascal Lesage, from école Polytechnique de Montréal
   * Tom Gloria, from Industrial Ecology
+  * Manuel Klarmann, from Eaternity
 
 
 Coordination with sister initiatives:
