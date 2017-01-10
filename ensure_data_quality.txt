@@ -46,14 +46,9 @@ http://dx.doi.org/10.1162%2F10881980052541981
 -----------------------------------------------------------
 
 ====== Validation ======
-
-
-
-//Priority:// Itermediate;
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// Stefan; (...)
+  * //Priority:// Intermediate;
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// Stefan Pauliuk
 
 //Description of task://  Define minimum validation requirements. Implement ontological validation, validation of the formal structure (string format, number format, units, ...) 
 
