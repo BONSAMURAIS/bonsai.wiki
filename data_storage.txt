@@ -6,7 +6,7 @@
 
 //Estimated man-hour:// 70
 
-//Volunteer(s)/Candidate(s):// Chris Mutel, cKan team?
+//Volunteer(s)/Candidate(s):// Chris Davis, cKan team?
 
 //Functional specification//: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the 6 identifying dimensions, the data format (amount, unit, uncertainty), and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
 
