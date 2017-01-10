@@ -1,5 +1,11 @@
 ** Instructions on how to fill the wiki **
 
+This wiki should contain both the BONSAI functional and technical specifications.
+
+//A functional specification// describes how a product will work entirely from the user’s perspective. It doesn’t care how the thing is implemented. It talks about features. It specifies screens, menus, dialogs, and so on.
+
+//A technical specification// describes the internal implementation of the program. It talks about data structures, relational database models, choice of programming languages and tools, algorithms, etc.
+
 
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. Subtasks can be added by using lower headline levels.//
 
