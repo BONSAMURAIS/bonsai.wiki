@@ -62,7 +62,7 @@ Location: Possibility to use [[http://www.opengeospatial.org/standards/geosparql
 
 Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://dublincore.org/|Dublin Core]], [[http://www.w3.org/TR/prov-overview/|PROV]], [[http://www.w3.org/TR/void/|VoID]], [[http://www.w3.org/2004/02/skos/|SKOS]]
 
-//Questions/Discussions://
+
 
 
 ===== Storage of algorithms and calculated product footprints =====
