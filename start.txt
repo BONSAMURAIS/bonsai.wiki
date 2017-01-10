@@ -1,5 +1,4 @@
-
-**Big Open Network for Sustainability Assesment Information (website: [[https://bonsai.uno/|BONSAI]])**
+==== OVERVIEW ====
 
 This wiki should contain both the BONSAI functional and technical specifications. The rough functional specifications to convince possible donnors are already presented on the [[https://bonsai.uno/|BONSAI website]].
 
