@@ -2,12 +2,9 @@
 
 
 ===== Fill the beta version with default SUTs =====
-
-//Priority:// High;
-
-//Estimated man-hour:// 300
-
-//Volunteer(s)/Candidate(s):// Stefano, Konstantin, Marie, Michele
+  * //Priority:// High;
+  * //Estimated man-hour:// 300
+  * //Volunteer(s)/Candidate(s):// Stefano, Konstantin, Marie, Michele
 
 //Description of task://
 
