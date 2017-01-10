@@ -76,9 +76,9 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 --------
 ===== Storage of calculated product footprints =====
 
-//Functional specifications://Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
+//Functional specifications:// Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
 
-//Technical specifications://Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
+//Technical specifications:// Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 ----------------------------------------------------------------
 ===== Query parsel =====
