@@ -94,13 +94,10 @@ Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|rep
 
 ----------------------
  
- ===== Markets and marginal production mixes routines =====
-
-//Priority:// Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// Bo, Stefan, Konstantin, Stefano
+ ===== Markets and marginal production mixes routines ===== 
+  * //Priority:// Low
+  * //Estimated man-hour:// ...
+  * //Volunteer(s)/Candidate(s):// Bo, Stefan, Konstantin, Stefano
 
 //Description of task:// 
 
