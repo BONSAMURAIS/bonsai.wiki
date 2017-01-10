@@ -5,8 +5,6 @@
 
 [[licensing_conditions|License and license issues]]
 
-**[[Instructions|Good editing practice]]**
-
 **[[Glossary]]**
 
 **[[Core database| Core Database Architecture]]**
@@ -24,3 +22,5 @@
 **[[FAQ]]**
 
 **[[Open Discussions]]**
+
+**[[Instructions|Good editing practice]]**
