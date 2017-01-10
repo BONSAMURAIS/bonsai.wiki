@@ -18,9 +18,6 @@ Further work for future task:
   * ionalization of Impact Assessment, inclusion of temporal aspects of Impact Assessment
   * Allow for flexible system boundary between nature and culture
 
-//Questions/Discussions://
-
-
 ----------------------------------------------------------
 
 
@@ -86,7 +83,6 @@ http://dx.doi.org/10.1162%2F10881980052541981
 //Questions/Discussions://
   * ecoinvent registered more than 100 validation rules, including formatting rules, internal consistency checks, consistency against the database, mass balance checks. Without any additional knowledge. 
 
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
 
 
 -------------------------------------------------
@@ -118,29 +114,3 @@ To provide incentive to review data, a reviewer's log should also be present to 
 
 //Questions/Discussions://
 Would data editing possibly be supported by the wiki?
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-
-----------------------------------------------
-
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
