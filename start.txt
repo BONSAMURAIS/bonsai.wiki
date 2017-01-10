@@ -1,4 +1,4 @@
-==== Wiki content ====
+==== Content of BONSAI wiki====
 
 This wiki contains both the BONSAI functional and technical specifications. The rough functional specifications to convince possible donnors are already presented on the [[https://bonsai.uno/|BONSAI website]].
 
