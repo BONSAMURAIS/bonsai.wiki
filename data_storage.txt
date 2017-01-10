@@ -31,7 +31,7 @@ Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was develop
 
 //Estimated man-hour:// 70
 
-//Volunteer(s)/Candidate(s):// Chris Mutel, cKan team
+//Volunteer(s)/Candidate(s):// Chris Davis, cKan team
 
 //Description of task:// Provide further specifications for the formats of:
   * Core data:
