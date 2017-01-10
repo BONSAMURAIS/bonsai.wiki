@@ -163,8 +163,5 @@ The aim is to allow users to specify additional data filters and system algorith
   * Address detailed IAM modellers: MARKAL, IMAGE. 
 
 
----------------------------------------------------
 
-
-<file>
 
