@@ -8,7 +8,7 @@ This wiki contains both the BONSAI functional and technical specifications. The 
 
 ------------------------
 
-The other purposes are:
+The other purposes of the BONSAI wiki are:
 
   * communicate decisions and development issues to the BONSAI developer community;
   * keep the community constantly aligned and updated;
