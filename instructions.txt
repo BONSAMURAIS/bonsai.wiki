@@ -1,8 +1,5 @@
 ** Instructions on how to fill the wiki **
 
-For Questions and Discussions to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.
-
-----------------------------------------------------------------
 
 // Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks using the template provided at the bottom of the page. Subtasks can be added by using lower headline levels.//
 
@@ -29,4 +26,6 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 (To make an issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. Here, you simply copy the link)
 
 </file>
+------------------------
 
+For Questions and Discussions to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.
