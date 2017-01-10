@@ -40,8 +40,6 @@ The data download interface should allow to search, find, display and edit datas
   *  See Research Data Alliance recommendations on [[https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf|Data citation of evolving data]].
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [[http://www.sankey-diagrams.com/|Sankey diagrams]] or pymrio, visualize the meaning of negative flows in an intuitive way.
 
-//Questions/Discussions://
-
 ==== Data upload interface ====
 
 //Description of task:// Browser-based interface to upload and parse xls files with process information.
