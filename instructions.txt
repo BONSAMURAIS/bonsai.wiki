@@ -28,4 +28,24 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 </file>
 ------------------------
 
-For Questions and Discussions to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.
+//For Questions and Discussions to make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first.//
+
+------------------------
+
+//On the Discussion page, please give a number to each topic and refer to specific Working Group (**WG**) and Work PAckage (**WP**) or Core Database Architecture (**CDA**) in order to contextualize the discussion. Follow the format below.//
+
+**TEMPLATE:**
+
+<file>
+
+==== # specify WG and WP or CDA issue ====
+ 
+-> user 1
+
+-> user 2
+
+-> ...
+
+</file>
+
+------------------------------------------------------------
