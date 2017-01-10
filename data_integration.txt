@@ -67,8 +67,6 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
 
 //Technical specifications://
-...
-
 
 ---------------------------------------------------------
 
@@ -87,11 +85,6 @@ Routines to combine data from different sources, years, classifications, layers,
 Matching geographically specified data (???More precise, clearer?)
 
 //Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
 
 --------------------------------------------------
 
@@ -110,29 +103,5 @@ Build disaggregation routines (Hybridization) for industries, commodities, regio
 //Technical specifications:// 
 Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
 
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
 ------------------------
 
-<file>
-
-===== Template - Replace with new task's name =====
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
-
-//Priority:// Beta Version = High; Release Candidate = Itermediate; General availability = Low
-
-//Estimated man-hour:// ...
-
-//Volunteer(s)/Candidate(s):// ...
-
-//Description of task://
-...
-
-//Technical specifications://
-...
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
