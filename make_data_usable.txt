@@ -39,8 +39,6 @@ Algorithms handling the propagation of uncertainty from raw data to calculated/r
 
 //Technical specifications://
 
-//Questions/Discussions://
-
 ----------------------------------------------------
 
 ===== Disaggregation routines =====
@@ -69,9 +67,6 @@ Give feedback to the filtering mechanism.  All balancing (mass and monetary can 
 
 Store balancing errors as separate vectors (re-balancing only used as last resort).
 
-//Questions/Discussions://
-
-
 ----------------------------------------------------------
 
 
@@ -96,8 +91,6 @@ Algorithms could be made more sector or country-specific to improve the quality 
   * Analysing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
   * Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [[http://dx.doi.org/10.1080/09535314.2014.987731|Wenz et al 2015]] and [[http://www.mdpi.com/2071-1050/7/1/138|Wood et al 2014]] to get started.
 
-//Questions/Discussions://
-
 --------------------------------------------------------------
 
  ===== Generation of custom geographic data =====
@@ -117,9 +110,6 @@ Matching geographically specified data (handling how flows are specified between
 
 Example of a [[https://bitbucket.org/cmutel/constructive-geometries/overview|repository]] that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [[https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default|topology-journal.rst]] for instructions and journal of what was done and why.
 
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
 ----------------------
  
  ===== Markets and marginal production mixes routines =====
@@ -138,10 +128,6 @@ Routines for markets and marginal production mixes. Identify marginal suppliers 
 
 Implement validations required to deal with all possible co-production situations. 
 Represent marginal suppliers in matrix form to match SUT. 
-
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
 
 ----------------------------------------------------------------------
  
@@ -195,12 +181,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 ...
 
 //Technical specifications://
-...
 
-//Questions/Discussions://
-(To make the issue more visible, write it in [[faq|FAQ]] or [[https://pad.riseup.net/p/bonsamurais|Bonsamurais]] specifying WG,WP and TASK first. here, you simply copy the link)
-
-</file>
 
 
 
