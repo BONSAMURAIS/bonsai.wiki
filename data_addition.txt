@@ -1,6 +1,5 @@
 ====== Data addition ======
 
-// Please avoid duplicating tasks, check if a task is already existing before adding a new one. If necessary, add new tasks following the template provided at the bottom of the page.//
 
 
 
