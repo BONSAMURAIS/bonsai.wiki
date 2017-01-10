@@ -3,22 +3,23 @@
 
 This wiki is the result of the collective intelligence of a community of developers:
 
+  * Andreas Ciroth, from GreenDelta/OpenLCA
   * Ben Zhu from TU Delft
   * Bo Weidema from Aalborg University
   * Chris Davis from University of Groningen
   * Chris Mutel from PSI/Brightway
+  * João Rodrigues, Leiden University
   * Konstantin Stadler from NTNU
+  * Manuel Klarmann, from Eaternity
   * Marie de Saxcé from 2.-0 LCA consultants
-  * Stefano Merciai from 2.-0 LCA consultants
-  * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
+  * Pascal Lesage, from école Polytechnique de Montréal
   * Radek Lonka from Norwegian University of Science and Technology, Trondheim
   * Richard Wood from NTNU
-  * João Rodrigues, Leiden University
+  * Stefano Merciai from 2.-0 LCA consultants
+  * Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
   * Tomas Navarrete, Luxembourg Institute of Science & Technology
-  * Andreas Ciroth, from GreenDelta/OpenLCA
-  * Pascal Lesage, from école Polytechnique de Montréal
   * Tom Gloria, from Industrial Ecology
-  * Manuel Klarmann, from Eaternity
+
 
 
 Coordination with sister initiatives:
