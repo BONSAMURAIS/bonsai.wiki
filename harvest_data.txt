@@ -95,10 +95,8 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 ----------------------------------------------------------------
 
 ===== Unit converter =====
-
-//Priority:// intermediate;
-
-//Estimated man-hour:// ...
+  * //Priority:// intermediate;
+  * //Estimated man-hour:// ...
 
 //Task Description:// 
 Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontology is necessary to perform conversions to standard units (kg) and recognize the types of units (mass, energy, etc) being used.
