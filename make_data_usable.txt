@@ -23,9 +23,6 @@ Algothms handling the interaction between:
 
 //Technical specifications://
 
-//Questions/Discussions://
-
-
 ------------------------------------------------------
 
 ===== Uncertainty & flow properties propagation =====
