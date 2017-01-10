@@ -43,7 +43,7 @@ See Disaggregation routines in [[data_integration|Data integration]]
 //Description of task:// Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
 Balancing, validation, reprocessing occurring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
 
-//Technical specifications://Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units
+//Technical specifications:// Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units
 
 Store balancing errors as separate vectors (re-balancing only used as last resort).
 
