@@ -26,14 +26,11 @@ Consider placing the triple-store on [[https://ipfs.io/|IPFS]]. IPFS was develop
 ---------
 
 ===== Further specification of data format =====
-
 //Priority:// High;
-
 //Estimated man-hour:// 70
-
 //Volunteer(s)/Candidate(s):// Chris Davis, cKan team
 
-//Description of task:// Provide further specifications for the formats of:
+//Functional specifications:// Provide further specifications for the formats of:
   * Core data:
       * Amounts
       * Units
