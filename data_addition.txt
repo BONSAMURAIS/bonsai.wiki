@@ -86,14 +86,11 @@ Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent
 -----------------------------------
 
 ===== Data format converter =====
+  * //Priority:// High;
+  * //Estimated man-hour:// 100
+  * //Volunteer(s)/Candidate(s):// Stefan, Chris Mutel
 
-//Priority:// High;
-
-//Estimated man-hour:// 100
-
-//Volunteer(s)/Candidate(s):// Stefan, Chris Mutel
-
-//Description of task://
+//Technical specifications://
 All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
 Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
