@@ -1,6 +1,12 @@
 
 **[[start|Home]]**
 
+[[Developer community]]
+
+[[licensing_conditions|License and license issues]]
+
+[[Instructions]]
+
 **[[Core database| Core Database Architecture]]**
 
   * [[Data storage]]
@@ -18,9 +24,3 @@
 **[[Glossary]]**
 
 **[[Open Discussions]]**
-
-[[Developer community]]
-
-[[licensing_conditions|License and license issues]]
-
-** [[Instructions]] **
