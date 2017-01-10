@@ -1,4 +1,4 @@
-** Instructions on how to fill the wiki **
+===== Instructions on contributions to the wiki =====
 
 This wiki should contain both the BONSAI functional and technical specifications.
 
