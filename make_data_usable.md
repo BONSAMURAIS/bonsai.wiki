@@ -1,18 +1,14 @@
-Table of contents
-
-1. [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#datasets-interaction-algorithms)
-
-2. [Data access](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#data-access)
-
-3. [User community group](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#user-community-group)
-
+### Table of contents  
+[Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#datasets-interaction-algorithms)  
+[Data access](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#data-access)  
+[User community group](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#user-community-group)  
 
 # Product System Algorithms
 
 ## Datasets interaction algorithms
-*  *Priority:* Intermediate;
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt
+*Priority:* Intermediate;  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt  
 
 *Description of task:* Algorithms handling the interaction between:
 *  global and local datasets, e.g. production volume conflicts;
@@ -25,8 +21,8 @@ Table of contents
 ***
 
 ## Unit converter
-  * *Priority:* intermediate;
-  * *Estimated man-hour:* ...
+*Priority:* intermediate;  
+*Estimated man-hour:* ...  
 
 *Task Description:* 
 Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontology is necessary to perform conversions to standard units (kg) and recognize the types of units (mass, energy, etc) being used.
@@ -44,9 +40,9 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 ***
 
 ## Uncertainty propagation
-*  *Priority:* Itermediate;
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):*
+*Priority:* Itermediate;  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):*  
 
 *Description of task:* Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
 
@@ -63,10 +59,10 @@ Disaggregation would solve problem of misaligned classifications and/or half ove
 
 ***
 
-## Re-balancing routines
-*  *Priority:* Low;
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):*
+## Re-balancing routines  
+*Priority:* Low;
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):*  
 
 *Description of task:* Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
 Balancing, validation, reprocessing occurring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
@@ -75,10 +71,10 @@ Balancing, validation, reprocessing occurring after filtering. Perform mass bala
 Store balancing errors as separate vectors (re-balancing only used as last resort).
 
 ***
-## SUT gap-filling & correction routines
-*  *Priority:* Intermediate;
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):* Stefano, Konstantin
+## SUT gap-filling & correction routines  
+*Priority:* Intermediate;  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Stefano, Konstantin  
 
 *Description of task:*
 
@@ -93,10 +89,10 @@ Algorithms could be made more sector or country-specific to improve the quality 
 *  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
 
 ***
-## Generation of custom geographic data
-*  *Priority:* Low
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):* Chris Mutel
+## Generation of custom geographic data  
+*Priority:* Low  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Chris Mutel  
 
 *Description of task:* 
 Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
@@ -109,9 +105,9 @@ Example of a [repository](https://bitbucket.org/cmutel/constructive-geometries/o
 
 ***
 ## Markets and marginal production mixes routines
-*  *Priority:* Low
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):* Bo, Stefan, Konstantin, Stefano
+*Priority:* Low  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Bo, Stefan, Konstantin, Stefano  
 
 *Description of task:* 
 Routines for markets and marginal production mixes. Identify marginal suppliers as weighted average of the suppliers that can change their capacity.
@@ -124,9 +120,9 @@ Represent marginal suppliers in matrix form to match SUT.
 # Data access
 
 ## Query parsel on triplestore
-  * *Priority:* High;
-  * *Estimated man-hour:* 150
-  * *Volunteer(s)/Candidate(s):* Chris Davis
+*Priority:* High;  
+*Estimated man-hour:* 150  
+*Volunteer(s)/Candidate(s):* Chris Davis  
 
 *Functional specifications:* The query parsel should allow users to query the database to extract the data that will be used for the direct requirement matrix. 
 
@@ -141,10 +137,10 @@ Represent marginal suppliers in matrix form to match SUT.
 
 ***
 
-## Product footprint query
-  * *Priority:* High
-  * *Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)
-  * *Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann
+## Product footprint query  
+*Priority:* High  
+*Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
+*Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann  
 
 *Description of task:* It should provide product footprinting from free text search, e.g. "match and lighter" interface. 
 
@@ -169,10 +165,7 @@ The data download interface should allow to search, find, display and edit datas
   *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.
 
-
 ***
-
-
 # User community group
 
 The purpose is to support specific user communities, both within the existing LCA/footprint community and outside (for example in the material flow and economic modelling communities), in designing web-tools for interacting with the basic data of the BONSAI database. A higher number of users increases the interest in maintaintn and improving the database.
