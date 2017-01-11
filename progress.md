@@ -13,47 +13,47 @@
 
 *  A separate flow-by-flow matrix will store information on complementarity and substitutability between products.
 
-*  Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. 
+*  Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data.
 
 *  From the supply-use data, the algorithms will produce direct requirements tables and their Leontief inverse matrices with the "product footprints", which will be stored as csv files: [example of tools for format conversions](http://librdf.org/raptor/rapper.html).
 
 *  Features to use: https://en.wikipedia.org/wiki/Named_graph, https://jena.apache.org/documentation/query/property_paths.html
- 
+
 ## Data addition
 
 
-*  The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data. 
+*  The database will be open for additions and annual updates of national supply-use tables, trade data, as well as individual flow/activity data.
 
 *  The requirements on data will be kept as low as possible to stimulate data supply.
 
-*  Quality of the data will instead be scored and reviewed subsequently. 
+*  Quality of the data will instead be scored and reviewed subsequently.
 
 *  Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
 
-*  Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow. 
+*  Mis-balances will be stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
 
 *  Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
 ## Data integration
 
 
-*  The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables that can translate between the different naming and classifications of activities and flows. 
+*  The integration of detailed flow/activity data within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of concordance tables that can translate between the different naming and classifications of activities and flows.
 
 *  Different options for software-assisted matching of data entries to the existing classifications were suggested for further investigation, both to classify data input and for querying the database using natural language free-text search.
 
 *  The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
 
-*  Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table. 
+*  Since there is no flow property that is common to all flows, the final direct requirement table needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid direct requirement table.
 
 
 Procedure to create common ontology:
 
      *  Build on existing data structures such as ecoSpold, ILCD [Minimal ontology pattern for LCA](http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/)
-     *  Translate XML schemas to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF) 
-     *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
+     *  Translate XML schemas to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF)
+     *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc.
      *  Examples for how data is generated where did it come from, how was it processed, etc.: [Dublin Core](http://dublincore.org/) , [PROV](http://www.w3.org/TR/prov-overview/) , [VoID](http://www.w3.org/TR/void/) , SKOS can be used for things that are subsets, related, etc.
 
-To learn how to make SPARQL queries on RDF stores: 
+To learn how to make SPARQL queries on RDF stores:
 
 *  [SPARQL by example by Cambridge Semantics](http://www.cambridgesemantics.com/semantic-university/sparql-by-example)
 
@@ -76,7 +76,7 @@ To learn how to make SPARQL queries on RDF stores:
 
 ##### Core Issues & Overall Design for Bonsai
 
-[[https://github.com/BONSAMURAIS/bonsai/wiki/media/proof-of-concept.png?200|alt=proof-of-concept]]
+[[https://github.com/BONSAMURAIS/bonsai/wiki/media/proof-of-concept.png|alt=proof-of-concept]]
 
 
 ##### Web interface
