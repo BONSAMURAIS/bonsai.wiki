@@ -5,6 +5,8 @@
 
 *  **Activity**: making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance.
 
+*  **Core data**: Set of all the datapoints (with their dimensions) in the database.
+
 *  **Datapoint**: Quantification of a specific property of a specific object, activity or flow; geographically and temporally specified. Has amount, unit and uncertainty.
 
 *  **Direct Requirements Table**: A matrix of flows of objects between activities, with activities as columns and products as rows. Traditionally, the objects are limited to products, but in BONSAI the objects may also be environmental, i.e. without economic value. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The transformation from Supply Use Table to Direct Requirements Table is described by a system model.
@@ -27,7 +29,7 @@
 
 *  **Macro-economic scenario**: Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the [ecoinvent terminology](http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf), it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
 
-*  **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint
+*  **Metadata**: Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint. Complement to the core data.
 
 *  **Object:**  Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock).
 
