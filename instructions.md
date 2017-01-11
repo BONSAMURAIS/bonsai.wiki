@@ -49,7 +49,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 `</file>`
 ------------------------
 
-//For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https///pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.//
+//For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.//
 
 ------------------------
 
