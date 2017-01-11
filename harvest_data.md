@@ -1,12 +1,9 @@
 # Input Output Framework
 
-
 ## Fill the beta version with default SUTs
 
 *  *Priority:* High;
-
 *  *Estimated man-hour:* 300
-
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin, Marie, Michele
 
 *Description of task:*
@@ -31,19 +28,13 @@ For the beta-version an option could be to make a very simple back-calculation f
 #### Long-term requirements
 
 *  Store license conditions with data in order to allow filtering data by license type;
-
 *  Establishing procedures for the systematic identification and filling of data gaps;
-
 *  Trade linking:  What is a meaningful linking mechanism? Attributional trade linking (UN Comtrade) can inform about market scopes (size of regional markets), then comes the identification of marginal suppliers. 
-
 *  Identification of data sources to identify marginal suppliers supporting a sientifically robust approach to consequential modeling. For examples, using ecoinvent technology level, cross-elasticity information (products substitutability and complementarity)
 
 ## Documenting procedures
-
 *  *Priority:* High;
-
 *  *Estimated man-hour:* 100
-
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin
 
 *Task Description:* 
@@ -60,13 +51,10 @@ For the beta-version an option could be to make a very simple back-calculation f
 Large amounts of footprint-relevant data are available in the public domain, but are not accessible in a ready-to-use and validated form for product footprints. It is possible to use automated procedures to harvest the data from the current disparate and incompatible databases and raw data sources, placing each piece of harvested data in the relevant database context.
 
 ## Data scraping & text mining
-
 *Priority:* intermediate;
 
 ### Data scraping
-
 *  *Estimated man-hour:* ...
-
 *  *Volunteer(s)/Candidate(s):*
 
 *Task Description:* Data Harvesting Scripts / Scrapers (Scraping of bulk data sources). 
@@ -76,9 +64,7 @@ Data such as FAOSTAT (or USDA data?) data could be integrated first as an exampl
 *Technical specifications:* The [DeepDive](http://deepdive.stanford.edu/) project is quite interesting for this and has already been applied for tasks such as [improving paleological databases](http://arxiv.org/abs/1406.2963).
 
 ### Text mining
-
 *  *Estimated man-hour:* ...
-
 *  *Volunteer(s)/Candidate(s):*
 
 *Task Description:*  Text mining of specific data sources, corporate sustainability reports. Also, for understanding in amore structured way the raw text aready contained in LCA data.
@@ -91,7 +77,6 @@ Opportunities for machine learning & to use (semi-)automate procedures to replac
 Data updates and adding new data points: Potential to assign tasks to Master students, group work, classroom projects. One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
 
 ## Unit converter
-
 *  *Priority:* intermediate;
 *  *Estimated man-hour:* ...
 
@@ -103,9 +88,7 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 (needs to be edited)
 
 *  Use property information to estimate from e.g. monetary to physical/energy layer, the property would give the conversion factor (0.1 EUR/MJ electricity from wind)
-
 *  User may submit "patch" to existing data or data that needs to be validated into the existing schema in order to be incorporated.
-
 *  Conversion Factors, property relations. These could be filtered based on the level of detail - search for the industrial sector, then see if specific country is matched, then year. In practice, the SPARQL OPTIONAL with SORT could be used for this - this would prioritize conversion factors that have the most amount of filled data in detail. 
      * Attributes - like assumptions (Dry matter content - transfer coefficients, HHV, grade of ores, supplemental clarifying information). 
      * Extra supporting information to aid with balancing (originating activity -> consuming activity);
@@ -113,7 +96,6 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
    * In principle, the property information should be tied with knowledge about classifications. 
 
 ## Stock data
-
 *  *Priority:* Low;
 *  *Estimated man-hour:* 
 
@@ -143,7 +125,6 @@ Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent
 *Questions/Discussions:* [Discussions](open_discussions) #6, #7
 
 ## Upload of process-based data
-
 To allow detailed modelling of very specific activities, the core database needs to be open for storing data at any level of disaggregation: 
 
 *  For very specific industrial or household activities, 
