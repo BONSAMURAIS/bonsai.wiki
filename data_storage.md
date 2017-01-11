@@ -8,7 +8,9 @@
 
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team?
 
-*Functional specification*: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the 6 identifying dimensions, the data format (amount, unit, uncertainty), and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
+*Functional specification*: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the core data and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
+
+The argument for using triple format (object, activity, flow) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
 
 *Technical specifications:*
 
@@ -28,7 +30,7 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 
 ---------
 
-## Further specification of data format
+## Core data, identifying dimensions and metadata
 
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
@@ -36,12 +38,12 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 
 *Functional specifications:* Provide further specifications for the formats of:
 
-*  Core data:
+*  Core data (set of data points):
       * Amounts
       * Units
       * Uncertainty
 
-*  The 6 identifying data dimensions:
+*  The 6 identifying data dimensions of each data point:
       * Activity
       * Object
       * Property
@@ -98,36 +100,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 *Technical specifications:* Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
-----------------------------------------------------------------
-## Query parsel
 
-*  *Priority:* High;
-
-*  *Estimated man-hour:* 150
-
-*  *Volunteer(s)/Candidate(s):* Chris Davis
-
-*Description of task:*
-It allows users to query the database on the web interface. 
-It should provide product footprinting from free text search, e.g. "match and lighter" interface. 
-Just as SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
-
-Example: Using R, is possible to convert the WIOD database files to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.
-
-*Technical specifications:*
-Make JSON API available for querying and accessing the RDF store (see [CKAN](http://ckan.org/features/#store)).
-
-Demonstrate SPARQL queries on RDF store: 
-
-*  [SPARQL by example by Cambridge Semantics](http://www.cambridgesemantics.com/semantic-university/sparql-by-example)
-
-*  [Using SPARQL with Enipedia](http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia)
-
-*  [SPARQL Queries for Statistics](https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)
-
-*  The speed could be a limitation but there are possibilities to reduce the file size.
-
-------------
 ## Clarification of minimum security issues
 
 *  *Priority:* High;
