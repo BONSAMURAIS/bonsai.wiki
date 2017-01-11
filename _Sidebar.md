@@ -7,16 +7,16 @@
 
 **[Glossary](Glossary)**
 
-**[ Core Database Architecture](Core database)**
+**[ Core Database Architecture](core_database)**
 
 
-*  [Data storage](Data storage)
+*  [Data storage](data_storage)
 
-*  [Data addition](Data addition)
+*  [Data addition](data_addition)
 
-*  [Data integration](Data integration)
+*  [Data integration](data_integration)
 
-**[Working Groups:](Working Groups/)**
+**[Working Groups:](working_groups)**
 
 
 *  [Harvest Data](harvest_data)
@@ -25,9 +25,9 @@
 
 *  [Make Data Usable](make_data_usable)
 
-**[FAQ](FAQ)**
+**[FAQ](faq)**
 
-**[Open Discussions](Open Discussions)**
+**[Open Discussions](open_discussions)**
 
-[Good editing practice](Instructions)
+[Good editing practice](instructions)
 
