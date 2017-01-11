@@ -23,7 +23,8 @@ Since there is no property that is common to all objects or flows, the Direct Re
 Correspondance tables = product's substitutability matrix
 
 *Functional specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT.
-----------------
+
+***
 
 ## Semi-automatic name matching
 
@@ -50,6 +51,9 @@ Match between user queries and the database available products. Allow users to q
 
 *  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
+
+***
+
 ## Linking algorithm 
 
 *  *Priority:* High 
@@ -62,6 +66,8 @@ Match between user queries and the database available products. Allow users to q
 Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
 
 *Technical specifications:*
+
+***
 
 ### Linking data sources
 
@@ -78,7 +84,11 @@ Matching geographically specified data (???More precise, clearer?)
 
 *Technical specifications:*
 
+
+***
+
 ## Data format converter
+
   * //Priority:// High;
   * //Estimated man-hour:// 100
   * //Volunteer(s)/Candidate(s):// Stefan, Chris Mutel
