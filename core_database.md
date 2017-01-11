@@ -45,7 +45,7 @@ All applied algorithms are stored under open source license.
 (The picture below is a very early draft showing a graphical representation of the BONSAI data flow. It needs to be updated).
 
 {{:proof-of-concept.png?800|}}
-[[https://github.com/BONSAMURAIS/bonsai/wiki/blob/master/media/proof-of-concept.png|alt=proof-of-concept]]
+[[https://github.com/BONSAMURAIS/bonsai/wiki/media/proof-of-concept.png|alt=proof-of-concept]]
 The following pages are dedicated to the fundamental tasks for the completion of the Beta version. 
 
 
