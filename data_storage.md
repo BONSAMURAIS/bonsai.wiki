@@ -1,11 +1,8 @@
 # Data Storage
 
 ## Establish core data structure
-
 *  *Priority:* High
-
 *  *Estimated man-hour:* 70
-
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team?
 
 *Functional specification*: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the core data and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
@@ -31,53 +28,39 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 ---------
 
 ## Core data, identifying dimensions and metadata
-
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
 
-*Functional specifications:* Provide further specifications for the formats of:
-
-*  Core data (set of data points):
-      * Amounts
-      * Units
-      * Uncertainty
-
-*  The 6 identifying data dimensions of each data point:
-      * Activity
-      * Object
-      * Property
-      * Location
-      * Time
-      * Macroeconomic scenario 
-
-*  Metadata:
-     * Author
-     * Provenance
-     * Structured metadata
-     * Free text
-   * A separate flow-by-flow matrix should store information on complementarity and substitutability between products.
+*Functional specifications:* Provide further specifications for the formats of:  
+*  Core data (set of data points):  
+Amounts  
+Units  
+Uncertainty  
+*  The 6 identifying data dimensions of each data point:  
+      Activity  
+      Object  
+      Property  
+      Location  
+      Time  
+      Macroeconomic scenario   
+*  Metadata:  
+     Author  
+     Provenance  
+     Structured metadata  
+     Free text  
 
 *Technical specifications:*
 We should use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
-
-*  Units: Units types and unit conversions shall be defined. Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties (??). Possibility to use: [QUDT (Quantity, Unit, Dimension and Type ontology)](http://www.qudt.org/)
-
-*  Properties: Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
-
-*  Time: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
-
-*  Location: Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
-
-*  Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
-
+*  *Units*: Units types and unit conversions shall be defined. Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties (??). Possibility to use: [QUDT (Quantity, Unit, Dimension and Type ontology)](http://www.qudt.org/)
+*  *Properties*: Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
+*  *Time*: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
+*  *Location*: Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
+*  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
 
 ## Storage of calculated product footprints
-
 *  *Priority:* Low;
-
 *  *Estimated man-hour:* 5
-
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
 
 *Functional specifications:* Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
@@ -87,42 +70,27 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 --------
 
 ## Clarification of minimum security issues
-
 *  *Priority:* High;
-
 *  *Estimated person-hours:* 5
-
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé, ckan
 
 *Description of task:* 
-
 *  The Web and DB can be on same server but we recommend separation for security reasons so DB is not publicly available.
-
 *  As well as the production servers above we would also recommend creating a staging environment so any new development work can be tested prior to deploying to the live environment. This staging environment can use lower specification hardware but the configuration should obviously mirror the production environment.
 
 *Technical specifications:* cKan recommends for a city level portal with lower traffic levels:
-
 *  2 * Servers with 2GB of RAM (Web and DB/solr)
-
 *  80GB hard drive on both. (You may want more storage on the Web server if you intend to do a lot of file storage)
-
 *  Dual core processors
-
 
 *  And for the software requirements, ckan recommends: 
       * Ubuntu 14.04 64bit (deb package available). Redhat/Centos have also been tested and all main linux distributions should work.
       * For the Web server: Apache, Nginx, for https and caching, Python 2.7.x
       * For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
 
------------
-
 ### Source code
-
-
 *  *Priority:* High
-
 *  *Estimated man-hour:* 50
-
 *  *Volunteer(s)/Candidate(s):* all developers
 
 *Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
