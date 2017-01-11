@@ -76,7 +76,7 @@ To learn how to make SPARQL queries on RDF stores:
 
 ##### Core Issues & Overall Design for Bonsai
 
-{{:proof-of-concept.png?200|}}
+[[https://github.com/BONSAMURAIS/bonsai/wiki/media/proof-of-concept.png?200|alt=proof-of-concept]]
 
 
 ##### Web interface
