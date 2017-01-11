@@ -27,7 +27,6 @@ For the beta-version an option could be to make a very simple back-calculation f
 *Questions/Discussions:*
 
 -> see [Discussions](open_discussions) point #4
-(To make the issue more visible, write it in [Discussions](open_discussions), [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first. Here, you can simply link to the discussion point) 
 
 #### Long-term requirements
 
@@ -39,22 +38,7 @@ For the beta-version an option could be to make a very simple back-calculation f
 
 *  Identification of data sources to identify marginal suppliers supporting a sientifically robust approach to consequential modeling. For examples, using ecoinvent technology level, cross-elasticity information (products substitutability and complementarity)
 
-----------------------------------------------------------------
-
-## Parsing SUT in RDF
-
-*  *Priority:* High;
-
-*  *Estimated man-hour:* 
-
-*  *Volunteer(s)/Candidate(s):*
-
-*Task Description:* Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [Data Storage](data_storage))
-
-*Technical specifications:*
-
-----------------------------------------------------------------
-
+***
 
 ## Documenting procedures
 
@@ -71,9 +55,7 @@ For the beta-version an option could be to make a very simple back-calculation f
 
 *  Document and justify procedures for data processing to produce balanced hybrid tables (experiences from EXIOBASE). Make explicit the currently applied procedures to identify and correct missing data. 
 
-
-----------------------------------------------------------------
-
+***
 
 # Big Data Harvesting
 
@@ -95,7 +77,6 @@ Data such as FAOSTAT (or USDA data?) data could be integrated first as an exampl
 
 *Technical specifications:* The [DeepDive](http://deepdive.stanford.edu/) project is quite interesting for this and has already been applied for tasks such as [improving paleological databases](http://arxiv.org/abs/1406.2963).
 
-
 ### Text mining
 
 *  *Estimated man-hour:* ...
@@ -116,7 +97,6 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 ## Unit converter
 
 *  *Priority:* intermediate;
-
 *  *Estimated man-hour:* ...
 
 *Task Description:* 
@@ -136,45 +116,63 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
      * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
    * In principle, the property information should be tied with knowledge about classifications. 
 
-----------------------------------------------------------------
+***
 
-## Storing stock data
+## Stock data
 
 *  *Priority:* Low;
-
 *  *Estimated man-hour:* 
 
 *Task Description:* Storing stocks information (economic and environmental), separate from accumulation of stocks, to serve material flow community;
 
 *Technical specifications:* 
 
+***
 
-----------------------------------------------------------------
+# Data Provider Interface
 
+## Upload of Input-Output data
 
- ====== Data Provider Interface ======
+*Description of task:* Browser-based interface to upload and parse xls files with process information. Parsing SUT in RDF. Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [[data_storage|Data Storage]])
+
+*Technical specifications:*
+
+The browser-based interface should allow to upload and parse xls files with process information. 
+The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
+Three options: 
+  - Take extra data, user provides label (suggestions are provided from drop-down), 
+  - Just store additional data without user refinement), 
+  - Discard additional information
+
+Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
+
+*Questions/Discussions:* [[open_discussions|Discussions]] #6, #7
+
+## Upload of process-based data
 
 To allow detailed modelling of very specific activities, the core database needs to be open for storing data at any level of disaggregation: 
 
 *  For very specific industrial or household activities, 
-
 *  For very specific products and environmental objects, 
-
 *  For complete production functions of an activity,
-
 *  At any level of geographical detail,
-
 *  As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
 
 ## Data upload template
+*  * Priority Low
+*  * Estimated man-hour: ...
+*  * Volunteer(s)/Candidate(s): ...
 
-See Task **Data upload template** in [Data addition](data_addition)
+* Functional specifications:*
+The template facilitates data uploads. Users should be able to upload new data by using a standardized template for data addition. Data will then be integrated in calculations if fulfilling the validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
 
- ===== Data upload =====
+The template should provide the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. A quality-score could be attached to conflicting data from competing sources.
 
-See Task **Data upload interface** in [Data addition](data_addition)
+Template parser should keep comments and annotations to encourage experts to supply extra information (RDF can handle this). Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info
 
+*Technical specifications:* Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
+*Questions/Discussions:* [[open_discussions|Discussions]] #8
 
 
 
