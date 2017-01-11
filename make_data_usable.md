@@ -1,3 +1,12 @@
+Table of contents
+
+1. [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#datasets-interaction-algorithms)
+
+2. [Data access](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#data-access)
+
+3. [User community group](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable/_edit#user-community-group)
+
+
 # Product System Algorithms
 
 ## Datasets interaction algorithms
