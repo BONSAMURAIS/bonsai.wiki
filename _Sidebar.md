@@ -12,7 +12,7 @@
 
 *  [Data storage](data_storage)
 
-*  [Working plan](Working plan for functional specifications)
+*  [Working plan](Working_plan)
 
 *  [Data integration](data_integration)
 
