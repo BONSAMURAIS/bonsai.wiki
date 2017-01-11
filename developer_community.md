@@ -27,5 +27,7 @@ Coordination with sister initiatives:
 *  Contact Computable General Equilibrium modellers
 *  Contact Integrated Assessment Models modellers: MARKAL, IMAGE...
 
+***
+
 > Join the [Linkedin group](https://www.linkedin.com/company/bonsai-data) for automatic updates on major events of general interest.
 
