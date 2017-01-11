@@ -1,29 +1,33 @@
--   -   [Home](start "wikilink")\*\*
 
-[Developer community](Developer_community "wikilink")
+**[Home](start)**
 
-[License and license issues](licensing_conditions "wikilink")
+[Developer community](Developer community)
 
--   -   [Glossary](Glossary "wikilink")\*\*
+[License and license issues](licensing_conditions)
 
-<!-- -->
+**[Glossary](Glossary)**
 
--   -   [ Core Database Architecture](Core_database "wikilink")\*\*
+**[ Core Database Architecture](Core database)**
 
-` * `[`Data`` ``storage`](Data_storage "wikilink")\
-` * `[`Data`` ``addition`](Data_addition "wikilink")\
-` * `[`Data`` ``integration`](Data_integration "wikilink")
 
--   -   [Working Groups:](Working_Groups: "wikilink")\*\*
+*  [Data storage](Data storage)
 
-` * `[`Harvest`` ``Data`](harvest_data "wikilink")\
-` * `[`Ensure`` ``Data`` ``Quality`](ensure_data_quality "wikilink")\
-` * `[`Make`` ``Data`` ``Usable`](make_data_usable "wikilink")
+*  [Data addition](Data addition)
 
--   -   [FAQ](FAQ "wikilink")\*\*
+*  [Data integration](Data integration)
 
-<!-- -->
+**[Working Groups:](Working Groups/)**
 
--   -   [Open Discussions](Open_Discussions "wikilink")\*\*
 
-[Good editing practice](Instructions "wikilink")
+*  [Harvest Data](harvest_data)
+
+*  [Ensure Data Quality](ensure_data_quality)
+
+*  [Make Data Usable](make_data_usable)
+
+**[FAQ](FAQ)**
+
+**[Open Discussions](Open Discussions)**
+
+[Good editing practice](Instructions)
+
