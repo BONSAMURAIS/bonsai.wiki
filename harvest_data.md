@@ -38,8 +38,6 @@ For the beta-version an option could be to make a very simple back-calculation f
 
 *  Identification of data sources to identify marginal suppliers supporting a sientifically robust approach to consequential modeling. For examples, using ecoinvent technology level, cross-elasticity information (products substitutability and complementarity)
 
-***
-
 ## Documenting procedures
 
 *  *Priority:* High;
