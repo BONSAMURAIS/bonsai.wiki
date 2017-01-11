@@ -1,8 +1,23 @@
 
 # Core Database Architecture
 
-The idea behind BONSAI will *not* be repeated here. For a general introduction, see the BONSAI [website](https://bonsai.uno/).
+3 Action areas
 
+**Harvest data** work packages:  
+[Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#input-output-framework)  
+[Big Data harvesting](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#big-data-harvesting)  
+[Data Provider Interface](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-provider-interface)  
+
+**Ensure data quality** work packages:  
+[Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#global-impact-assessment-ia)  
+[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#uncertainty)  
+[Validation](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#validation)  
+[Data review](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#review)  
+
+**Make data usable** work packages:  
+[Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#product-system-algorithms)  
+[Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#data-access)  
+[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#user-community-group) 
 
 ### Core database
 
@@ -15,10 +30,6 @@ This implies that each datapoint is defined in terms of its flow-property, its o
 Summarising, the necessary identifiers for each datapoint (beyond system model and versioning) are Activity, Flow, Flow-property, Time, Location, and Macro-economic scenario.
 
 Furthermore, metadata can be assigned to each identifier and each datapoint (e.g. author and provenance, and text descriptions, or standardised meta-data as defined e.g. in the [ecospold](http://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html) format).
-
-The argument for using RDF is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. The triples combine to create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of the triples. Data can be added without the need to know the resulting graph structure.
-
-Data in RDF format, i.e. data of a semantic mediawiki, can easily be exported in other formats like CSV and JSON. This enables an semanic mediawiki to serve as a data source for other applications, or to take over the role that a relational database would normally play. A JSON API is available for querying and accessing dataset information also in RDF format (see [CKAN](http://ckan.org/features/#store)).
 
 Each temporal (annual) instance of the core data (flow-properties, objects and activities) of BONSAI can be understood as a Supply Use Table (SUT): A matrix of flows of objects in and out of activities. Traditionally, the objects in a SUT are limited to products and the flow-property limited to monetary value, but in BONSAI the objects may also be environmental, i.e. without economic value, and the flow-properties may be physical (dry mass, wet mass, water mass, elemental mass, or person-time). A SUT represents data for individual activities before any linking or other data manipulation. It this represents the raw starting point for product system algorithms that link the individual activity data into product systems, as represented by a Direct Requirements Matrix.
 
@@ -46,24 +57,16 @@ All applied algorithms are stored under open source license.
 
 [[https://github.com/BONSAMURAIS/bonsai/wiki/media/proof-of-concept.png|alt=proof-of-concept]]
 The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
-
-
-*  [Data addition](data_addition)
-
+*  [Data Storage](data_storage)
+*  [Working plan](Working_plan)
 *  [Data integration](data_integration)
 
 Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages.
 In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages.
 
 ### Main distinguishing features of BONSAI
-
-
 *  Low barrier to data entry supported by an open data review process;
-
 *  Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
-
 *  The natural language query interface for final product footprints;
-
 *  The transparency of the underlying data and routines;
-
 *  The modular approach to software design
