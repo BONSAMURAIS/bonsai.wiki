@@ -1,11 +1,8 @@
 # Data integration
 
 ## Classifications and correspondence tables
-
 *  *Priority:* Intermediate
-
 *  *Estimated man-hour:* 100
-
 *  *Volunteer(s)/Candidate(s):* Stefano Merciai
 
 *Functional specifications:* The integration of object/activity flow data at many different levels of (dis-)aggregation, within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of correspondence tables that can translate between the different names and classifications of objects, activities and properties. 
@@ -27,11 +24,8 @@ Correspondance tables = product's substitutability matrix
 ***
 
 ## Semi-automatic name matching
-
 *  *Priority:* Low
-
 *  *Estimated man-hour:* ...
-
 *  *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt
 
 *Functional specifications:* The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
@@ -55,11 +49,8 @@ Match between user queries and the database available products. Allow users to q
 ***
 
 ## Linking algorithm 
-
 *  *Priority:* High 
-
 *  *Estimated man-hour:* ...
-
 *  *Volunteer(s)/Candidate(s):* Stefano
 
 *Functional specifications:*
@@ -70,11 +61,8 @@ Construction of product recipes. Links a product to a set of products. This is t
 ***
 
 ### Linking data sources
-
 *  *Priority:* High 
-
 *  *Estimated man-hour:* 350
-
 *  *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt
 
 *Description of task:*
@@ -88,12 +76,11 @@ Matching geographically specified data (???More precise, clearer?)
 ***
 
 ## Data format converter
+  * *Priority:* High;
+  * *Estimated man-hour:* 100
+  * *Volunteer(s)/Candidate(s):* Stefan, Chris Mutel
 
-  * //Priority:// High;
-  * //Estimated man-hour:// 100
-  * //Volunteer(s)/Candidate(s):// Stefan, Chris Mutel
-
-//Technical specifications://
+*Technical specifications:*
 All formats are text based. [Example of tool for format conversions](http://librdf.org/raptor/rapper.html). The format converter should turn any entry in a Resource Description Framework (RDF) format.
 Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
