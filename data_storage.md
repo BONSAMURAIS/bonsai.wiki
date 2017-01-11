@@ -71,22 +71,6 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 *  Author and provenance: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
 
------------
-
-## Storage of source code
-
-
-*  *Priority:* High
-
-*  *Estimated man-hour:* 50
-
-*  *Volunteer(s)/Candidate(s):* all developers
-
-*Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
-
-*Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [https://github.com/BONSAMURAIS](https://github.com/BONSAMURAIS)
-
---------
 
 ## Storage of calculated product footprints
 
@@ -129,5 +113,21 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
       * Ubuntu 14.04 64bit (deb package available). Redhat/Centos have also been tested and all main linux distributions should work.
       * For the Web server: Apache, Nginx, for https and caching, Python 2.7.x
       * For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
+
+-----------
+
+### Source code
+
+
+*  *Priority:* High
+
+*  *Estimated man-hour:* 50
+
+*  *Volunteer(s)/Candidate(s):* all developers
+
+*Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
+
+*Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [https://github.com/BONSAMURAIS](https://github.com/BONSAMURAIS)
+
 
 
