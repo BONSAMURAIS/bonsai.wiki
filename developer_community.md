@@ -42,7 +42,7 @@ Coordination with sister initiatives:
 
 *  Join one of the [Open Supply Chain data](http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform) working groups
 
-*  Join the [Research data Alliance](https///rd-alliance.org/) next year with a Bird of Feather meeting
+*  Join the [Research data Alliance](https://rd-alliance.org/) next year with a Bird of Feather meeting
 
 *  Join the [Open Knowledge Foundation (OKFN) working group on economics](http://openeconomics.net/about/)
 
@@ -54,5 +54,5 @@ Coordination with sister initiatives:
 
 *  Contact Integrated Assessment Models modellers: MARKAL, IMAGE...
 
-Join the [Linkedin group](https///www.linkedin.com/company/bonsai-data) for automatic updates on major events of general interest.
+Join the [Linkedin group](https://www.linkedin.com/company/bonsai-data) for automatic updates on major events of general interest.
 

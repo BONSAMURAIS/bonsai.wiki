@@ -1,7 +1,7 @@
 
 # Core Database Architecture
 
-The idea behind BONSAI will *not* be repeated here. For a general introduction, see the BONSAI [website](https///bonsai.uno/).
+The idea behind BONSAI will *not* be repeated here. For a general introduction, see the BONSAI [website](https://bonsai.uno/).
 
 
 ### Core database

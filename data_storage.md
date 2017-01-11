@@ -14,17 +14,17 @@
 
 We could use CKAN (Comprehensive Knowledge Archive Network). It is a data management system that makes data accessible – by providing tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses:
 
-*  RDF (Resource Description Framework): the data modeling language for the Semantic Web. All Semantic Web information is stored and represented in the RDF. The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This design enables a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https///en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https///jena.apache.org/documentation/query/property_paths.html). These allow you to traversal a network of facts until some sort of terminating condition is met. The triple format allows for utmost flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text).
+*  RDF (Resource Description Framework): the data modeling language for the Semantic Web. All Semantic Web information is stored and represented in the RDF. The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This design enables a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https://en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https://jena.apache.org/documentation/query/property_paths.html). These allow you to traversal a network of facts until some sort of terminating condition is met. The triple format allows for utmost flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text).
 
 *  SPARQL (SPARQL Protocol and RDF Query Language): The query language of the Semantic Web. It is specifically designed to query data across various systems.
 
 *  OWL (Web Ontology Language): The schema language, or knowledge representation (KR) language, of the Semantic Web. OWL enables you to define concepts composably so that these concepts can be reused as much and as often as possible. Composabilitymeans that each concept is carefully defined so that it can be selected and assembled in various combinations with other concepts as needed for many different applications and purposes.
 
-For another example of RDF database development see [Bio2RDF](https///github.com/bio2rdf/bio2rdf-scripts/wiki).
+For another example of RDF database development see [Bio2RDF](https://github.com/bio2rdf/bio2rdf-scripts/wiki).
 
 Another example that fulfills the triple store requirements is for example: http://graphql.org
 
-Consider placing the triple-store on [IPFS](https///ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
+Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
 ---------
 
@@ -82,7 +82,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 *Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
 
-*Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [https://github.com/BONSAMURAIS](https///github.com/BONSAMURAIS)
+*Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [https://github.com/BONSAMURAIS](https://github.com/BONSAMURAIS)
 
 --------
 
@@ -123,7 +123,7 @@ Demonstrate SPARQL queries on RDF store:
 
 *  [Using SPARQL with Enipedia](http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia)
 
-*  [SPARQL Queries for Statistics](https///code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)
+*  [SPARQL Queries for Statistics](https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)
 
 *  The speed could be a limitation but there are possibilities to reduce the file size.
 

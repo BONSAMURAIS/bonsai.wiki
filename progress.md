@@ -49,7 +49,7 @@
 Procedure to create common ontology:
 
      *  Build on existing data structures such as ecoSpold, ILCD [Minimal ontology pattern for LCA](http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/)
-     *  Translate XML schemas to RDF/OWL via XSLT [conversion of ILCD to RDF](https///github.com/cbdavis/ILCD-to-RDF) 
+     *  Translate XML schemas to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF) 
      *  Add-ons to "minimal ontology pattern": GeoSPARQL, OWL Time, QUDT, etc. 
      *  Examples for how data is generated where did it come from, how was it processed, etc.: [Dublin Core](http://dublincore.org/) , [PROV](http://www.w3.org/TR/prov-overview/) , [VoID](http://www.w3.org/TR/void/) , SKOS can be used for things that are subsets, related, etc.
 
@@ -59,7 +59,7 @@ To learn how to make SPARQL queries on RDF stores:
 
 *  [Using SPARQL with Enipedia](http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia)
 
-*  [SPARQL Queries for Statistics](https///code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)
+*  [SPARQL Queries for Statistics](https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)
 
 ## Missing parts of the database system
 

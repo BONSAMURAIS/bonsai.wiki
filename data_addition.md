@@ -40,7 +40,7 @@ The data download interface should allow to search, find, display and edit datas
 *  interface to show product comparison (e.g. "match vs lighter"): Free text interface with query parser on pre-calculated footprints
 
 *  Extract data from SUT, using graphical user interface with pre-defined queries; users only see the download link
-*  See Research Data Alliance recommendations on [Data citation of evolving data](https///rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
+*  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
 
 *  Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.
 
@@ -83,9 +83,9 @@ Template parser should keep comments and annotations to encourage experts to sup
 
 *  Register multiple conflicting values for one data point with version control, any data could be mapped to a root classification (the user then defines filters, we can also define an algorithm to reach a preferred ideal version)
 
-*  The Wikidata project has an interesting way of dealing with this - "facts" are represented as claims with a "preferred" fact being shown on Wikipedia. For data, this isn't completely about revision control - not about having a final version and then going back to previous versions, but more like having branches, multiple values from different sources.  What matters is filtering - how to pick the "preferred" data and be able to retrieve the other data for comparison. Ideas on how to do RDF with version control:[how to implemeent semantic data versioning](http://answers.semanticweb.com/questions/453/how-to-implement-semantic-data-versioning), [semantic publication for vernacular e-science](https///www.repository.cam.ac.uk/bitstream/handle/1810/223838/ieee-lensfield.pdf;jsessionid=D06756A6053D2422EEE4EDD9D1B23CFF?sequence=1), [version control for RDF triple stores](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.156.6980), [triplestore with revisions](https///stackoverflow.com/questions/2116582/triplestore-with-revisions) and [version control strategies](https///github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies/-only-the-essential-minimum-is-needed).
+*  The Wikidata project has an interesting way of dealing with this - "facts" are represented as claims with a "preferred" fact being shown on Wikipedia. For data, this isn't completely about revision control - not about having a final version and then going back to previous versions, but more like having branches, multiple values from different sources.  What matters is filtering - how to pick the "preferred" data and be able to retrieve the other data for comparison. Ideas on how to do RDF with version control:[how to implemeent semantic data versioning](http://answers.semanticweb.com/questions/453/how-to-implement-semantic-data-versioning), [semantic publication for vernacular e-science](https://www.repository.cam.ac.uk/bitstream/handle/1810/223838/ieee-lensfield.pdf;jsessionid=D06756A6053D2422EEE4EDD9D1B23CFF?sequence=1), [version control for RDF triple stores](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.156.6980), [triplestore with revisions](https://stackoverflow.com/questions/2116582/triplestore-with-revisions) and [version control strategies](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies/-only-the-essential-minimum-is-needed).
 
-*  Batch editing (across activities, across flows) needs to be supported. Wikis work well for editing one page at a time; other platforms/techniques will be needed for batch editing, the [R Semantic Media Wiki Bot](https///github.com/cbdavis/RSemanticMediaWikiBot) by Chris Davis offers a solution.
+*  Batch editing (across activities, across flows) needs to be supported. Wikis work well for editing one page at a time; other platforms/techniques will be needed for batch editing, the [R Semantic Media Wiki Bot](https://github.com/cbdavis/RSemanticMediaWikiBot) by Chris Davis offers a solution.
 
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
@@ -107,7 +107,7 @@ Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent
 All formats are text based. [Example of tool for format conversions](http://librdf.org/raptor/rapper.html). The format converter should turn any entry in a Resource Description Framework (RDF) format.
 Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
-XML schemas can  be translated to RDF/OWL via XSLT [conversion of ILCD to RDF](https///github.com/cbdavis/ILCD-to-RDF) 
+XML schemas can  be translated to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF) 
 
 *  Excel template --> parsing to RDF store (Stefan)
 

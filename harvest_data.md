@@ -27,7 +27,7 @@ For the beta-version an option could be to make a very simple back-calculation f
 *Questions/Discussions:*
 
 -> see [Discussions](open_discussions) point #4
-(To make the issue more visible, write it in [Discussions](open_discussions), [FAQ](faq) or [Bonsamurais](https///pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first. Here, you can simply link to the discussion point) 
+(To make the issue more visible, write it in [Discussions](open_discussions), [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first. Here, you can simply link to the discussion point) 
 
 #### Long-term requirements
 

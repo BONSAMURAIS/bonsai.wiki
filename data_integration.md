@@ -49,7 +49,7 @@ Match between user queries and the database available products. Allow users to q
 
 *  WIOD seems to use [ISIC Rev. 4](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), although it groups multiple ISIC codes into single codes (are these derived from [KLEMS](http://www.euklems.net/eukISIC4.shtml)? compare [KLEMS codes](http://www.euklems.net/data/09i/sources/readme_09i.txt) to [ISIC Rev. 3](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2)).
 
-*  To deal with synonyms, see [elastic search](https///www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
+*  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
 
 *  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 

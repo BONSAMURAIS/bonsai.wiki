@@ -64,7 +64,7 @@ MS: this question could be located in the FAQ?
 
 -> What sort of provenance checks need to be done on public edits?
 
-->[Flagged reviews](https///www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
+->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
 We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
 ------------------------------------------------------------
@@ -77,7 +77,7 @@ We could also think of a semi-automatic way of correcting the editing that does 
 
 ->   How to create more efficient algorithms?  Much of machine learning relies on gradient descent algorithms that run on GPUs, and there are many packages that allow for working with matrix data directly 
 
-[see Torch packages maths.md](https///github.com/torch/torch7/blob/master/doc/maths.md).  
+[see Torch packages maths.md](https://github.com/torch/torch7/blob/master/doc/maths.md).  
 
 Are there aspects of these that can be reused?
 

@@ -103,7 +103,7 @@ Matching geographically specified data (handling how flows are specified between
 
 *Technical specifications:*
 
-Example of a [repository](https///bitbucket.org/cmutel/constructive-geometries/overview) that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [topology-journal.rst](https///bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default) for instructions and journal of what was done and why.
+Example of a [repository](https://bitbucket.org/cmutel/constructive-geometries/overview) that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [topology-journal.rst](https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default) for instructions and journal of what was done and why.
 
 ----------------------
  
@@ -141,7 +141,7 @@ Represent marginal suppliers in matrix form to match SUT.
 
 *  Auto-generated suggestions for improving a specific search may be proposed to the user, such as specifying units, or specifying geography and time.
 
-*  Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by [Brandon Kuczenski](http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for) or [Google](https///developers.google.com/chart/interactive/docs/gallery/sankey)) or [pymrio](https///github.com/konstantinstadler/pymrio) (use initially existing tools to the extent possible).
+*  Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by [Brandon Kuczenski](http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for) or [Google](https://developers.google.com/chart/interactive/docs/gallery/sankey)) or [pymrio](https://github.com/konstantinstadler/pymrio) (use initially existing tools to the extent possible).
 
 *  Important challenge is to visualise the meaning of negative flows in an intuitive way, e.g. by using name changes instead of sign changes in the user interface.
 

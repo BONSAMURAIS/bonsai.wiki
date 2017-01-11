@@ -21,7 +21,7 @@ At the same time, the wiki is used to:
 
 ------------------------
 
-Note: Go to the [BONSAI website](https///bonsai.uno/) if you want to read a simple description of BONSAI for fundraising and other presentation purposes.
+Note: Go to the [BONSAI website](https://bonsai.uno/) if you want to read a simple description of BONSAI for fundraising and other presentation purposes.
 
 
 
