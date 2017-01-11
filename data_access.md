@@ -9,11 +9,11 @@
 ## Access requirements beyond the beta version
 
   * Auto-generated suggestions for improving a specific search may be proposed to the user, such as specifying units, or specifying geography and time.
-  * Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by (http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for)[Brandon Kuczenski] or (https://developers.google.com/chart/interactive/docs/gallery/sankey|Google) or [[https://github.com/konstantinstadler/pymrio|pymrio]] (use initially existing tools to the extent possible).
+  * Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by [Brandon Kuczenski](http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for) or [Google](https://developers.google.com/chart/interactive/docs/gallery/sankey) or [pymrio](https://github.com/konstantinstadler/pymrio) (use initially existing tools to the extent possible).
   * Important challenge is to visualise the meaning of negative flows in an intuitive way, e.g. by using name changes instead of sign changes in the user interface.
   * Allow users to extract data from the SUT, using graphical user interface with pre-defined queries. Users only to see the download link.
 
 ## Longer term: Introduce BONSAI core data and product footprint data into wikipedia
 
-To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  (http://www.wolframalpha.com/participate/factsfigures.html)[Wolfram Alpha] (open for any additional data source).
+To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
 
