@@ -9,15 +9,13 @@
 
 **[ Core Database Architecture](core_database)**
 
+*  [Working plan](Working_plan)
 
 *  [Data storage](data_storage)
-
-*  [Working plan](Working_plan)
 
 *  [Data integration](data_integration)
 
 **[Working Groups:](working_groups)**
-
 
 *  [Harvest Data](harvest_data)
 
