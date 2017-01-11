@@ -92,8 +92,6 @@ Opportunities for machine learning & to use (semi-)automate procedures to replac
 
 Data updates and adding new data points: Potential to assign tasks to Master students, group work, classroom projects. One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
 
-----------------------------------------------------------------
-
 ## Unit converter
 
 *  *Priority:* intermediate;
@@ -115,8 +113,6 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
      * Extra supporting information to aid with balancing (originating activity -> consuming activity);
      * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
    * In principle, the property information should be tied with knowledge about classifications. 
-
-***
 
 ## Stock data
 
