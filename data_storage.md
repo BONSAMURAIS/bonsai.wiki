@@ -100,6 +100,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 *Technical specifications:* Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
+--------
 
 ## Clarification of minimum security issues
 
