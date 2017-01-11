@@ -29,5 +29,5 @@
 
 **[Open Discussions](open_discussions)**
 
-[Good editing practice](instructions)
+[Good editing practice](good_practice)
 
