@@ -134,11 +134,11 @@ To allow detailed modelling of very specific activities, the core database needs
 *  As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
 
 ## Data upload template
-*  *Priority*: Low
-*  *Estimated man-hour*: ...
-*  *Volunteer(s)/Candidate(s)*: ...
+*  *Priority:* Low;
+*  *Estimated man-hour:* 100
+*  *Volunteer(s)/Candidate(s):*
 
-* Functional specifications:*
+*Functional specifications:*
 The template facilitates data uploads. Users should be able to upload new data by using a standardized template for data addition. Data will then be integrated in calculations if fulfilling the validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
 
 The template should provide the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. A quality-score could be attached to conflicting data from competing sources.
