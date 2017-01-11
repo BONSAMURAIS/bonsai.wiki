@@ -17,6 +17,7 @@ The expert activists defined the scope of the data and algorithms to be stored a
 *  Stefano Merciai from 2.-0 LCA consultants
 
 *  Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
+
 The other involved developers are:
 
 *  Radek Lonka from Norwegian University of Science and Technology, Trondheim
