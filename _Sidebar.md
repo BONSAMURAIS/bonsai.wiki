@@ -12,6 +12,8 @@
 
 *  [Data storage](data_storage)
 
+*  [Data access](data_access)
+
 *  [Data addition](data_addition)
 
 *  [Data integration](data_integration)
