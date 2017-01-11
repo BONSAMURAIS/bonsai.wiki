@@ -97,10 +97,10 @@ Matching geographically specified data (???More precise, clearer?)
 All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
 Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
-XML schemas can  be translated to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
+XML schemas can  be translated to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF) 
   * Excel template --> parsing to RDF store (Stefan)
   * Ecospold2 files --> parsing to RDF store (Chris Mutel) 
-  * ILCD files --> parsing to RDF store? (start with https://github.com/cbdavis/ILCD-to-RDF)
+  * ILCD files --> parsing to RDF store? (start with (https://github.com/cbdavis/ILCD-to-RDF))
 Browser-integration of the above is required.
 
 Further work: 
