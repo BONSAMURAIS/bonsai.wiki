@@ -94,7 +94,7 @@ Matching geographically specified data (???More precise, clearer?)
   * //Volunteer(s)/Candidate(s):// Stefan, Chris Mutel
 
 //Technical specifications://
-All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
+All formats are text based. [Example of tool for format conversions](http://librdf.org/raptor/rapper.html). The format converter should turn any entry in a Resource Description Framework (RDF) format.
 Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
 XML schemas can  be translated to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF) 
