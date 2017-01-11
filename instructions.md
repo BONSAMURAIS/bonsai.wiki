@@ -11,7 +11,7 @@ Here a few suggestions to facilitate the collaboration within the community:
 
 *  Write topics/tasks under the appropriate **Working Group** (WG) and **Work Package** (WP) under each WG. Tasks concerning more than a WG are listed under "Core Database Architecture" (CDA)
 
-*  For chats, discussion and sketches you may also use [Bonsamurais](https///pad.riseup.net/p/bonsamurais)
+*  For chats, discussion and sketches you may also use [Bonsamurais](https://pad.riseup.net/p/bonsamurais)
 
 *  In order to make the project operational, if possible, it would help to suggest for each task:
       * the technical specifications for developers (e.g. required inputs from other tasks, tools, resources and/or expected outcome/functions deliverables useful for other tasks)
@@ -44,7 +44,7 @@ Note: it can be divided in subsections. Use lower headline level for task name a
 ...
 
 *Questions/Discussions:*
-(To make an issue more visible, write it in [FAQ](faq) or [Bonsamurais](https///pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first. Here, you simply copy the link)
+(To make an issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first. Here, you simply copy the link)
 
 `</file>`
 ------------------------
