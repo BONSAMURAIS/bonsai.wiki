@@ -1,7 +1,5 @@
 # Data integration
 
-
-
 ## Classifications and correspondence tables
 
 *  *Priority:* Intermediate
@@ -21,7 +19,6 @@ Since there is no property that is common to all objects or flows, the Direct Re
 *  It is suggested to keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
 
 *  It is suggested to avoid making names binding for specific markets (i.e. allow different products to be substitutable, or complementary, on the same market). Example: sofa in the couch market. This information could be stored in a product-by-product table ("Cross-elasticities table").
- --------------------------------------------------------
 
 Correspondance tables = product's substitutability matrix
 
@@ -53,8 +50,6 @@ Match between user queries and the database available products. Allow users to q
 
 *  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
---------------------------------------------------------
-
 ## Linking algorithm 
 
 *  *Priority:* High 
@@ -67,9 +62,6 @@ Match between user queries and the database available products. Allow users to q
 Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
 
 *Technical specifications:*
-
----------------------------------------------------------
-
 
 ### Linking data sources
 
@@ -86,23 +78,26 @@ Matching geographically specified data (???More precise, clearer?)
 
 *Technical specifications:*
 
---------------------------------------------------
+## Data format converter
+  * //Priority:// High;
+  * //Estimated man-hour:// 100
+  * //Volunteer(s)/Candidate(s):// Stefan, Chris Mutel
 
+//Technical specifications://
+All formats are text based. [[http://librdf.org/raptor/rapper.html|Example of tool for format conversions]]. The format converter should turn any entry in a Resource Description Framework (RDF) format.
+Data format conversion is also required to convert RDF to CSV format for matrix inversion.
 
-## Disaggregation routines
+XML schemas can  be translated to RDF/OWL via XSLT [[https://github.com/cbdavis/ILCD-to-RDF|conversion of ILCD to RDF]] 
+  * Excel template --> parsing to RDF store (Stefan)
+  * Ecospold2 files --> parsing to RDF store (Chris Mutel) 
+  * ILCD files --> parsing to RDF store? (start with https://github.com/cbdavis/ILCD-to-RDF)
+Browser-integration of the above is required.
 
-*  *Priority:* Intermediate
+Further work: 
 
-*  *Estimated man-hour:* 250
-
-*  *Volunteer(s)/Candidate(s):* Stefano
-
-*Description of task:* 
-Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under.  
-
-*Technical specifications:* 
-Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
-
-------------------------
+Interface for batch editing of RDF store, using difference files? Needs user cases and stress testing
+  * Expanding Excel template parsing to cover more data fields and less well-structured files(machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine the description)
+  * Expanding parsing to cover other file types than Excel
+  * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
 
 
