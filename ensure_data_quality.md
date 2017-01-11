@@ -76,6 +76,12 @@ http://dx.doi.org/10.1162%2F10881980052541981
 *  Review of large datasets should instead be performed by expert reviewer rather than through a gaming approach. 
 *  Reviewers should be supported by software that screen the dataset detecting anomalous data. 
 *  To provide incentive to review data, a reviewer's log should also be present to record users' feedback, i.e. the user acknowledge/dis-acknowledges the dataset.
+*  Integral part of the 'game' for supplying new data. Validation at the data point / field level. Only yes/no decisions. Review also suggestions from automatic routines. Make corrections and store these in a log entry.
+*  For large datasets, an expert reviewer rather than 'gamers' would be needed. Reviewers should be supported by software that screen the dataset for strange things.
+*  Reviewer logs in and acknowledges or dis-acknowledges the dataset.
+*  Anonymous reviewing could be allowed if the impact of the dataset on the regional totals is below a certain threshold.
+
+
 
 *Technical specifications:*
 * Register multiple conflicting values for one data point with version control, any data could be mapped to a root classification (the user then defines filters, we can also define an algorithm to reach a preferred ideal version)
