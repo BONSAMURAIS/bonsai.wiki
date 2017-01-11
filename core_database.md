@@ -1,7 +1,12 @@
 
 # Core Database Architecture
 
-3 Action areas
+The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
+*  [Data Storage](data_storage)
+*  [Working plan](Working_plan)
+*  [Data integration](data_integration)
+
+Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages. In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages. The Working Groups are distributed over 3 action areas:
 
 **Harvest data** work packages:  
 [Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#input-output-framework)  
@@ -56,13 +61,6 @@ All applied algorithms are stored under open source license.
 (The picture below is a very early draft showing a graphical representation of the BONSAI data flow. It needs to be updated).
 
 [[https://github.com/BONSAMURAIS/bonsai/wiki/media/proof-of-concept.png|alt=proof-of-concept]]
-The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
-*  [Data Storage](data_storage)
-*  [Working plan](Working_plan)
-*  [Data integration](data_integration)
-
-Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages.
-In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages.
 
 ### Main distinguishing features of BONSAI
 *  Low barrier to data entry supported by an open data review process;
