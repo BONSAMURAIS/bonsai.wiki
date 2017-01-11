@@ -1,7 +1,7 @@
 
 **[Home](start)**
 
-[community](Developer community)
+[Developer community](community)
 
 [License and license issues](licensing_conditions)
 
