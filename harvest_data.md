@@ -127,7 +127,7 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 
 ## Upload of Input-Output data
 
-*Description of task:* Browser-based interface to upload and parse xls files with process information. Parsing SUT in RDF. Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [[data_storage|Data Storage]])
+*Description of task:* Browser-based interface to upload and parse xls files with process information. Parsing SUT in RDF. Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [Data Storage](data_storage)
 
 *Technical specifications:*
 
@@ -140,7 +140,7 @@ Three options:
 
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
-*Questions/Discussions:* [[open_discussions|Discussions]] #6, #7
+*Questions/Discussions:* [Discussions](open_discussions) #6, #7
 
 ## Upload of process-based data
 
@@ -166,7 +166,7 @@ Template parser should keep comments and annotations to encourage experts to sup
 
 *Technical specifications:* Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
-*Questions/Discussions:* [[open_discussions|Discussions]] #8
+*Questions/Discussions:* [Discussions](open_discussions) #8
 
 
 
