@@ -31,19 +31,19 @@ The other involved developers are:
 *  Andreas Ciroth, from GreenDelta/OpenLCA
 Contact points:
 
-*  Join one of the [Open Supply Chain data](http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform) working groups
+Join one of the [Open Supply Chain data](http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform) working groups
 
-*  Join the [Research data Alliance](https://rd-alliance.org/) next year with a Bird of Feather meeting
+Join the [Research data Alliance](https://rd-alliance.org/) next year with a Bird of Feather meeting
 
-*  Join the [Open Knowledge Foundation (OKFN) working group on economics](http://openeconomics.net/about/)
+Join the [Open Knowledge Foundation (OKFN) working group on economics](http://openeconomics.net/about/)
 
-*  Report on the ICT for sustainability 2015 (ICT4S) (see interesting talk by Townsend on a [digital taxonomy for sustainability](http://digitaltaxonomy.com/))
+Report on the ICT for sustainability 2015 (ICT4S) (see interesting talk by Townsend on a [digital taxonomy for sustainability](http://digitaltaxonomy.com/))
 
-*  Report on the EnviroInfo2015 conference
+Report on the EnviroInfo2015 conference
 
-*  Contact Computable General Equilibrium modellers
+Contact Computable General Equilibrium modellers
 
-*  Contact Integrated Assessment Models modellers: MARKAL, IMAGE...
+Contact Integrated Assessment Models modellers: MARKAL, IMAGE...
 
 Join the [Linkedin group](https://www.linkedin.com/company/bonsai-data) for regular automatic updates
 
