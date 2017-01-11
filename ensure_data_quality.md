@@ -27,17 +27,17 @@ Follow up: Discussion and documentation of available and assumed model uncertain
 *  EcoSpold uncertainty format. Refer to UNEP/SETAC working group for input. Andreas Ciroth
 *  How to include uncertainties in SUTs tables?
 IO/SUT Existing work:
-Stochastic uncertainty (incl sensitivity analysis)
-http://dx.doi.org/10.1080/09535311003661226
-http://www.tandfonline.com/doi/full/10.1080/09535314.2013.769938#abstract
-http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935298#abstract
-http://www.tandfonline.com/doi/full/10.1080/09535314.2011.628302#abstract
+Stochastic uncertainty (incl sensitivity analysis)  
+http://dx.doi.org/10.1080/09535311003661226  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2013.769938#abstract  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935298#abstract  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2011.628302#abstract  
 
-Other forms of uncertainty:
-http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935299#abstract
-http://www.tandfonline.com/doi/full/10.1080/09535314.2014.934325#abstract
-https://www.iioa.org/conferences/intermediate-2008/pdf/5d4_Weber.pdf
-http://dx.doi.org/10.1162%2F10881980052541981
+Other forms of uncertainty:  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935299#abstract  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2014.934325#abstract  
+https://www.iioa.org/conferences/intermediate-2008/pdf/5d4_Weber.pdf  
+http://dx.doi.org/10.1162%2F10881980052541981  
 
 ***
 
