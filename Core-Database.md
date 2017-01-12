@@ -1,5 +1,4 @@
-
-# Core Database Architecture
+### Contents
 
 The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
 *  [Data Storage](data_storage)
