@@ -13,7 +13,7 @@ User communities
 
 # Product System Algorithms
 
-## Datasets interaction algorithms
+## All dataset interaction algorithms
 *Priority:* Intermediate;  
 *Estimated man-hour:* ...  
 *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt  
@@ -28,6 +28,45 @@ User communities
 *  Procedures for generating data for future macroeconomic scenarios
 
 *Technical specifications:*
+
+***
+
+### Uncertainty propagation
+*Priority:* Itermediate;  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):*  
+
+*Description of task:* Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
+
+*Technical specifications:*
+
+***
+### Generation of custom geographic data  
+*Priority:* Low  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Chris Mutel  
+
+*Description of task:* 
+Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
+
+Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
+
+*Technical specifications:*
+
+Example of a [repository](https://bitbucket.org/cmutel/constructive-geometries/overview) that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [topology-journal.rst](https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default) for instructions and journal of what was done and why.
+
+***
+### Markets and marginal production mixes routines
+*Priority:* Low  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Bo, Stefan, Konstantin, Stefano  
+
+*Description of task:* 
+Routines for markets and marginal production mixes. Identify marginal suppliers as weighted average of the suppliers that can change their capacity.
+
+*Technical specifications:* 
+Implement validations required to deal with all possible co-production situations. 
+Represent marginal suppliers in matrix form to match SUT. 
 
 ***
 
@@ -47,45 +86,6 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
      * Extra supporting information to aid with balancing (originating activity -> consuming activity);
      * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
    * In principle, the property information should be tied with knowledge about classifications. 
-
-***
-
-## Uncertainty propagation
-*Priority:* Itermediate;  
-*Estimated man-hour:* ...  
-*Volunteer(s)/Candidate(s):*  
-
-*Description of task:* Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
-
-*Technical specifications:*
-
-***
-## Generation of custom geographic data  
-*Priority:* Low  
-*Estimated man-hour:* ...  
-*Volunteer(s)/Candidate(s):* Chris Mutel  
-
-*Description of task:* 
-Implement tool for handling geographical location (e.g. How to define the Rest of the World? Global? or Europe without Switzerland?)
-
-Matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
-
-*Technical specifications:*
-
-Example of a [repository](https://bitbucket.org/cmutel/constructive-geometries/overview) that contains the scripts and data needed to build a consistent topology of the world (provinces, countries, and states). It also includes the ability to define recipes to generate custom locations. The repository is a mix of SQL, bash scripts, and Python. See the file [topology-journal.rst](https://bitbucket.org/cmutel/constructive-geometries/src/d8a6026e510a58765e0e2fa2b363d8c0462d0ce7/topology-journal.rst?at=default&fileviewer=file-view-default) for instructions and journal of what was done and why.
-
-***
-## Markets and marginal production mixes routines
-*Priority:* Low  
-*Estimated man-hour:* ...  
-*Volunteer(s)/Candidate(s):* Bo, Stefan, Konstantin, Stefano  
-
-*Description of task:* 
-Routines for markets and marginal production mixes. Identify marginal suppliers as weighted average of the suppliers that can change their capacity.
-
-*Technical specifications:* 
-Implement validations required to deal with all possible co-production situations. 
-Represent marginal suppliers in matrix form to match SUT. 
 
 ***
 # Data access
