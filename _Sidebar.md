@@ -1,31 +1,31 @@
 
 **[Home](Home)**
 
-[Developer community](developer_community)
+[Developer community](Developer Community)
 
 [License and license issues](licensing_conditions)
 
 **[Glossary](Glossary)**
 
-**[ Core Database Architecture](core_database)**
+**[ Core Database Architecture](Core Database)**
 
-*  [Working plan](Working_plan)
+*  [Working plan](Working Plan)
 
-*  [Data storage](data_storage)
+*  [Data storage](Data Storage)
 
-*  [Data integration](data_integration)
+*  [Data integration](Data Integration)
 
-**[Working Groups:](working_groups)**
+**[Working Packages](Working Packages)**
 
-*  [Harvest Data](harvest_data)
+*  [Harvest Data](Harvest Data)
 
-*  [Ensure Data Quality](ensure_data_quality)
+*  [Ensure Data Quality](Ensure Data Quality)
 
-*  [Make Data Usable](make_data_usable)
+*  [Make Data Usable](Make Data Usable)
 
-**[FAQ](faq)**
+**[FAQ](FAQ)**
 
-**[Open Discussions](open_discussions)**
+**[Open Discussions](Open Discussions)**
 
-[Good editing practice](good_practice)
+[Good editing practice](Good Editing Practice)
 
