@@ -9,7 +9,7 @@ Data access
 [Query parsel on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#query-parsel-on-triplestore)  
 [Product footprint query](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-footprint-query)  
 [Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
-User community  
+User communities  
 
 # Product System Algorithms
 
