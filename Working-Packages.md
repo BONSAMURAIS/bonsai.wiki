@@ -1,6 +1,6 @@
-The rest of the work is organized in three action areas. 
+The rest of the work is organized in three action areas, or eight working groups (or working packages).
 
-Each WG is divided in Work Packages (WPs). We divide the WPs in tasks and, for each task, we aim at specifying as precisely as possible we which pieces of data /software was available or missing.
+We divide the Working Packages in tasks and, for each task, we aim at specifying as precisely as possible we which pieces of data /software is available or missing.
 
 **Harvest data** work packages:  
 [Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#input-output-framework)  
