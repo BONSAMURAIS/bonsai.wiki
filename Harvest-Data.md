@@ -1,10 +1,11 @@
 ### Contents
 Input Output Framework  
 [Fill the beta version with default SUTs](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#fill-the-beta-version-with-default-suts)  
-[Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#documenting-procedures)  
-[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data/_edit#disaggregation-routines)  
-[Re-balancing routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data/_edit#re-balancing-routines)  
-[SUT gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data/_edit#sut-gap-filling--correction-routines)  
+[Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#documenting-procedures)   
+[Re-balancing routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#re-balancing-routines)  
+[SUT gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#sut-gap-filling--correction-routines)  
+[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#disaggregation-routines)  
+[Classifications and correspondence tables](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#classifications-and-correspondence-tables)  
 Big Data Harvesting  
 [Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-scraping--text-mining)   
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
@@ -46,6 +47,8 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  Trade linking:  What is a meaningful linking mechanism? Attributional trade linking (UN Comtrade) can inform about market scopes (size of regional markets), then comes the identification of marginal suppliers. 
 *  Identification of data sources to identify marginal suppliers supporting a sientifically robust approach to consequential modeling. For examples, using ecoinvent technology level, cross-elasticity information (products substitutability and complementarity)
 
+***
+
 ## Documenting procedures
 *  *Priority:* High;
 *  *Estimated man-hour:* 100
@@ -59,6 +62,31 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  Analysing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
 *  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
 
+
+***
+## Re-balancing routines  
+*Priority:* Low;
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):*  
+
+*Description of task:* Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
+Balancing, validation, reprocessing occurring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
+*Technical specifications:* Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
+Store balancing errors as separate vectors (re-balancing only used as last resort).
+
+***
+## SUT gap-filling & correction routines  
+*Priority:* Intermediate;  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Stefano, Konstantin  
+
+*Functional specifications:*
+Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs.
+Make explicit the currently applied procedures to identify missing data and correct errors in SUTs.
+
+*Technical specifications:*
+Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
+Algorithms could be made more sector or country-specific to improve the quality of the estimates.
 ***
 > The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
 
@@ -94,32 +122,6 @@ Since there is no property that is common to all objects or flows, the Direct Re
 
 Correspondance tables can take the form of a product's substitutability matrix  
 *Technical specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. 
-
-***
-
-## Re-balancing routines  
-*Priority:* Low;
-*Estimated man-hour:* ...  
-*Volunteer(s)/Candidate(s):*  
-
-*Description of task:* Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
-Balancing, validation, reprocessing occurring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
-*Technical specifications:* Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
-Store balancing errors as separate vectors (re-balancing only used as last resort).
-
-***
-## SUT gap-filling & correction routines  
-*Priority:* Intermediate;  
-*Estimated man-hour:* ...  
-*Volunteer(s)/Candidate(s):* Stefano, Konstantin  
-
-*Functional specifications:*
-Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs.
-Make explicit the currently applied procedures to identify missing data and correct errors in SUTs.
-
-*Technical specifications:*
-Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
-Algorithms could be made more sector or country-specific to improve the quality of the estimates.
 
 ***
 
