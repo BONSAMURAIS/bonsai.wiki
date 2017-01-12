@@ -16,5 +16,5 @@ Each WG is divided in Work Packages (WPs). We divide the WPs in tasks and, for e
 **Make data usable** work packages:  
 [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-system-algorithms)  
 [Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-access)  
-[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-community-group)  
+[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-communities)  
 
