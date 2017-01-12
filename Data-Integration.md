@@ -1,4 +1,4 @@
-# Data integration
+### Contents
 
 ## Classifications and correspondence tables
 *  *Priority:* Intermediate
