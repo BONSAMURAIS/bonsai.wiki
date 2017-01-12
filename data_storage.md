@@ -1,3 +1,10 @@
+### Contents
+[Establish core data structure] (https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#establish-core-data-structure)  
+[Core data, identifying dimensions and metadata](https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#core-data-identifying-dimensions-and-metadata)  
+[Storage of calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#storage-of-calculated-product-footprints)  
+[Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#clarification-of-minimum-security-issues)  
+[Source code](https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#source-code)  
+
 # Data Storage
 
 ## Establish core data structure
@@ -24,8 +31,6 @@ For another example of RDF database development see [Bio2RDF](https://github.com
 Another example that fulfills the triple store requirements is for example: http://graphql.org
 
 Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
-
----------
 
 ## Core data, identifying dimensions and metadata
 *  *Priority:* High;
@@ -67,7 +72,6 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 *Technical specifications:* Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
---------
 
 ## Clarification of minimum security issues
 *  *Priority:* High;
