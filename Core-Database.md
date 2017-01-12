@@ -8,9 +8,9 @@ The following pages are dedicated to the fundamental tasks for the completion of
 Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages. In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages. The Working Groups are distributed over 3 action areas:
 
 **Harvest data** work packages:  
-[Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%Data#input-output-framework)  
-[Big Data harvesting](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%Data#big-data-harvesting)  
-[Data Provider Interface](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%Data#data-provider-interface)  
+[Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#input-output-framework)  
+[Big Data harvesting](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#big-data-harvesting)  
+[Data Provider Interface](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-provider-interface)  
 
 **Ensure data quality** work packages:  
 [Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
@@ -19,9 +19,9 @@ Some of the Core Database Architecture tasks belong entirely or in part to Worki
 [Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#review)  
 
 **Make data usable** work packages:  
-[Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%Data%Usable#product-system-algorithms)  
-[Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/Make%Data%Usable#data-access)  
-[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%Data%Usable#user-community-group) 
+[Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-system-algorithms)  
+[Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-access)  
+[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-community-group) 
 
 ### Core database
 
