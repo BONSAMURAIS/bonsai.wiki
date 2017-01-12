@@ -41,20 +41,6 @@
 -> edit technical specification; could not make sense of the old text;
 
 MS: I tried to clarify this section, let me know if it is more clear.
-
-------------------------------------------------------------
-
-### 6 CDA, Data upload
-
--> How can public editing (wiki-data principles) work together with balancing, consistency and consolidation algorithms?
-
--> All balances do not have to be complete in order to get sensible reults: Thus allow data entry without editing (but with validation/plausibility check) and store mis-balances as a work item
-
-*  If a user wants to make a change and see how that changes the overall results: This is not a standard BONSAI deliverable. Expert users can download BONSAI as a background database, and use that for experimentation. 
-
-*  Data added to Wikipedia is about general knowledge whereas data added to BONSAI needs to be integrated within an IO-framework; so there are more validation requirements.
-
-MS: this question could be located in the FAQ?
 ------------------------------------------------------------
 
 ### 7 CDA, Data upload
