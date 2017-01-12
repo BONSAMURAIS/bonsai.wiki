@@ -86,8 +86,21 @@ Store balancing errors as separate vectors (re-balancing only used as last resor
 *Volunteer(s)/Candidate(s):* Stefano, Konstantin  
 
 *Description of task:*
+---------------------------
+## Semi-automatic name matching
 
-Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
+*Functional specifications:* The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
+
+Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
+
+Semi-automatic matching routines facilitate matching when no correspondence table exists, e.g. [ISDATA search engine](http://enipedia.tudelft.nl/ISDATAsearch.html ).
+Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
+Match between user queries and the database available products. Allow users to query the database using natural language free-text search
+*Technical specifications:*Example of translation between numerous industrial classification codes, see [unstats example](http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1). 
+*  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
+*  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
+
+-----------------------------Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
 Make explicit the currently applied procedures to identify missing data and correct errors in SUTs 
 
 Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
