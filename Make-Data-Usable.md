@@ -113,7 +113,8 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 *Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
 *Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann  
 
-*Description of task:* It should provide product footprinting from free text search, e.g. "match and lighter" interface. 
+*Functional specifications:* It should provide product footprinting from free text search, e.g. "match and lighter" interface. * Match between user queries and the database available products. 
+* Allow users to query the database using natural language free-text search
 
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
 
