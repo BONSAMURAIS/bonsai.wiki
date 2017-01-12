@@ -4,6 +4,7 @@
 
   * Add an Application Programming Interface for download of the database
   * Add a SPARQL interface 
+  * Fill the beta version with default SUTs
   * Allow users to obtain footprinting results from a free text search. Free text interface with query parser on pre-calculated footprints. We have nicknamed this the "match and lighter interface" from the illustrative example: The user should be able to ask a simple free text question like "What is best: A match or a lighter?" The interface then uses fuzzy text matching to find the most likely corresponding pre-calculated footprints for a match and a lighter, using default (functional) units. 
 
 ## Access requirements beyond the beta version
