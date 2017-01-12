@@ -1,5 +1,3 @@
-# GLOSSARY
-
 *Please insert new items in alphabetic order. Thank you.*
 
 
