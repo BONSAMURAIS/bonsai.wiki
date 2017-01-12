@@ -1,14 +1,14 @@
 ### Contents  
 Product System Algorithms  
-[Datasets interaction algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#datasets-interaction-algorithms)  
-[Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#unit-converter)  
-[Uncertainty propagation](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#uncertainty-propagation)  
-[Generation of custom geographic data](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#generation-of-custom-geographic-data)  
-[Markets and marginal production mixes routines](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#markets-and-marginal-production-mixes-routines)  
+[Datasets interaction algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#datasets-interaction-algorithms)  
+[Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#unit-converter)  
+[Uncertainty propagation](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#uncertainty-propagation)  
+[Generation of custom geographic data](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#generation-of-custom-geographic-data)  
+[Markets and marginal production mixes routines](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#markets-and-marginal-production-mixes-routines)  
 Data access  
-[Query parsel on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#query-parsel-on-triplestore)  
-[Product footprint query](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#product-footprint-query)  
-[Data download](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#data-download)  
+[Query parsel on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#query-parsel-on-triplestore)  
+[Product footprint query](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-footprint-query)  
+[Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
 User community  
 
 # Product System Algorithms
