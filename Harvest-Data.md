@@ -15,18 +15,17 @@ Data Provider Interface
 
 # Input Output Framework
 
+Supply Use Tables (SUTs) are the backbone of BONSAI, guaranteeing that there are default data available for any imaginable product, and that the database covers the entire global economy. Economic SUTs are produced and published by national statistical agencies, typically with 5 years intervals, and with inter- and extra-polation from aggregate data on an annual basis.  
+
+While SUTs directly from national statistical agencies will be an important source of data for BONSAI in the longer run, for the beta version we need to fill the database with relatively high quality data in a short time. The data in the BONSAI database needs to be provided with a fully open license (CC-BY) that allows also commercial use.
+
 ## Fill the beta version with default SUTs
 
 *  *Priority:* High;
 *  *Estimated man-hour:* 300
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin, Marie, Michele
 
-*Description of task:*
-
-Supply Use Tables (SUTs) are the backbone of BONSAI, guaranteeing that there are default data available for any imaginable product, and that the database covers the entire global economy. Economic SUTs are produced and published by national statistical agencies, typically with 5 years intervals, and with inter- and extra-polation from aggregate data on an annual basis.  
-
-While SUTs directly from national statistical agencies will be an important source of data for BONSAI in the longer run, for the beta version we need to fill the database with relatively high quality data in a short time. The data in the BONSAI database needs to be provided with a fully open license (CC-BY) that allows also commercial use.
-
+*Functional specifications:*
 Currently we are investigating the possibility to use [EXIOBASE Multi Regional SUTs](http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set) as a starting point of BONSAI. We are also clarifying copy right issues with [IEA](http://www.iea.org/statistics/) for energy data. Less ideal alternatives could be [WIOD SUTs](http://www.wiod.org/new_site/database/int_suts.htm), open also for commercial use. An alternative could also be to "re-create" EXIOBASE SUTs in cooperation with NTNU.
  
 To show the full quality potential of BONSAI it may initially be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE and/or [Eora Multi Regional Input Output table](http://www.worldmrio.com/), both free for universities or grant-funded research). Such more restricted data can be tagged with a reference to the license conditions, stored in same database as the open data, and filtered out for the specific calculations.
@@ -61,10 +60,12 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
 
 ***
+> The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
+
+***
 ## Disaggregation routines
 
-*Description of task:* The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
-Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
+*Description of task:* Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
 
 *Technical specifications:* 
 * Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
@@ -73,6 +74,26 @@ Semi-automatic matching routines facilitate matching when no correspondence tabl
 *Technical specifications:*Example of translation between numerous industrial classification codes, see [unstats example](http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1). 
 *  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
 *  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
+
+***
+## Classifications and correspondence tables
+*  *Priority:* Intermediate
+*  *Estimated man-hour:* 100
+*  *Volunteer(s)/Candidate(s):* Stefano Merciai
+
+*Functional specifications:* The integration of object/activity flow data at many different levels of (dis-)aggregation, within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of correspondence tables that can translate between the different names and classifications of objects, activities and properties. 
+
+Since there is no property that is common to all objects or flows, the Direct Requirements Table that is used for producing the Leontief inverse needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid Direct Requirements Table.
+
+*Technical specifications:*
+
+*  A [common ontology](glossary) is necessary to facilitate the integration of different data sources. A starting point could be building on existing data structures, such as ecoSpold, ILCD [Minimal ontology pattern for LCA](http://lca-net.com/publications/show/a-minimal-ontology-pattern-for-life-cycle-assessment-data/)
+*  It is suggested to keep, as far as possible, freedom in meaning and definitions. Example of "waste": can be defined (and tagged) in different ways by different users. Best practice will be to apply a definition that relates to properties, which is then used as an identifier, e.g using price as identifier for waste: waste when negative, and positive when it is a by-product.
+*  It is suggested to avoid making names binding for specific markets (i.e. allow different products to be substitutable, or complementary, on the same market). Example: sofa in the couch market. This information could be stored in a product-by-product table ("Cross-elasticities table").
+*  WIOD seems to use [ISIC Rev. 4](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), although it groups multiple ISIC codes into single codes (are these derived from [KLEMS](http://www.euklems.net/eukISIC4.shtml)? compare [KLEMS codes](http://www.euklems.net/data/09i/sources/readme_09i.txt) to [ISIC Rev. 3](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2)).
+
+Correspondance tables can take the form of a product's substitutability matrix  
+*Technical specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. 
 
 ***
 
