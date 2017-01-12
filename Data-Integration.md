@@ -21,6 +21,8 @@ Since there is no property that is common to all objects or flows, the Direct Re
 
 *  It is suggested to avoid making names binding for specific markets (i.e. allow different products to be substitutable, or complementary, on the same market). Example: sofa in the couch market. This information could be stored in a product-by-product table ("Cross-elasticities table").
 
+*  WIOD seems to use [ISIC Rev. 4](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), although it groups multiple ISIC codes into single codes (are these derived from [KLEMS](http://www.euklems.net/eukISIC4.shtml)? compare [KLEMS codes](http://www.euklems.net/data/09i/sources/readme_09i.txt) to [ISIC Rev. 3](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2)).
+
 Correspondance tables = product's substitutability matrix
 
 *Functional specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT.
