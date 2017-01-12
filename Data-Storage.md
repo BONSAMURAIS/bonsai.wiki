@@ -61,14 +61,14 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 *  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
 *  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
 
-## Storage of calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprints)
+## Storage of calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 *  *Priority:* Low;
 *  *Estimated man-hour:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
 
 *Functional specifications:* Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
 
-*Technical specifications:* Calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprints) will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
+*Technical specifications:* Calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 
 ## Clarification of minimum security issues
