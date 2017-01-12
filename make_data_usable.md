@@ -1,4 +1,4 @@
-### Table of contents  
+### Contents  
 Product System Algorithms  
 [Datasets interaction algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#datasets-interaction-algorithms)  
 [Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#unit-converter)  
