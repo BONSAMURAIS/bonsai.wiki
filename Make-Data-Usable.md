@@ -22,7 +22,10 @@ User communities
 *  global and local datasets, e.g. production volume conflicts;
 *  datasets for different time periods for now-casting and scenarios forecasting purposes and the temporal linkinkg of data for stock modelling (see "Storing stock data" in [Big Data Harvesting](harvest_data). 
 *  the temporal linking of waste treatment datasets, e.g. handles flows between activities with different time periods
-*  Handling of temporal delays in impact pathways
+*  handling of temporal delays in impact pathways e.g. stocks 
+*  propagation of flow properties (propagates e.g. wood density; heating values from supplying activity to receiving activity or vice versa and handles conflicts between such property information). Handling interaction between flow-property layers  
+*  matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
+*  Procedures for generating data for future macroeconomic scenarios
 
 *Technical specifications:*
 
