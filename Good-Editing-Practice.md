@@ -1,7 +1,4 @@
-## Good Editing Practice
-
 Here a few suggestions to facilitate the collaboration within the community:
-
 
 *  Write in a simple language; give sentences a clear and simple structure, making them complete and easy to read. Use acronymes after having defined them and/or added to the glossary;
 
