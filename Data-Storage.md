@@ -5,8 +5,6 @@
 [Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#clarification-of-minimum-security-issues)  
 [Source code](https://github.com/BONSAMURAIS/bonsai/wiki/data_storage/_edit#source-code)  
 
-# Data Storage
-
 ## Establish core data structure
 *  *Priority:* High
 *  *Estimated man-hour:* 70
