@@ -21,7 +21,6 @@ Supply Use Tables (SUTs) are the backbone of BONSAI, guaranteeing that there are
 While SUTs directly from national statistical agencies will be an important source of data for BONSAI in the longer run, for the beta version we need to fill the database with relatively high quality data in a short time. The data in the BONSAI database needs to be provided with a fully open license (CC-BY) that allows also commercial use.
 
 ## Fill the beta version with default SUTs
-
 *  *Priority:* High;
 *  *Estimated man-hour:* 300
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin, Marie, Michele
@@ -37,7 +36,6 @@ The mapping could be based on countries with more detailed data (look for a pres
 For the beta-version an option could be to make a very simple back-calculation from WIOD - assuming no by-products exist.
 
 *Questions/Discussions:*
-
 -> see [Discussions](open_discussions) point #4
 
 #### Long-term requirements
@@ -48,7 +46,6 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  Identification of data sources to identify marginal suppliers supporting a sientifically robust approach to consequential modeling. For examples, using ecoinvent technology level, cross-elasticity information (products substitutability and complementarity)
 
 ***
-
 ## Documenting procedures
 *  *Priority:* High;
 *  *Estimated man-hour:* 100
@@ -62,6 +59,8 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  Analysing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
 *  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
 
+***
+> The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
 
 ***
 ## Re-balancing routines  
@@ -87,8 +86,6 @@ Make explicit the currently applied procedures to identify missing data and corr
 *Technical specifications:*
 Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
 Algorithms could be made more sector or country-specific to improve the quality of the estimates.
-***
-> The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
 
 ***
 ## Disaggregation routines
