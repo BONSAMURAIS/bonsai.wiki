@@ -1,4 +1,4 @@
-# Working plan for functional specifications
+### Contents
 
 ## Requirements for beta version
 
