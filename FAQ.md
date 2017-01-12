@@ -1,5 +1,3 @@
-# FAQ
-
 *Please give a number to each question to facilitate its identification and follow the format below*
 
 #### 1 What is the purpose of an ontology and why do we need it?
