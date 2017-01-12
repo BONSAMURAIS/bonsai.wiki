@@ -1,6 +1,5 @@
 ### Contents  
-[Classifications and correspondence tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#classifications-and-correspondence-tables)  
-[Semi-automatic name matching](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#semi-automatic-name-matching)  
+[Classifications and correspondence tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#classifications-and-correspondence-tables)   
 [Linking algorithm](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#linking-algorithm)  
 [Linking data sources](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#linking-data-sources)  
 [Data format converter](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#data-format-converter)  
@@ -25,31 +24,6 @@ Since there is no property that is common to all objects or flows, the Direct Re
 Correspondance tables = product's substitutability matrix
 
 *Functional specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. Routine for markets and marginal production mix. Represent marginal suppliers in matrix form to match SUT.
-
-***
-
-## Semi-automatic name matching
-*  *Priority:* Low
-*  *Estimated man-hour:* ...
-*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt
-
-*Functional specifications:* The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
-
-Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
-
-Semi-automatic matching routines facilitate matching when no correspondence table exists, e.g. [ISDATA search engine](http://enipedia.tudelft.nl/ISDATAsearch.html ).
-Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
-
-Match between user queries and the database available products. Allow users to query the database using natural language free-text search
-
-*Technical specifications:*Example of translation between numerous industrial classification codes, see [unstats example](http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1). 
-
-*  WIOD seems to use [ISIC Rev. 4](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), although it groups multiple ISIC codes into single codes (are these derived from [KLEMS](http://www.euklems.net/eukISIC4.shtml)? compare [KLEMS codes](http://www.euklems.net/data/09i/sources/readme_09i.txt) to [ISIC Rev. 3](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2)).
-
-*  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
-
-*  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
-
 
 ***
 
