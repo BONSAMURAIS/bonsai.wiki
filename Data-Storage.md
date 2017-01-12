@@ -1,6 +1,6 @@
 ### Contents
 [Establish core data structure] (https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
-[Core data, identifying dimensions and metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#core-data-identifying-dimensions-and-metadata)  
+[Core data and metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#core-data-and-metadata)  
 [Storage of calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#storage-of-calculated-product-footprints)  
 [Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#clarification-of-minimum-security-issues)  
 [Source code](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#source-code)  
