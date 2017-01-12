@@ -10,9 +10,9 @@
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team?
 
-*Functional specification*: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the core data and metadata. Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
+*Functional specification*: Establish and maintain the core triplestore and fill it with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
 
-The argument for using triple format (object, activity, flow) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
+The argument for using triple format ([object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
 
 *Technical specifications:*
 
@@ -30,24 +30,24 @@ Another example that fulfills the triple store requirements is for example: http
 
 Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
-## Core data, identifying dimensions and metadata
+## [Core data including identifying dimensions](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata)
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
 
 *Functional specifications:* Provide further specifications for the formats of:  
-*  Core data (set of data points):  
+*  [Core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data):  
 Amounts  
 Units  
 Uncertainty  
 *  The 6 identifying data dimensions of each data point:  
       Activity  
       Object  
-      Property  
+      [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
       Location  
       Time  
-      Macroeconomic scenario   
-*  Metadata:  
+      [Macroeconomic-scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macroeconomic-scenario)   
+*  [Metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata):  
      Author  
      Provenance  
      Structured metadata  
