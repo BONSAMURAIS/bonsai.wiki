@@ -18,7 +18,7 @@ The argument for using triple format ([object](https://github.com/BONSAMURAIS/bo
 
 We could use CKAN (Comprehensive Knowledge Archive Network). It is a data management system that makes data accessible – by providing tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses:
 
-*  RDF (Resource Description Framework): the data modeling language for the Semantic Web. All Semantic Web information is stored and represented in the RDF. The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This design enables a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https://en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https://jena.apache.org/documentation/query/property_paths.html). These allow you to traversal a network of facts until some sort of terminating condition is met. The triple format allows for utmost flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text).
+*  RDF (Resource Description Framework): the data modeling language for the Semantic Web. All Semantic Web information is stored and represented in the RDF. The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This design enables a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https://en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https://jena.apache.org/documentation/query/property_paths.html). These allow you to traversal a network of facts until some sort of terminating condition is met.
 
 *  SPARQL (SPARQL Protocol and RDF Query Language): The query language of the Semantic Web. It is specifically designed to query data across various systems.
 
@@ -30,7 +30,7 @@ Another example that fulfills the triple store requirements is for example: http
 
 Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
-## [Core data including identifying dimensions](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata)
+## [Core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata)
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
@@ -41,12 +41,12 @@ Amounts
 Units  
 Uncertainty  
 *  The 6 identifying data dimensions of each data point:  
-      Activity  
-      Object  
+      [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
+      [Object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object)  
       [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
-      Location  
+      [Location](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location)  
       Time  
-      [Macroeconomic-scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macroeconomic-scenario)   
+      [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)   
 *  [Metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata):  
      Author  
      Provenance  
@@ -56,19 +56,19 @@ Uncertainty
 *Technical specifications:*
 We should use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
 *  *Units*: Units types and unit conversions shall be defined. Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties (??). Possibility to use: [QUDT (Quantity, Unit, Dimension and Type ontology)](http://www.qudt.org/)
-*  *Properties*: Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
+*  [*Properties*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property): Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
 *  *Time*: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
-*  *Location*: Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
+*  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
 *  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
 
-## Storage of calculated product footprints
+## Storage of calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprints)
 *  *Priority:* Low;
 *  *Estimated man-hour:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
 
 *Functional specifications:* Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
 
-*Technical specifications:* Calculated “product footprints” will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
+*Technical specifications:* Calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprints) will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 
 ## Clarification of minimum security issues
