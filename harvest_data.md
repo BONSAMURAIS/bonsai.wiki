@@ -87,25 +87,6 @@ Opportunities for machine learning & to use (semi-)automate procedures to replac
 
 Data updates and adding new data points: Potential to assign tasks to Master students, group work, classroom projects. One of the flow-property layers has to be defined as the natural unit for each product. The natural unit is the one that the product cannot loose without loosing its meaning.
 
-## Unit converter
-*  *Priority:* intermediate;
-*  *Estimated man-hour:* ...
-
-*Task Description:* 
-Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontology is necessary to perform conversions to standard units (kg) and recognize the types of units (mass, energy, etc) being used.
-
-*Technical specifications:*
-
-(needs to be edited)
-
-*  Use property information to estimate from e.g. monetary to physical/energy layer, the property would give the conversion factor (0.1 EUR/MJ electricity from wind)
-*  User may submit "patch" to existing data or data that needs to be validated into the existing schema in order to be incorporated.
-*  Conversion Factors, property relations. These could be filtered based on the level of detail - search for the industrial sector, then see if specific country is matched, then year. In practice, the SPARQL OPTIONAL with SORT could be used for this - this would prioritize conversion factors that have the most amount of filled data in detail. 
-     * Attributes - like assumptions (Dry matter content - transfer coefficients, HHV, grade of ores, supplemental clarifying information). 
-     * Extra supporting information to aid with balancing (originating activity -> consuming activity);
-     * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
-   * In principle, the property information should be tied with knowledge about classifications. 
-
 ## Stock data
 *  *Priority:* Low;
 *  *Estimated man-hour:* 
