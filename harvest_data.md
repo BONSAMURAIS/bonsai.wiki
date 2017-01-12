@@ -56,6 +56,46 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  Document and justify procedures for data processing to produce balanced hybrid tables (experiences from EXIOBASE). Make explicit the currently applied procedures to identify and correct missing data. 
 
 ***
+## Disaggregation routines
+
+*Description of task:*
+Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under.  
+
+*Technical specifications:* 
+Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
+
+***
+
+## Re-balancing routines  
+*Priority:* Low;
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):*  
+
+*Description of task:* Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
+Balancing, validation, reprocessing occurring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
+*Technical specifications:* Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units
+
+Store balancing errors as separate vectors (re-balancing only used as last resort).
+
+***
+## SUT gap-filling & correction routines  
+*Priority:* Intermediate;  
+*Estimated man-hour:* ...  
+*Volunteer(s)/Candidate(s):* Stefano, Konstantin  
+
+*Description of task:*
+
+Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
+Make explicit the currently applied procedures to identify missing data and correct errors in SUTs 
+
+Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
+Algorithms could be made more sector or country-specific to improve the quality of the estimates.
+
+*Technical specifications:*
+*  Analysing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
+*  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
+
+***
 
 # Big Data Harvesting
 
