@@ -14,55 +14,25 @@ Here a few suggestions to facilitate the collaboration within the community:
       * the technical specifications for developers (e.g. required inputs from other tasks, tools, resources and/or expected outcome/functions deliverables useful for other tasks)
       * the estimation of work load (in man-hour)
 
-------------------------
+>Please avoid duplicating tasks, check if a task is already existing before adding a new one. Subtasks can be added by using lower headline levels.
 
-// Please avoid duplicating tasks, check if a task is already existing before adding a new one. Subtasks can be added by using lower headline levels.//
-
-------------------------
-
+***
 *Use the Template below when adding a new task:*
 
-`<file>`
+## New task name
+- *Priority:* Beta Version = High; Release Candidate = Intermediate; General availability = Low
+- *Estimated man-hour:* ...
+- *Volunteer(s)/Candidate(s):* ...
 
-## Template - Replace with new task's name
+*Functional specification:*...
 
-Note: it can be divided in subsections. Use lower headline level for task name and reproduce structure below
+*Technical specification:*...
 
-*Priority:* Beta Version = High; Release Candidate = Intermediate; General availability = Low
+***
 
-*Estimated man-hour:* ...
 
-*Volunteer(s)/Candidate(s):* ...
-
-*Description of task:*
-...
-
-*Technical specifications:*
-...
-
-*Questions/Discussions:*
-(To make an issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first. Here, you simply copy the link)
-
-`</file>`
-------------------------
-
-//For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.//
-
-------------------------
+> For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.
 
 *On the Discussion page, please give a number to each topic and refer to specific Working Group (WG) and Work PAckage (WP) or Core Database Architecture (CDA) in order to contextualize the discussion. Follow the format below:*
 
-`<file>`
-
-### # specify WG and WP or CDA issue
-
- 
--> user 1
-
--> user 2
-
--> ...
-
-`</file>`
-
-------------------------------------------------------------
+### specify working package or CDA issue
