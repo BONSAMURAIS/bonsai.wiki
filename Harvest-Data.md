@@ -53,9 +53,12 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin
 
 *Task Description:*
-*  Documenting procedured for back-calculating supply-use data for countries where only direct requirement matrices are available;
-
+*  Documenting procedured for back-calculating supply-use data for countries where only direct requirement matrices are available
 *  Document and justify procedures for data processing to produce balanced hybrid tables (experiences from EXIOBASE). Make explicit the currently applied procedures to identify and correct missing data. 
+
+*Technical description:*
+*  Analysing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
+*  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
 
 ***
 ## Disaggregation routines
@@ -80,8 +83,7 @@ Semi-automatic matching routines facilitate matching when no correspondence tabl
 
 *Description of task:* Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
 Balancing, validation, reprocessing occurring after filtering. Perform mass balance check and avoid double counting(cross check with FAO stats). 
-*Technical specifications:* Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units
-
+*Technical specifications:* Give feedback to the filtering mechanism.  All balancing (mass and monetary can be done at the same time). But final invertible matrix has to be a hybrid layer in natural units.
 Store balancing errors as separate vectors (re-balancing only used as last resort).
 
 ***
@@ -90,23 +92,13 @@ Store balancing errors as separate vectors (re-balancing only used as last resor
 *Estimated man-hour:* ...  
 *Volunteer(s)/Candidate(s):* Stefano, Konstantin  
 
-*Description of task:*
----------------------------
-## Semi-automatic name matching
-
-*Functional specifications:* 
-
-
-
------------------------------Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
-Make explicit the currently applied procedures to identify missing data and correct errors in SUTs 
-
-Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
-Algorithms could be made more sector or country-specific to improve the quality of the estimates.
+*Functional specifications:*
+Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs.
+Make explicit the currently applied procedures to identify missing data and correct errors in SUTs.
 
 *Technical specifications:*
-*  Analysing results (trace back how the results got generated - which software, which monetary/physical conversion factors, which data and methodological assumptions)
-*  Explore and document what is already done, and refine this. (Konstantin and Stefano for exploration; coding: ??). See [Wenz et al 2015](http://dx.doi.org/10.1080/09535314.2014.987731) and [Wood et al 2014](http://www.mdpi.com/2071-1050/7/1/138) to get started.
+Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
+Algorithms could be made more sector or country-specific to improve the quality of the estimates.
 
 ***
 
