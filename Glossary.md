@@ -4,6 +4,8 @@
 Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance.  
 #### Core data:  
 Set of all the datapoints (with their dimensions) in the database.  
+#### Core database:
+The core database can be described as a triplestore, containing data (amounts, units and uncertainty) on the flow of objects between activities. Objects, activities and flows can have properties.
 #### Datapoint: 
 Quantification of a specific property of a specific object, activity or flow; geographically and temporally specified. Has amount, unit and uncertainty.  
 #### Direct Requirements Table: 
