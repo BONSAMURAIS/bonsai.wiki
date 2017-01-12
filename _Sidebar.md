@@ -3,7 +3,7 @@
 
 [Developer community](Developer Community)
 
-[License and license issues](licensing_conditions)
+[License and license issues](Licenses)
 
 **[Glossary](Glossary)**
 
