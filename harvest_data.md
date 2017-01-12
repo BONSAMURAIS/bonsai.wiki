@@ -2,9 +2,11 @@
 Input Output Framework  
 [Fill the beta version with default SUTs](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#fill-the-beta-version-with-default-suts)  
 [Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#documenting-procedures)  
+[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data/_edit#disaggregation-routines)  
+[Re-balancing routines](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data/_edit#re-balancing-routines)  
+[SUT gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data/_edit#sut-gap-filling--correction-routines)  
 Big Data Harvesting  
-[Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-scraping--text-mining)  
-[Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#unit-converter)  
+[Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-scraping--text-mining)   
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#stock-data)  
 Data Provider Interface  
 [Upload of Input-Output data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#upload-of-input-output-data)  
