@@ -1,17 +1,17 @@
 ### Contents
 Input Output Framework  
-[Fill the beta version with default SUTs](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#fill-the-beta-version-with-default-suts)  
-[Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#documenting-procedures)  
-[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data/_edit#disaggregation-routines)  
-[Re-balancing routines](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data/_edit#re-balancing-routines)  
-[SUT gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data/_edit#sut-gap-filling--correction-routines)  
+[Fill the beta version with default SUTs](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#fill-the-beta-version-with-default-suts)  
+[Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#documenting-procedures)  
+[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data/_edit#disaggregation-routines)  
+[Re-balancing routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data/_edit#re-balancing-routines)  
+[SUT gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data/_edit#sut-gap-filling--correction-routines)  
 Big Data Harvesting  
-[Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-scraping--text-mining)   
-[Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#stock-data)  
+[Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-scraping--text-mining)   
+[Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
 Data Provider Interface  
-[Upload of Input-Output data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#upload-of-input-output-data)  
-[Upload of process-based data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#upload-of-process-based-data)  
-[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-upload-template)  
+[Upload of Input-Output data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#upload-of-input-output-data)  
+[Upload of process-based data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#upload-of-process-based-data)  
+[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-upload-template)  
 
 # Input Output Framework
 
