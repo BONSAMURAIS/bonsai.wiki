@@ -1,3 +1,16 @@
+### Contents
+Input Output Framework  
+[Fill the beta version with default SUTs](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#fill-the-beta-version-with-default-suts)  
+[Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#documenting-procedures)  
+Big Data Harvesting  
+[Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-scraping--text-mining)  
+[Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#unit-converter)  
+[Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#stock-data)  
+Data Provider Interface  
+[Upload of Input-Output data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#upload-of-input-output-data)  
+[Upload of process-based data](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#upload-of-process-based-data)  
+[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-upload-template)  
+
 # Input Output Framework
 
 ## Fill the beta version with default SUTs
@@ -37,9 +50,7 @@ For the beta-version an option could be to make a very simple back-calculation f
 *  *Estimated man-hour:* 100
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin
 
-*Task Description:* 
-
-
+*Task Description:*
 *  Documenting procedured for back-calculating supply-use data for countries where only direct requirement matrices are available;
 
 *  Document and justify procedures for data processing to produce balanced hybrid tables (experiences from EXIOBASE). Make explicit the currently applied procedures to identify and correct missing data. 
