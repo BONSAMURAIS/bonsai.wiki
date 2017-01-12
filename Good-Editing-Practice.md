@@ -26,9 +26,10 @@ Use the Template below when adding a new task
 *Technical specification:*...
 
 ***
-
-On the Discussion page, please give a number to each topic and refer to specific Working Group (WG) and Work PAckage (WP) or Core Database Architecture (CDA) in order to contextualize the discussion. Follow the format below:*
-Specify working package or CDA issue.
+For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.
 
 ***
-> For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.
+> On the Discussion page, please give a number to each topic and refer to specific Working Group (WG) and Work PAckage (WP) or Core Database Architecture (CDA) in order to contextualize the discussion. Follow the format below:*
+Specify working package or CDA issue.
+
+
