@@ -21,7 +21,7 @@ Some of the Core Database Architecture tasks belong entirely or in part to Worki
 **Make data usable** work packages:  
 [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-system-algorithms)  
 [Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-access)  
-[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-community-group) 
+[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-communities) 
 
 ### Core database
 
