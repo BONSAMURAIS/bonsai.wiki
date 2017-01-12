@@ -1,9 +1,9 @@
-Contents  
-[Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#global-impact-assessment-ia)  
-[Import of Impact Assessment models](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#import-of-ia-models)  
-[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#uncertainty)  
-[Validation](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#validation)  
-[Review](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#review)  
+### Contents  
+[**Global Impact Assessment**](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#global-impact-assessment-ia)  
+[*Import of Impact Assessment models*](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#import-of-ia-models)  
+[**Uncertainty**](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#uncertainty)  
+[**Validation**](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#validation)  
+[**Review**](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#review)  
 
 # Global Impact Assessment (IA)
 
