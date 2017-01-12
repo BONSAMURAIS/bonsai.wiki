@@ -1,9 +1,9 @@
 ### Contents  
-[Classifications and correspondence tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration/_edit#classifications-and-correspondence-tables)  
-[Semi-automatic name matching](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration/_edit#semi-automatic-name-matching)  
-[Linking algorithm](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration/_edit#linking-algorithm)  
-[Linking data sources](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration/_edit#linking-data-sources)  
-[Data format converter](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration/_edit#data-format-converter)  
+[Classifications and correspondence tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration/_edit#classifications-and-correspondence-tables)  
+[Semi-automatic name matching](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration/_edit#semi-automatic-name-matching)  
+[Linking algorithm](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration/_edit#linking-algorithm)  
+[Linking data sources](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration/_edit#linking-data-sources)  
+[Data format converter](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration/_edit#data-format-converter)  
 
 ## Classifications and correspondence tables
 *  *Priority:* Intermediate
