@@ -60,11 +60,16 @@ For the beta-version an option could be to make a very simple back-calculation f
 ***
 ## Disaggregation routines
 
-*Description of task:*
-Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under.  
+*Description of task:* The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
+Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
 
 *Technical specifications:* 
-Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
+* Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
+Semi-automatic matching routines facilitate matching when no correspondence table exists, e.g. [ISDATA search engine](http://enipedia.tudelft.nl/ISDATAsearch.html ).
+* Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
+*Technical specifications:*Example of translation between numerous industrial classification codes, see [unstats example](http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1). 
+*  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
+*  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
 ***
 
@@ -89,16 +94,9 @@ Store balancing errors as separate vectors (re-balancing only used as last resor
 ---------------------------
 ## Semi-automatic name matching
 
-*Functional specifications:* The integration of data at many different levels of detail requires algorithms for automatic disaggregation and gap-filling, using global product and activity breakdowns based on industry data sources and data from countries with detailed data.
+*Functional specifications:* 
 
-Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
 
-Semi-automatic matching routines facilitate matching when no correspondence table exists, e.g. [ISDATA search engine](http://enipedia.tudelft.nl/ISDATAsearch.html ).
-Matching is also required when databases have different levels of aggregation (e.g. industry flows and single process data)
-Match between user queries and the database available products. Allow users to query the database using natural language free-text search
-*Technical specifications:*Example of translation between numerous industrial classification codes, see [unstats example](http://unstats.un.org/unsd/cr/registry/regdnld.asp?Lg=1). 
-*  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
-*  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
 -----------------------------Routines for reconciling and re-balancing of the disaggregated SUTs, including hSUTs
 Make explicit the currently applied procedures to identify missing data and correct errors in SUTs 
