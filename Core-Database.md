@@ -1,27 +1,27 @@
 ### Contents
 
 The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
-*  [Data Storage](data_storage)
-*  [Working plan](Working_plan)
-*  [Data integration](data_integration)
+*  [Data Storage](Data Storage)
+*  [Working plan](Working Plan)
+*  [Data integration](Data Integration)
 
 Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages. In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages. The Working Groups are distributed over 3 action areas:
 
 **Harvest data** work packages:  
-[Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#input-output-framework)  
-[Big Data harvesting](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#big-data-harvesting)  
-[Data Provider Interface](https://github.com/BONSAMURAIS/bonsai/wiki/harvest_data#data-provider-interface)  
+[Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%Data#input-output-framework)  
+[Big Data harvesting](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%Data#big-data-harvesting)  
+[Data Provider Interface](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%Data#data-provider-interface)  
 
 **Ensure data quality** work packages:  
-[Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#global-impact-assessment-ia)  
-[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#uncertainty)  
-[Validation](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#validation)  
-[Data review](https://github.com/BONSAMURAIS/bonsai/wiki/ensure_data_quality#review)  
+[Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
+[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
+[Validation](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#validation)  
+[Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#review)  
 
 **Make data usable** work packages:  
-[Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#product-system-algorithms)  
-[Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#data-access)  
-[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/make_data_usable#user-community-group) 
+[Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%Data%Usable#product-system-algorithms)  
+[Data Access](https://github.com/BONSAMURAIS/bonsai/wiki/Make%Data%Usable#data-access)  
+[User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%Data%Usable#user-community-group) 
 
 ### Core database
 
