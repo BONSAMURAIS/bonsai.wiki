@@ -36,11 +36,11 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
 
 *Functional specifications:* Provide further specifications for the formats of:  
-*  [Data point](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#data-point):  
+*  [Datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
 Amount  
 Unit  
 Uncertainty  
-*  The 6 identifying data dimensions of each [data point](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#data-point):  
+*  The 6 identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
       [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
       [Object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object)  
       [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
