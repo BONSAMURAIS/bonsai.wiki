@@ -30,7 +30,7 @@ All applied algorithms are stored under open source license.
 
 (The picture below is a draft showing a graphical representation of the BONSAI data flow. It needs to be updated).
 
-[[https://cloud.githubusercontent.com/assets/25055429/21924037/8f10faea-d977-11e6-9102-e0ec65608dd6.png|alt=proof-of-concept]]
+[[https://cloud.githubusercontent.com/assets/25055429/21929588/c368e0ae-d991-11e6-8d86-f2b8d521ea52.png|alt=proof-of-concept]]
 
 ### Main distinguishing features of BONSAI
 *  Low barrier to data entry supported by an open data review process;
