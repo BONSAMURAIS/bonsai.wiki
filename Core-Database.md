@@ -1,3 +1,6 @@
+
+![](https://cloud.githubusercontent.com/assets/25055429/21924037/8f10faea-d977-11e6-9102-e0ec65608dd6.png)
+
 ### Core database
 
 The core database can be described as an RDF triplestore, containing data (amounts, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Objects, activities and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
@@ -41,5 +44,4 @@ The picture below is a draft showing a graphical representation of the BONSAI da
 *  The natural language query interface for final product footprints;
 *  The transparency of the underlying data and routines;
 *  The modular approach to software design
-
 
