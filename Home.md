@@ -17,10 +17,10 @@ The wiki is used to:
 
 The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
 *  [Data Storage](Data Storage)
-*  [Working plan](Working Plan)
 *  [Data integration](Data Integration)
+*  [Working plan](Working Plan)
 
-Some of the Core Database Architecture tasks belong entirely or in part to Working Groups and the respective Work Packages. In this case, the task description in the Work Package is not reproduced and will instead refer to the Core Database Architecture's pages. The Working Groups are distributed over 3 action areas:
+Some of the Core Database Architecture tasks to Working Groups and the respective Work Packages. In this case, the task description is in the Work Package. The Working Groups are distributed over 3 action areas:
 
 **Harvest data** work packages:  
 [Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#input-output-framework)  
