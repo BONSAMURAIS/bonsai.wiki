@@ -27,7 +27,9 @@ User communities
 *  matching geographically specified data (handling how flows are specified between source and sink activities at different locations, "transforming activity - market - transforming activity" and "environmental mechanism - source/sink mixes - environmental mechanism")
 *  procedures for generating data for future macroeconomic scenarios
 
-*Technical specifications:*
+*Technical specifications:* The diagram below represents the current diagram of the algorithm handling the dataset interactions for conversion of the EXIOBASE monetary tables into hybrid units.
+
+![diagram of current algorithm in GAMS](https://cloud.githubusercontent.com/assets/25055429/21990490/46b2b762-dc0f-11e6-95ca-b376cf8e08e1.png)
 
 ***
 
