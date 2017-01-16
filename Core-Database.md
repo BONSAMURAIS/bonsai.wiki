@@ -33,7 +33,7 @@ The picture below is a draft showing a graphical representation of the BONSAI da
 - Developing the orange structures represent a minor investment,
 - The blue structures are the softwares and formats we are currently using.
 
-[[https://cloud.githubusercontent.com/assets/25055429/21929588/c368e0ae-d991-11e6-8d86-f2b8d521ea52.png|alt=proof-of-concept]]
+[[https://https://cloud.githubusercontent.com/assets/25055429/21983663/aa7f62ee-dbf2-11e6-9c82-1bc12d42cc06.png]]
 
 ### Main distinguishing features of BONSAI
 *  Low barrier to data entry supported by an open data review process;
