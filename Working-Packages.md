@@ -1,4 +1,6 @@
-The rest of the work is organized in three action areas, or eight working groups (or working packages).
+The rest of the work is organized in three action areas, or eight working groups (or working packages). The Figure below shows the BONSAI flow diagram organized in Working Groups.
+
+![Bonsai flow diagram](https://cloud.githubusercontent.com/assets/25055429/21981599/891890d0-dbe8-11e6-9b42-8059ee000bf2.png)
 
 We divide the Working Packages in tasks and, for each task, we aim at specifying as precisely as possible we which pieces of data /software is available or missing.
 
