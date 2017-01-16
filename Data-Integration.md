@@ -1,5 +1,5 @@
 ### Contents    
-[Linking algorithm](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#linking-algorithm)  
+[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)  
 [Linking data sources](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#linking-data-sources)  
 [Data format converter](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#data-format-converter)  
 
