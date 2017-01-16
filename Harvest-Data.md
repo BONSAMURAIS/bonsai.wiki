@@ -100,6 +100,30 @@ Semi-automatic matching routines facilitate matching when no correspondence tabl
 *  To deal with synonyms, see [elastic search](https://www.elastic.co/guide/en/elasticsearch/guide/current/using-synonyms.html). 
 *  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
+***
+Linking algorithm
+
+*     Priority: High
+*     Estimated man-hour: …
+*     Volunteer(s)/Candidate(s): Stefano
+
+Functional specifications: Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
+
+Technical specifications: 
+
+***
+
+### Linking data sources
+*  *Priority:* High 
+*  *Estimated man-hour:* 350
+*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt
+
+*Description of task:*
+
+Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (???More precise, clearer?)
+Matching geographically specified data (???More precise, clearer?)
+
+*Technical specifications:*
 
 ***
 
