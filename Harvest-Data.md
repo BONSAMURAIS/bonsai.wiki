@@ -101,7 +101,7 @@ Semi-automatic matching routines facilitate matching when no correspondence tabl
 *  Automated tools may be supplemented by gaming to complete and validate the matchings suggested by the automated tools.
 
 ***
-Linking algorithm
+### Linking algorithms
 
 *     Priority: High
 *     Estimated man-hour: …
