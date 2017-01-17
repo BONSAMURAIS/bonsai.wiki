@@ -102,6 +102,8 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 *Technical specifications:*
       * Make JSON API available for querying and accessing the RDF store (see [CKAN](http://ckan.org/features/#store). As SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
       * First try: Using R, the WIOD database files were converted to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.
+      * It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)
+      * Extract data from SUT, using graphical user interface with pre-defined queries
      Demonstrate SPARQL queries on RDF store: 
      * [SPARQL by example by Cambridge Semantics](http://www.cambridgesemantics.com/semantic-university/sparql-by-example)
      * [Using SPARQL with Enipedia](http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia)
@@ -115,10 +117,17 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 *Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
 *Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann  
 
-*Functional specifications:* It should provide product footprinting from free text search, e.g. "match and lighter" interface. * Match between user queries and the database available products. 
+*Functional specifications: Interface to show product comparison (e.g. "match vs lighter")
+
+#### Beta version:
+* Free text interface with query parser on pre-calculated footprints
+* Match between user queries and the database available products. 
 * Allow users to query the database using natural language free-text search
 
-It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: That the uncertainty is too large to say which one has the lowest smallest footprint, with indication of the largest contributor to the uncertainty
+It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. 
+
+#### Long-term requirements: 
+If uncertainty does not allow a clear statement: uncertainty is too large to say which one has the lowest smallest footprint, the graph should show an indication of the largest contributor to the uncertainty.
 
 *Technical specifications:* Graphics:
   * visualizing the two products side by side.
@@ -129,13 +138,9 @@ It provides, for queries concerning a single product, externalities expressed as
 
 ## Data download
 
-*Description of task:* both the raw data and the calculated product footprints shall be available to the general public in an intuitive and easily accessible form.
-The data download interface should allow to search, find, display and edit datasets. The interface shouls also allow to download the entire database.
+*Description of task:* Both the raw data and the calculated product footprints shall be available to the general public in an easily accessible way (e.g. CSV). The interface should also allow to download the entire database. Users only see the download link.
 
 *Technical specifications:*
-  * Creation of a SPARQL interface - It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)
-  * interface to show product comparison (e.g. "match vs lighter"): Free text interface with query parser on pre-calculated footprints
-  * Extract data from SUT, using graphical user interface with pre-defined queries; users only see the download link
   *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.
 
