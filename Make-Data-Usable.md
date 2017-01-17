@@ -19,8 +19,8 @@ User communities
 *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt  
 
 *Description of task:* Algorithms handling the interaction between:
-*  global and local datasets, e.g. production volume conflicts;
-*  datasets for different time periods for now-casting and scenarios forecasting purposes and the temporal linkinkg of data for stock modelling (see "Storing stock data" in [Big Data Harvesting](harvest_data). 
+*  global and local datasets, e.g. production volume conflicts  
+*  datasets for different time periods for now-casting and scenarios forecasting purposes and the temporal linkinkg of data for stock modelling (see "Storing stock data" in [Big Data Harvesting](harvest_data)  
 *  the temporal linking of waste treatment datasets, e.g. handles flows between activities with different time periods
 *  handling of temporal delays in impact pathways e.g. stocks 
 *  propagation of flow properties (propagates e.g. wood density; heating values from supplying activity to receiving activity or vice versa and handles conflicts between such property information). Handling interaction between flow-property layers  
@@ -99,16 +99,18 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 
 *Functional specifications:* The query parsel should allow users to query the database to extract the data that will be used for the direct requirement matrix. 
 
-*Technical specifications:*
-      * Make JSON API available for querying and accessing the RDF store (see [CKAN](http://ckan.org/features/#store). As SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
-      * First try: Using R, the WIOD database files were converted to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.
-      * It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)
-      * Extract data from SUT, using graphical user interface with pre-defined queries
-     Demonstrate SPARQL queries on RDF store: 
-     * [SPARQL by example by Cambridge Semantics](http://www.cambridgesemantics.com/semantic-university/sparql-by-example)
-     * [Using SPARQL with Enipedia](http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia)
-     * [SPARQL Queries for Statistics](https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)
-     * The speed could be a limitation but there are possibilities to reduce the file size.
+*Technical specifications:* Make JSON API available for querying and accessing the RDF store (see [CKAN](http://ckan.org/features/#store). As SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
+  
+#### Beta-version: Extract data from SUT, using graphical user interface with pre-defined queries.
+      * It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)  
+
+Test: Using R, the WIOD database files were converted to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.   
+ 
+     Demonstrate SPARQL queries on RDF store:   
+     * [SPARQL by example by Cambridge Semantics](http://www.cambridgesemantics.com/semantic-university/sparql-by-example)  
+     * [Using SPARQL with Enipedia](http://enipedia.tudelft.nl/wiki/Using_SPARQL_with_Enipedia)  
+     * [SPARQL Queries for Statistics](https://code.google.com/p/void-impl/wiki/SPARQLQueriesForStatistics)  
+     * The speed could be a limitation but there are possibilities to reduce the file size.  
 
 ***
 
@@ -124,10 +126,13 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 * Match between user queries and the database available products. 
 * Allow users to query the database using natural language free-text search
 
-It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically;   for product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. 
+It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically.
 
 #### Long-term requirements: 
-If uncertainty does not allow a clear statement: uncertainty is too large to say which one has the lowest smallest footprint, the graph should show an indication of the largest contributor to the uncertainty.
+  * For product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: uncertainty is too large to say which one has the lowest smallest footprint, the graph should show an indication of the largest contributor to the uncertainty.
+  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.   
+  *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
+
 
 *Technical specifications:* Graphics:
   * visualizing the two products side by side.
@@ -141,8 +146,6 @@ If uncertainty does not allow a clear statement: uncertainty is too large to say
 *Description of task:* Both the raw data and the calculated product footprints shall be available to the general public in an easily accessible way (e.g. CSV). The interface should also allow to download the entire database. Users only see the download link.
 
 *Technical specifications:*
-  *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
-  * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.
 
 ***
 # User communities
