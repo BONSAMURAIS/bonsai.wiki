@@ -212,8 +212,6 @@ Template parser should keep comments and annotations to encourage experts to sup
 
 *Technical specifications:* Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
-*Questions/Discussions:* [Discussions](open_discussions) #8
-
 
 
 
