@@ -60,6 +60,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 *  *Time*: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
 *  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
 *  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
+* How to differentiate 0 from non-available data ("not available") in RDF format?
 
 ## Storage of calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 *  *Priority:* Low;
