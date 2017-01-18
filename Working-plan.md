@@ -8,8 +8,8 @@
 [*Task 6: Product System Algorithms*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-6-product-system-algorithms)  
 [*Task 7: Footprint query Interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-7-footprint-query-interface-data-access)  
 [*Task 8: Testing*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-8-testing)  
-[Access requirements beyond the beta version](https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#access-requirements-beyond-the-beta-version)  
-[Longer term](https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#longer-term-introduce-bonsai-core-data-and-product-footprint-data-into-wikipedia)  
+[Requirements beyond the beta version](https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#access-requirements-beyond-the-beta-version)  
+[Long-term](https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#longer-term-introduce-bonsai-core-data-and-product-footprint-data-into-wikipedia)  
 
 ## Requirements for beta version
 Start month 1  
@@ -37,14 +37,14 @@ The footprint query interface will allow users to obtain footprints from a free 
 #### Task 8 Testing  
 Software routines testing and bug fixing on the RDF database and the web interfaces will be carried out through demonstrative applications, while interacting with the open source developer community. This task will allow a progressive move from a preliminary testing version to a more stable basic version. The purpose of this task will be to establish a solid basis for further development of the customized add-ons and the features of the complete version.
 
-## Access requirements beyond the beta version
+## Requirements beyond the beta version
 
   * Auto-generated suggestions for improving a specific search may be proposed to the user, such as specifying units, or specifying geography and time.
   * Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by [Brandon Kuczenski](http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for) or [Google](https://developers.google.com/chart/interactive/docs/gallery/sankey) or [pymrio](https://github.com/konstantinstadler/pymrio) (use initially existing tools to the extent possible).
   * Important challenge is to visualise the meaning of negative flows in an intuitive way, e.g. by using name changes instead of sign changes in the user interface.
   * Allow users to extract data from the SUT, using graphical user interface with pre-defined queries. Users only to see the download link.
 
-## Longer term: Introduce BONSAI core data and product footprint data into wikipedia
+## Long term: Introduce BONSAI core data and product footprint data into wikipedia
 
 To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
 
