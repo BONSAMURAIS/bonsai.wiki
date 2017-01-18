@@ -181,7 +181,8 @@ Three options:
 
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
-*Questions/Discussions:* [Discussions](open_discussions) #6, #7
+*Questions/Discussions:*
+-> If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?
 
 ## Upload of process-based data
 To allow detailed modelling of very specific activities, the core database needs to be open for storing data at any level of disaggregation: 
