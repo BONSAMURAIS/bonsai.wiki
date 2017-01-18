@@ -88,7 +88,7 @@ http://dx.doi.org/10.1162%2F10881980052541981
 * The threshold and review requirements should be defined:
    * For large datasets the reviews should be performed by expert reviewers. 
    * Anonymous reviewing could be allowed if the impact of the dataset on the region total is below a certain threshold. 
-   * For validation at the data point/field level, review could be a simple yes/no decision based on a gaming approach. 
+   * For validation at the data point/field level, review could be a simple yes/no decision based on a gaming approach.   
 -> To incentivize editing, there could be a list of top contributors, with company data when they want to promote their products, Relate to publications; add DOI that refers to your contribution, Relate to ResearchGate, Github etc. where you can publish your contributions, GWAP (game with a purpose), making it something ordinary people would like to work on, see [Crowd science user contribution patterns and their implications](http://www.pnas.org/content/112/3/679.abstract)
 
 
