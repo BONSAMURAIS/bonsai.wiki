@@ -20,7 +20,7 @@ The following pages are dedicated to the fundamental tasks for the completion of
 *  [Data integration](Data Integration)
 *  [Working plan](Working Plan)
 
-Some of the Core Database Architecture tasks to Working Groups and the respective Work Packages. In this case, the task description is in the Work Package. The Working Groups are distributed over 3 action areas:
+Some of the Core Database Architecture tasks correspond to Working Groups and the respective Work Packages. In this case, the task description is in the Work Package. The Working Groups are distributed over 3 action areas:
 
 **Harvest data** work packages:  
 [Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#input-output-framework)  
