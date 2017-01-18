@@ -169,6 +169,11 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 
 # Data Provider Interface
 
+-> What sort of provenance checks need to be done on public edits?
+
+->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
+We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
+
 ## Upload of Input-Output data
 
 *Description of task:* Browser-based interface to upload and parse xls files with process information. Parsing SUT in RDF. Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [Data Storage](data_storage)
