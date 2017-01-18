@@ -25,7 +25,5 @@
 
 **[FAQ](FAQ)**
 
-**[Open Discussions](Open Discussions)**
-
 [Good editing practice](Good Editing Practice)
 
