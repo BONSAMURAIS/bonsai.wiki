@@ -31,6 +31,9 @@ User communities
 
 ![diagram of current algorithm in GAMS](https://cloud.githubusercontent.com/assets/25055429/21990490/46b2b762-dc0f-11e6-95ca-b376cf8e08e1.png)
 
+*Questions/Discussions:*
+-> If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?
+
 ***
 
 ### Uncertainty propagation
