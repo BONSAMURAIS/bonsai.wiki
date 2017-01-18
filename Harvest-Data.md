@@ -84,6 +84,9 @@ Make explicit the currently applied procedures to identify missing data and corr
 Gap-filling algorithms support the creation of complete matrix (do not have to be stored in RDF format): Products and activities breakdown can be done based on countries with detailed data; the format should then be store in RDF as global vectors applicable to all countries. 
 Algorithms could be made more sector or country-specific to improve the quality of the estimates.
 
+*Questions/Discussions:*
+-> If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?
+
 ***
 ## Disaggregation routines
 
@@ -180,9 +183,6 @@ Three options:
   - Discard additional information
 
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
-
-*Questions/Discussions:*
--> If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?
 
 ## Upload of process-based data
 To allow detailed modelling of very specific activities, the core database needs to be open for storing data at any level of disaggregation: 
