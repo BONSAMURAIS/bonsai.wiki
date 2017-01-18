@@ -33,6 +33,8 @@ User communities
 
 *Questions/Discussions:*
 -> If we want to base ourselves on supply-use data prior to any constructs, what procedures can we use for back-calculating supply-use data for countries where only direct requirement matrices are available?
+-> How to create more efficient algorithms?  Much of machine learning relies on gradient descent algorithms that run on GPUs, and there are many packages that allow for working with matrix data directly 
+[see Torch packages maths.md](https://github.com/torch/torch7/blob/master/doc/maths.md).  
 
 ***
 
