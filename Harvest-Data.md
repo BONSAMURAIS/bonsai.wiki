@@ -34,8 +34,6 @@ To show the full quality potential of BONSAI it may initially be necessary to ha
 For the beta-version an option could be to make a very simple back-calculation from WIOD - assuming no by-products exist.
 The mapping could be based on countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classifications for the different countries reflecting the detail of data collection in each country. 
 
-*Questions/Discussions:*
--> see [Discussions](open_discussions) point #4
 
 #### Long-term requirements
 
