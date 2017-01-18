@@ -25,15 +25,14 @@ While SUTs directly from national statistical agencies will be an important sour
 *  *Estimated man-hour:* 300
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin, Marie, Michele
 
-*Functional specifications:*
-Currently we are investigating the possibility to use [EXIOBASE Multi Regional SUTs](http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set) as a starting point of BONSAI. We are also clarifying copy right issues with [IEA](http://www.iea.org/statistics/) for energy data. Less ideal alternatives could be [WIOD SUTs](http://www.wiod.org/new_site/database/int_suts.htm), open also for commercial use. An alternative could also be to "re-create" EXIOBASE SUTs in cooperation with NTNU.
+*Functional specifications:* How to get data in the RDF store from different national SUTs?
+Currently we are investigating the possibility to use [EXIOBASE Multi Regional SUTs](http://www.exiobase.eu/index.php/data-download/exiobase2-year-2007-full-data-set) as a starting point of BONSAI. We are also clarifying copyright issues with [IEA](http://www.iea.org/statistics/) for energy data. Less ideal alternatives could be [WIOD SUTs](http://www.wiod.org/new_site/database/int_suts.htm), open also for commercial use. An alternative could also be to "re-create" EXIOBASE SUTs in cooperation with NTNU.
  
 To show the full quality potential of BONSAI it may initially be necessary to have access to a larger pool of data in the short term, which could mean to work in parallel with data that are provided with a more restrictive license, but which are still open for non-commercial use (e.g. EXIOBASE and/or [Eora Multi Regional Input Output table](http://www.worldmrio.com/), both free for universities or grant-funded research). Such more restricted data can be tagged with a reference to the license conditions, stored in same database as the open data, and filtered out for the specific calculations.
 
 *Technical specifications:*
-Conversion of SUT to IO table (csv file).
-The mapping could be based on countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classifications for the different countries reflecting the detail of data collection in each country. 
 For the beta-version an option could be to make a very simple back-calculation from WIOD - assuming no by-products exist.
+The mapping could be based on countries with more detailed data (look for a presentation on the topic in the last IO-conf). The EORA database is a good example, the SUTs use different product classifications for the different countries reflecting the detail of data collection in each country. 
 
 *Questions/Discussions:*
 -> see [Discussions](open_discussions) point #4
