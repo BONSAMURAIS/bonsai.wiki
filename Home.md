@@ -1,12 +1,13 @@
-> Go to the [BONSAI website](https://bonsai.uno/) if you want to read a simple description of BONSAI for fundraising and other presentation purposes.
+> BONSAI - Big Open Network for Sustainability Information
+See [BONSAI website](https://bonsai.uno/) for a description of the BONSAI vision, organization and strategy.
 
-This wiki only contains: 
+The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
 
-*  *BONSAI functional specifications*: how BONSAI will work entirely from the user’s perspective. It doesn’t deal with how the thing is implemented. It talks about features. It specifies screens, menus, dialogs, and so on. 
+*  *Functional specifications*: a description of the specific functions that a component must perform. The purposes is to achieve a team consensus on what the program is to achieve before moving to more time-consuming effort of writing source code.
 
-*  *BONSAI technical specifications*: how BONSAI will/could be implemented. It deals with data structures, relational database models, choice of programming languages and tools, algorithms, etc.
+*  *Technical specifications*: a description of the technical requirements to fulfill the function defined by the functional specification, e.g.: software to be used, inputs that can be provided to the software system and how the system responds to those inputs. The purpose is to facilitate the harmonization of different components and avoid errors due to lack of compatibility and interoperability issues.
 
-The wiki is used to:  
+The wiki is therefore used to:  
 *  communicate decisions and development issues to the BONSAI developer community;
 *  keep the community constantly aligned and updated;
 *  provide descriptions and links to relevant existing software code and data;
@@ -15,7 +16,7 @@ The wiki is used to:
 ***
 ## Contents
 
-The following pages are dedicated to the fundamental tasks for the completion of the Beta version.
+The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version used for testing purposes:
 *  [Data Storage](Data Storage)
 *  [Data integration](Data Integration)
 *  [Working plan](Working Plan)
