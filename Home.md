@@ -1,4 +1,4 @@
-**BONSAI - Big Open Network for Sustainability Information**
+**BONSAI - Big Open Network for Sustainability Assessment Information**
 
 See [BONSAI website](https://bonsai.uno/) for a description of the BONSAI vision, organization and strategy.
 
