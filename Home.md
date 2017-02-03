@@ -1,4 +1,5 @@
-> BONSAI - Big Open Network for Sustainability Information
+**BONSAI - Big Open Network for Sustainability Information**
+
 See [BONSAI website](https://bonsai.uno/) for a description of the BONSAI vision, organization and strategy.
 
 The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
