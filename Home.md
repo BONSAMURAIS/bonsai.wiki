@@ -1,18 +1,18 @@
 **BONSAI - Big Open Network for Sustainability Assessment Information**
 
-See [BONSAI website](https://bonsai.uno/) for a description of the BONSAI vision, organization and strategy.
+See [BONSAI website](https://bonsai.uno/) for a description of the BONSAI vision, organisation and strategy.
 
 The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
 
 *  *Functional specifications*: a description of the specific functions that a component must perform. The purposes is to achieve a team consensus on what the program is to achieve before moving to more time-consuming effort of writing source code.
 
-*  *Technical specifications*: a description of the technical requirements to fulfill the function defined by the functional specification, e.g.: software to be used, inputs that can be provided to the software system and how the system responds to those inputs. The purpose is to facilitate the harmonization of different components and avoid errors due to lack of compatibility and interoperability issues.
+*  *Technical specifications*: a description of the technical requirements to fulfil the function defined by the functional specification, e.g.: software to be used, inputs that can be provided to the software system and how the system responds to those inputs. The purpose is to facilitate the harmonisation of different components and avoid errors due to lack of compatibility and interoperability issues.
 
 The wiki is therefore used to:  
 *  communicate decisions and development issues to the BONSAI developer community;
 *  keep the community constantly aligned and updated;
 *  provide descriptions and links to relevant existing software code and data;
-*  outline the missing parts of the database system, action to be taken, define and organize tasks.
+*  outline the missing parts of the database system, and define and organise tasks and actions to be taken.
  
 ***
 ## Contents
