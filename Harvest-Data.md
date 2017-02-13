@@ -90,7 +90,7 @@ Algorithms could be made more sector or country-specific to improve the quality 
 ***
 ## Disaggregation routines
 
-*Description of task:* Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. Disaggregation would solve problem of misaligned classifications and/or half overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
+*Description of task:* Build disaggregation routines (Hybridization) for industries, commodities, regions (subtracting and filling blank). Example: Match an ILCD unit process dataset to the WIOD classification (as an illustration of the matching with a more detailed classification) and place it in the database as an additional dataset without subtracting it from the sector dataset that it falls under. Disaggregation would solve problem of misaligned classifications and/or partial overlapping classifications between different datasets. (Konstantin has a PIK reference for an algorithm)
 
 *Technical specifications:* 
 * Different options for software-assisted matching of data entries to the existing classifications exist for further investigation, both to classify data input and for querying the database using natural language free-text search.
