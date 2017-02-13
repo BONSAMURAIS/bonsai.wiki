@@ -48,8 +48,8 @@ The mapping could be based on countries with more detailed data (look for a pres
 *  *Estimated man-hour:* 100
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin
 
-*Task Description:*
-*  Documenting procedured for back-calculating supply-use data for countries where only direct requirement matrices are available
+*Functional specifications:*
+*  Documenting procedures for back-calculating supply-use data for countries where only direct requirement matrices are available
 *  Document and justify procedures for data processing to produce balanced hybrid tables (experiences from EXIOBASE). Make explicit the currently applied procedures to identify and correct missing data. 
 
 *Technical description:*
