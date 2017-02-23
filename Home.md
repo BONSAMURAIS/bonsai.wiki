@@ -1,6 +1,14 @@
-**BONSAI - Big Open Network for Sustainability Assessment Information**
+## BONSAI - Big Open Network for Sustainability Assessment Information**
 
-See [BONSAI website](https://bonsai.uno/) for a description of the BONSAI vision, organisation and strategy.
+
+The aim of BONSAI is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
+
+BONSAI is a not-for-profit association, with the aim that all data, software and algorithms to produce “product footprints” are maintained as open source. 
+
+See [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
+
+***
+## BONSAI wiki
 
 The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
 
