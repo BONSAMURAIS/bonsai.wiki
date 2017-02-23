@@ -26,7 +26,7 @@ The wiki is therefore used to:
 *  outline the missing parts of the database system, and define and organise tasks and actions to be taken.
  
 ***
-## Contents on the wiki
+## Contents of the wiki
 
 The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version used for testing purposes:
 *  [Data Storage](Data Storage)
