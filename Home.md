@@ -11,7 +11,7 @@ BONSAI is a not-for-profit association, with the aim that all data, software and
 See [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
 
 ***
-## BONSAI wiki
+## The BONSAI wiki
 
 The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
 
@@ -26,7 +26,7 @@ The wiki is therefore used to:
 *  outline the missing parts of the database system, and define and organise tasks and actions to be taken.
  
 ***
-## Contents
+## Contents on the wiki
 
 The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version used for testing purposes:
 *  [Data Storage](Data Storage)
