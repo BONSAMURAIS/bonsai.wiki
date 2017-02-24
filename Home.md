@@ -9,8 +9,6 @@ BONSAI is a not-for-profit association, with the aim that all data, software and
 [[https://cloud.githubusercontent.com/assets/25056893/23299707/dd1966f6-fa82-11e6-9611-48e9af083140.png]]
 *Simplified structure of the BONSAI database. See [Glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) for definitions*
 
-[[https://cloud.githubusercontent.com/assets/25056893/23263772/8bdea470-f9df-11e6-8163-5ba30f55dab8.png]]
-
 Visit [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
 
 ***
