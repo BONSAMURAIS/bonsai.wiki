@@ -22,7 +22,7 @@ Sister initiatives (and state of cooperation):
 *  [Research data Alliance](https://rd-alliance.org/) (some BONSAmurais are attending Plenary meetings; plan to apply for a Bird of Feather)
 *  [Open Knowledge Foundation (OKFN) working group on economics](http://openeconomics.net/about/) (some BONSAmurais are members)
 *  Report on the ICT for sustainability 2015 (ICT4S) (see interesting talk by Townsend on a [digital taxonomy for sustainability](http://digitaltaxonomy.com/))
-*  Report on the EnviroInfo2015 conference
+*  EnviroInfo conferences ([latest: 2017] (https://www.list.lu/en/conference/enviroinfo-2017/)
 *  Computable General Equilibrium modellers (contact remains to be established)
 *  Integrated Assessment Models modellers: MARKAL, IMAGE... (contact remains to be established)
 
