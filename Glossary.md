@@ -49,7 +49,7 @@ A matrix of [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of
 #### Stock:  
 The accumulated input minus the accumulated output of a stock accumulation [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). 
 #### System model:  
-A conceptual model describing a procedure for linking [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) through their [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) to form [product systems](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model), or more generally for transforming a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table) to a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). Synonyms used in input-output economics: Technology model/assumption/construct.  
+A conceptual model describing a procedure for linking [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) through their [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) to form [product systems](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model), or more generally for transforming a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) to a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). Synonyms used in input-output economics: Technology model/assumption/construct.  
 
 References to existing ontologies:
 *  Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015): "[Toward a Practical Ontology for Socioeconomic Metabolism](http://onlinelibrary.wiley.com/doi/10.1111/jiec.12386/abstract)",  Journal of Industrial Ecology.
