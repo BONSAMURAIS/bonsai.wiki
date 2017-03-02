@@ -1,29 +1,30 @@
 This wiki is the result of the collective intelligence of a community of developers:  
 *  Andreas Ciroth, from GreenDelta/OpenLCA
-*  Ben Zhu from TU Delft
-*  Bo Weidema from Aalborg University
-*  Chris Davis from University of Groningen
-*  Chris Mutel from PSI/Brightway
+*  Ben Zhu, from TU Delft
+*  Bo Weidema, from Aalborg University
+*  Chris Davis, from University of Groningen
+*  Chris Mutel, from PSI/Brightway
 *  João Rodrigues, Leiden University
-*  Konstantin Stadler from NTNU
+*  Konstantin Stadler, from NTNU
 *  Manuel Klarmann, from Eaternity
-*  Marie de Saxcé from 2.-0 LCA consultants
+*  Marie de Saxcé, from 2.-0 LCA consultants
+*  Michele De Rosa, from 2.-0 LCA consultants
 *  Pascal Lesage, from école Polytechnique de Montréal
-*  Radek Lonka from Norwegian University of Science and Technology, Trondheim
-*  Richard Wood from NTNU
-*  Stefano Merciai from 2.-0 LCA consultants
-*  Stefan Pauliuk from Albert-Ludwigs-Universität Freiburg
+*  Radek Lonka, from Norwegian University of Science and Technology, Trondheim
+*  Richard Wood, from NTNU
+*  Stefano Merciai, from 2.-0 LCA consultants
+*  Stefan Pauliuk, from Albert-Ludwigs-Universität Freiburg
 *  Tomas Navarrete, Luxembourg Institute of Science & Technology
 *  Tom Gloria, from Industrial Ecology
 
-Coordination with sister initiatives:  
-*  Join one of the [Open Supply Chain data](http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform) working groups
-*  Join the [Research data Alliance](https://rd-alliance.org/) next year with a Bird of Feather meeting
-*  Join the [Open Knowledge Foundation (OKFN) working group on economics](http://openeconomics.net/about/)
+Sister initiatives (and state of cooperation):  
+*  [Open Supply Chain data](http://www.sedexglobal.com/world-bank-institute-partners-with-sedex-global-to-develop-open-supply-chain-platform) (plans to join one of the working groups)
+*  [Research data Alliance](https://rd-alliance.org/) (some BONSAmurais are attending Plenary meetings; plan to apply for a Bird of Feather)
+*  [Open Knowledge Foundation (OKFN) working group on economics](http://openeconomics.net/about/) (some BONSAmurais are members)
 *  Report on the ICT for sustainability 2015 (ICT4S) (see interesting talk by Townsend on a [digital taxonomy for sustainability](http://digitaltaxonomy.com/))
 *  Report on the EnviroInfo2015 conference
-*  Contact Computable General Equilibrium modellers
-*  Contact Integrated Assessment Models modellers: MARKAL, IMAGE...
+*  Computable General Equilibrium modellers (contact remains to be established)
+*  Integrated Assessment Models modellers: MARKAL, IMAGE... (contact remains to be established)
 
 ***
 
