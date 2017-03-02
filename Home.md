@@ -29,7 +29,7 @@ The wiki is therefore used to:
 ***
 ## Contents of the wiki
 
-The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version used for testing purposes:
+The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version to be used for testing purposes:
 *  [Data Storage](Data Storage)
 *  [Data integration](Data Integration)
 *  [Working plan](Working Plan)
