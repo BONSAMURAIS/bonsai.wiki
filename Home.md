@@ -25,7 +25,9 @@ The wiki is therefore used to:
 *  keep the community constantly aligned and updated;
 *  provide descriptions and links to relevant existing software code and data;
 *  outline the missing parts of the database system, and define and organise tasks and actions to be taken.
- 
+
+Tasks are given a priority Level according to the following scale: Required for Beta Version = High; Required for widespread public use = Intermediate; General nice-to-have = Low.
+
 ***
 ## Contents of the wiki
 
