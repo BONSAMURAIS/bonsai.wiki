@@ -9,7 +9,7 @@ The core database can be described as a triplestore, containing data (amounts, u
 #### Datapoint: 
 Quantification of a specific property of a specific object, activity or flow; geographically and temporally specified. Has amount, unit and uncertainty.  
 #### Direct Requirements Table: 
-A matrix of flows of objects between activities, with activities as columns and products as rows. Traditionally, the objects are limited to products, but in BONSAI the objects may also be environmental, i.e. without economic value. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The transformation from Supply Use Table to Direct Requirements Table is described by a system model.  
+A matrix of flows of objects between activities, with activities as columns and products as rows. Traditionally, the objects are limited to products, but in BONSAI the objects may also be environmental, i.e. without economic value. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy and the environment, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The transformation from Supply Use Table to Direct Requirements Table is described by a system model.  
 #### Exchange:  
 See "Flow"  
 #### Externalities (environmental):   
