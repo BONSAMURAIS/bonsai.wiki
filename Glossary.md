@@ -1,7 +1,7 @@
 *Please insert new items in alphabetic order. Thank you.*
 
 #### Activity:  
-Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance.  
+Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance. Synonym used outside of BONSAI context: Process.
 #### Core data:  
 Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) in the core database.  
 #### Core database:
@@ -9,27 +9,27 @@ The core database can be described as a triplestore, containing data (amounts, u
 #### Datapoint: 
 Quantification of a specific property of a specific [object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow); geographically and temporally specified. Has amount, unit and uncertainty.  
 #### Direct Requirements Table: 
-A matrix of [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow), with activities as columns and objects as rows. Traditionally, the objects are limited to products, but in BONSAI the objects may also be environmental, i.e. without economic value. The matrix is a linked version of the [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply), representing a linear, homogeneous steady-state model of the economy and the environment, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The transformation from Supply Use Table to Direct Requirements Table is described by a system model.  
+A matrix of [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow), with activities as columns and objects as rows. Traditionally, the objects are limited to [products](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product), but in BONSAI the objects may also be environmental, i.e. without economic value. The matrix is a linked version of the [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut), representing a linear, homogeneous steady-state model of the economy and the environment, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The transformation from Supply Use Table to Direct Requirements Table is described by a [system model](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model).  
 #### Exchange:  
-See "Flow"  
+See "Flow"
 #### Externalities (environmental):   
 Monetarised damages caused by a human activity and not included in the product price.  
 #### Fixed property:  
-A flow-property that is stable across all identifying dimensions, and which therefore need only to be stored once for the object or activity it belongs to, separately from the individual datapoints.  
+A [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) that is stable across all identifying dimensions, and which therefore need only to be stored once for the [object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object) or [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) it belongs to, separately from the individual [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint).  
 #### Flow:  
-Causal, directional relationship between two activities.  Flow and exchange are synonyms. The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs.  
+Causal, directional relationship between two [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity).  Flow and exchange are synonyms. The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs.  
 #### Flow-properties:  
 Properties of flows. This includes balanceable properties, properties for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). Other flow-properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while others may vary and therefore need to be recorded with the specific datapoint.  
 #### Impact:  
-Causal, directional relationship between an activity and an environmental issue of concern.  
+Causal, directional relationship between an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and an environmental issue of concern.  
 #### Leontief Inverse:  
-A matrix of activities and scaling factors, representing the amount of each activity in a Direct Requirements Table that is required to produce each of the products in this table. The Leontief inverse is calculated from the Direct Requirements Table by matrix inversion.  
+A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object), representing the amount of units of each activity in a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) that is required in order to produce one unit of each of the objects in this table. The Leontief inverse is calculated from the Direct Requirements Table by matrix inversion.  
 #### Location:  
 Point, line or face.  
 #### Macro-economic scenario:  
-Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the [ecoinvent terminology](http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf), it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, forecasting needs to be stored with the additional scenario name or tag that corresponds to it.  
+Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the [ecoinvent terminology](http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf), it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this dataset represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, but forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
 #### Metadata:  
-Any attribute/description of a flow or activity that is not necessary to define a datapoint (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint. Complement to the core data.  
+Any attribute/description of a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) that is _not_ necessary to define a [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint. Complement to the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data).  
 #### Object:  
 Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock).  
 #### Priority:  
