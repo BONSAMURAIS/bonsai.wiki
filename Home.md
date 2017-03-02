@@ -32,7 +32,7 @@ The wiki is therefore used to:
 The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version to be used for testing purposes:
 *  [Data Storage](Data Storage)
 *  [Data integration](Data Integration)
-*  [Working plan](Working Plan)
+*  [Work plan](Work Plan)
 
 Some of the Core Database Architecture tasks correspond to Working Groups and the respective Work Packages. In this case, the task description is in the Work Package. The Working Groups are distributed over 3 action areas:
 
