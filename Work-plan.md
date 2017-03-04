@@ -16,7 +16,7 @@ Start month 1
 End month 6  
 Person/months 16  
 
-*Objectives*: Ensure that the BONSAI core database architecture is functional, and that a BONSAI beta version is available that implements all primary features. The beta version provides a basis for the commercialization of the BONSAI add-ons and stimulates further open source contributions by the developer community.  
+*Objectives*: Ensure that the BONSAI core database architecture is functional, and that a BONSAI beta version is available that implements all primary features. The beta version provides a basis for stimulating further open source contributions by the developer community and for obtaining funding for further development.  
 
 *Description of work*:  
 #### Task 1 Setting the core database Architecture   
