@@ -1,15 +1,15 @@
 ### Contents
-[Requirements for beta version] (https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#requirements-for-beta-version)  
-[*Task 1: Setting the core database Architecture*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-1-setting-the-core-database-architecture)  
-[*Task 2: Fill the RDF store*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-2-fill-the-rdf-store-input-output-framework)  
-[*Task 3: Allow for data upload*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-3-allow-for-data-upload-data-provider-interface)  
-[*Task 4: Add a query interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-4-add-a-query-interface-data-access)  
-[*Task 5: Global impact assessment*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-5-global-impact-assessment)  
-[*Task 6: Product System Algorithms*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-6-product-system-algorithms)  
-[*Task 7: Footprint query Interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-7-footprint-query-interface-data-access)  
-[*Task 8: Testing*](https://github.com/BONSAMURAIS/bonsai/wiki/Working%20Plan#task-8-testing)  
-[Requirements beyond the beta version](https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#access-requirements-beyond-the-beta-version)  
-[Long-term](https://github.com/BONSAMURAIS/bonsai/wiki/Working-plan#longer-term-introduce-bonsai-core-data-and-product-footprint-data-into-wikipedia)  
+[Requirements for beta version] (https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#requirements-for-beta-version)  
+[*Task 1: Setting the core database Architecture*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-1-setting-the-core-database-architecture)  
+[*Task 2: Fill the RDF store*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-2-fill-the-rdf-store-input-output-framework)  
+[*Task 3: Allow for data upload*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-3-allow-for-data-upload-data-provider-interface)  
+[*Task 4: Add a query interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-4-add-a-query-interface-data-access)  
+[*Task 5: Global impact assessment*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-5-global-impact-assessment)  
+[*Task 6: Product System Algorithms*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-6-product-system-algorithms)  
+[*Task 7: Footprint query Interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-7-footprint-query-interface-data-access)  
+[*Task 8: Testing*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-8-testing)  
+[Requirements beyond the beta version](https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#access-requirements-beyond-the-beta-version)  
+[Long-term](https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#longer-term-introduce-bonsai-core-data-and-product-footprint-data-into-wikipedia)  
 
 ## Requirements for beta version
 Start month 1  
