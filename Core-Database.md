@@ -1,9 +1,7 @@
 Content  
 [Core database description]  
 [Data input, quality management and editing]  
-[*Corresponding Task 2: Fill the RDF store*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-2-fill-the-rdf-store-input-output-framework)   
 [Data output, product footprints]  
-[*Corresponding Task 3: Fill the RDF store*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-2-fill-the-rdf-store-input-output-framework)  
 
 *Objectives*: Ensure that the BONSAI core database architecture is functional, and that a BONSAI beta version is available that implements all primary features. The beta version provides a basis for stimulating further open source contributions by the developer community and for obtaining funding for further development.  
 
@@ -28,9 +26,6 @@ The requirements on data will be kept as low as possible to stimulate data suppl
 Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
 
 Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
-
-#### Task 2 Fill the RDF store (Input Output Framework)  
-The RDF store should be filled with default Supply-Use Tables (SUT) and default metadata for testing. The raw data (Supply and Use Tables), currently available in CSV tables, will be converted to RDF. 
 
 ### Calculation of [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 
