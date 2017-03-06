@@ -48,7 +48,6 @@ Interface for batch editing of RDF store, using difference files? Needs user cas
   * Expanding parsing to cover other file types than Excel
   * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
 
-#### Testing  
-Software routines testing and bug fixing on the RDF database and the web interfaces will be carried out through demonstrative applications, while interacting with the open source developer community. This task will allow a progressive move from a preliminary testing version to a more stable basic version. The purpose of this task will be to establish a solid basis for further development of the customized add-ons and the features of the complete version.
+
 
 
