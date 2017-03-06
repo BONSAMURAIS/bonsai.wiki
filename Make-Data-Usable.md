@@ -140,17 +140,6 @@ The footprint query interface will allow users to obtain footprints from a free 
 
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically.
 
-[*Task 3: Allow for data upload*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-3-allow-for-data-upload-data-provider-interface)  
- 
-[*Task 5: Global impact assessment*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-5-global-impact-assessment)  
-
-  
-
-
-#### Task 5 Global impact assessment  
-At least one impact assessment method will be imported into the triple store.  The impact assessment method describes the impact pathways in the form of mathematical relations between contributors (identified by the inventory data) and final impacts caused.   
-#### Task 6 Product System Algorithms  
-
 ## Requirements beyond the beta version
 
   * Auto-generated suggestions for improving a specific search may be proposed to the user, such as specifying units, or specifying geography and time.
