@@ -1,9 +1,10 @@
+This page describes the Core database, data input and data output.
+
 Content  
 [Core database description]  
 [Data input, quality management and editing]  
 [Data output, product footprints]  
 
-*Objectives*: Ensure that the BONSAI core database architecture is functional, and that a BONSAI beta version is available that implements all primary features. The beta version provides a basis for stimulating further open source contributions by the developer community and for obtaining funding for further development.  
 
 ### Core database
 
@@ -17,6 +18,8 @@ Furthermore, metadata can be assigned to each identifier and each datapoint (e.g
 
 Each temporal (annual) instance of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) (flow-properties, objects and activities) of BONSAI can be understood as a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) (SUT): a matrix of flows of objects into and out of activities. Traditionally, the objects in a SUT are limited to products and the [flow property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) limited to monetary value, but in BONSAI the objects may also be environmental, i.e. without economic value, and the flow-properties may be physical (dry mass, wet mass, water mass, elemental mass, or person-time). A SUT represents data for individual activities before any linking or other data manipulation. This represents the raw starting point for product system algorithms that link the individual activity data into product systems, as represented by a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). 
 
+The setting of the core database task is described in the following page.
+
 ### Data input, quality management and editing
 
 The database will be open for additions and annual updates of national [Supply Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table), trade data, as well as individual flow/activity data.
@@ -26,6 +29,8 @@ The requirements on data will be kept as low as possible to stimulate data suppl
 Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
 
 Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
+
+The Task corresponding to filling the core database is described in the following page.
 
 ### Calculation of [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 
