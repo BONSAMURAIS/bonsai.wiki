@@ -18,7 +18,7 @@ Furthermore, metadata can be assigned to each identifier and each datapoint (e.g
 
 Each temporal (annual) instance of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) (flow-properties, objects and activities) of BONSAI can be understood as a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) (SUT): a matrix of flows of objects into and out of activities. Traditionally, the objects in a SUT are limited to products and the [flow property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) limited to monetary value, but in BONSAI the objects may also be environmental, i.e. without economic value, and the flow-properties may be physical (dry mass, wet mass, water mass, elemental mass, or person-time). A SUT represents data for individual activities before any linking or other data manipulation. This represents the raw starting point for product system algorithms that link the individual activity data into product systems, as represented by a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). 
 
-The setting of the core database task is described in [Data Storage](https://github.com/BONSAMURAIS/bonsai)./wiki/Data%20Storage).
+The task of setting of the core database is described on the Wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
 
 ### Data input, quality management and editing
 
@@ -30,7 +30,7 @@ Conflicting data sources will be allowed to co-exist, allowing algorithms for qu
 
 Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
-The Task corresponding to filling the core database is described in the following page.
+The Task corresponding to filling the core database is described on the Wiki page [Data Integration] (https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration).
 
 ### Calculation of [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 
