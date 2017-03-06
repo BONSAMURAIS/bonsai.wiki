@@ -169,8 +169,9 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 
 # Data Provider Interface
 
--> What sort of provenance checks need to be done on public edits?
+This working Group should allow for data upload. A data format template will be specified to allow users to add data into the RDF store. To further integrate the new data in the existing RDF store, the template will have to specify the 6 dimensions (Amount, Unit, Uncertainty, Time, Location, Macro-economic scenario) corresponding to each datapoint. This way, for example, if the data provided is region-specific when the database only contains country-specific data, then the parser should be able to “relocate” the dataset within the RDF store using the pre-established correspondence tables.   
 
+-> What sort of provenance checks need to be done on public edits?
 ->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
 We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
