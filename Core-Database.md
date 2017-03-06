@@ -1,10 +1,11 @@
 Content  
 [Core database description]  
-[*Corresponding Task 1: Setting the core database Architecture*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-1-setting-the-core-database-architecture)  
 [Data input, quality management and editing]  
 [*Corresponding Task 2: Fill the RDF store*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-2-fill-the-rdf-store-input-output-framework)   
 [Data output, product footprints]  
 [*Corresponding Task 3: Fill the RDF store*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-2-fill-the-rdf-store-input-output-framework)  
+
+*Objectives*: Ensure that the BONSAI core database architecture is functional, and that a BONSAI beta version is available that implements all primary features. The beta version provides a basis for stimulating further open source contributions by the developer community and for obtaining funding for further development.  
 
 ### Core database
 
@@ -16,14 +17,7 @@ Summarising, the necessary identifiers for each [datapoint](https://github.com/B
 
 Furthermore, metadata can be assigned to each identifier and each datapoint (e.g. author and provenance, and text descriptions, or standardised metadata as defined e.g. in the [ecospold](http://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html) format).
 
-Each temporal (annual) instance of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) (flow-properties, objects and activities) of BONSAI can be understood as a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) (SUT): a matrix of flows of objects into and out of activities. Traditionally, the objects in a SUT are limited to products and the [flow property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) limited to monetary value, but in BONSAI the objects may also be environmental, i.e. without economic value, and the flow-properties may be physical (dry mass, wet mass, water mass, elemental mass, or person-time). A SUT represents data for individual activities before any linking or other data manipulation. This represents the raw starting point for product system algorithms that link the individual activity data into product systems, as represented by a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table).
-
-*Objectives*: Ensure that the BONSAI core database architecture is functional, and that a BONSAI beta version is available that implements all primary features. The beta version provides a basis for stimulating further open source contributions by the developer community and for obtaining funding for further development.  
-
-*Description of work*:  
-#### Task 1 Setting the core database Architecture   
-The core database is a Resource Description Framework (RDF) triplestore, containing datapoints (amount, unit and uncertainty) on the flow of objects between activities. Objects, activities and flows can have properties. This implies that each datapoint is defined in terms of its flow-properties, its object and its activity. Furthermore, the data on each flow can depend on the time and location, and for flows occurring in the future, also on the macro-economic scenario (to distinguish between data belonging to different future scenarios). RDF is the data modeling language for the Semantic web (e.g Wikipedia). The argument for using RDF is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, a computer can interpret the format, which is not the case with raw data (plain text). Correspondence tables will be developed allowing the integration of different data sources (e.g. supply-use tables) with different native classifications of objects, activities and properties. In other words, the correspondence tables will define the disaggregation rules for industries, commodities and regions (e.g. industries contained within the textile industry: spinning, weaving, knitting industries etc.).
-To set up the database, we might use the Comprehensive Knowledge Archive Network (CKAN). It is an open-source data management system that provides a streamlined way to make open data discoverable and presentable. Each dataset is given its own page with a collection of metadata on a cKan portal. (The CKAN Application Programing Interface uses the RDF data modeling language).   
+Each temporal (annual) instance of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) (flow-properties, objects and activities) of BONSAI can be understood as a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) (SUT): a matrix of flows of objects into and out of activities. Traditionally, the objects in a SUT are limited to products and the [flow property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) limited to monetary value, but in BONSAI the objects may also be environmental, i.e. without economic value, and the flow-properties may be physical (dry mass, wet mass, water mass, elemental mass, or person-time). A SUT represents data for individual activities before any linking or other data manipulation. This represents the raw starting point for product system algorithms that link the individual activity data into product systems, as represented by a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). 
 
 ### Data input, quality management and editing
 
