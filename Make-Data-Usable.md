@@ -12,6 +12,7 @@ Data access
 User communities  
 
 # Product System Algorithms
+The Product System algorithms – calculation rules – will be used to calculate product “footprints” from the original unlinked unit process data. The algorithms will be documented and made available as open-source. The first step of this procedure consists in using Linking algorithms to transform the raw data (e.g. Supply Use Table) into a Direct Requirements Matrix (DRM) including the impact assessment vector; the second step consists in calculating the Leontief inverse of the Direct Requirement Matrix to obtain the Product footprints. The Product System Algorithms guarantee mass-balanced systems and provide comparable “footprints”. 
 
 ## All dataset interaction algorithms
 *Priority:* Intermediate;  
@@ -120,7 +121,10 @@ Demonstrate SPARQL queries on RDF store:
 
 ***
 
-## Product footprint query  
+## Product footprint query
+
+The footprint query interface will allow users to obtain footprints from a free text search. To allow for more speedy access, the pre-calculated footprints will be stored in a separate database (could be a relational database). The user should be able to ask a simple free text question like "What is best: A match or a lighter?" The interface then will use fuzzy text matching to find the most likely corresponding pre-calculated footprints for a match and a lighter, using default (functional) units. This implies that semi-automatic matching routines will be developed to assist users in match missing queried object with the closer proxy available in the database. The result page will provide a visualization of the product externalities as a percentage of the product’s price. The footprints query system will also be made available through a mobile phone application. 
+
 *Priority:* High  
 *Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
 *Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann  
@@ -134,16 +138,41 @@ Demonstrate SPARQL queries on RDF store:
 
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically.
 
+[*Task 3: Allow for data upload*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-3-allow-for-data-upload-data-provider-interface)  
+[*Task 4: Add a query interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-4-add-a-query-interface-data-access)  
+[*Task 5: Global impact assessment*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-5-global-impact-assessment)  
+[*Task 6: Product System Algorithms*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-6-product-system-algorithms)  
+[*Task 7: Footprint query Interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-7-footprint-query-interface-data-access)  
+[*Task 8: Testing*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-8-testing)  
+[Requirements beyond the beta version](https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#access-requirements-beyond-the-beta-version)  
+[Long-term](https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#longer-term-introduce-bonsai-core-data-and-product-footprint-data-into-wikipedia)  
+  
+#### Task 3 Allow for data upload (Data Provider Interface)  
+A data format template will be specified to allow users to add data into the RDF store. To further integrate the new data in the existing RDF store, the template will have to specify the 6 dimensions (Amount, Unit, Uncertainty, Time, Location, Macro-economic scenario) corresponding to each datapoint. This way, for example, if the data provided is region-specific when the database only contains country-specific data, then the parser should be able to “relocate” the dataset within the RDF store using the pre-established correspondence tables.   
+#### Task 4 Add a query interface (Data Access)  
+The query parser on the triplestore will allow users to query the database to extract the data that will be used for the Direct Requirement Matrix. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The SPARQL Protocol and RDF Query Language will be used as the query language of the Semantic Web.  
+#### Task 5 Global impact assessment  
+At least one impact assessment method will be imported into the triple store.  The impact assessment method describes the impact pathways in the form of mathematical relations between contributors (identified by the inventory data) and final impacts caused.   
+#### Task 6 Product System Algorithms  
+
+## Requirements beyond the beta version
+
+  * Auto-generated suggestions for improving a specific search may be proposed to the user, such as specifying units, or specifying geography and time.
+  * Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by [Brandon Kuczenski](http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for) or [Google](https://developers.google.com/chart/interactive/docs/gallery/sankey) or [pymrio](https://github.com/konstantinstadler/pymrio) (use initially existing tools to the extent possible).
+  * Important challenge is to visualise the meaning of negative flows in an intuitive way, e.g. by using name changes instead of sign changes in the user interface.
+  * Allow users to extract data from the SUT, using graphical user interface with pre-defined queries. Users only to see the download link.
+
 #### Long-term requirements: 
   * For product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: uncertainty is too large to say which one has the lowest smallest footprint, the graph should show an indication of the largest contributor to the uncertainty.
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.   
   *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
-
+  *  Introduce BONSAI core data and product footprint data into wikipedia
 
 *Technical specifications:* Graphics:
   * visualizing the two products side by side.
   * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
   * visualizing one product in comparison with the best performing 20% of all products of the same category
+  * To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
 
 ***
 
