@@ -9,8 +9,6 @@
 
 **[ Core Database Architecture](Core Database)**
 
-*  [Work plan](Work Plan)
-
 *  [Data storage](Data Storage)
 
 *  [Data integration](Data Integration)
