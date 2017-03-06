@@ -98,6 +98,8 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 ***
 # Data access
 
+The query parser on the triplestore will allow users to query the database to extract the data that will be used for the Direct Requirement Matrix. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The SPARQL Protocol and RDF Query Language will be used as the query language of the Semantic Web.  
+
 ## Query parsel on triplestore
 *Priority:* High;  
 *Estimated man-hour:* 150  
@@ -139,18 +141,12 @@ The footprint query interface will allow users to obtain footprints from a free 
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically.
 
 [*Task 3: Allow for data upload*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-3-allow-for-data-upload-data-provider-interface)  
-[*Task 4: Add a query interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-4-add-a-query-interface-data-access)  
+ 
 [*Task 5: Global impact assessment*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-5-global-impact-assessment)  
-[*Task 6: Product System Algorithms*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-6-product-system-algorithms)  
-[*Task 7: Footprint query Interface*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-7-footprint-query-interface-data-access)  
-[*Task 8: Testing*](https://github.com/BONSAMURAIS/bonsai/wiki/Work%20Plan#task-8-testing)  
-[Requirements beyond the beta version](https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#access-requirements-beyond-the-beta-version)  
-[Long-term](https://github.com/BONSAMURAIS/bonsai/wiki/Work-plan#longer-term-introduce-bonsai-core-data-and-product-footprint-data-into-wikipedia)  
+
   
-#### Task 3 Allow for data upload (Data Provider Interface)  
-A data format template will be specified to allow users to add data into the RDF store. To further integrate the new data in the existing RDF store, the template will have to specify the 6 dimensions (Amount, Unit, Uncertainty, Time, Location, Macro-economic scenario) corresponding to each datapoint. This way, for example, if the data provided is region-specific when the database only contains country-specific data, then the parser should be able to “relocate” the dataset within the RDF store using the pre-established correspondence tables.   
-#### Task 4 Add a query interface (Data Access)  
-The query parser on the triplestore will allow users to query the database to extract the data that will be used for the Direct Requirement Matrix. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The SPARQL Protocol and RDF Query Language will be used as the query language of the Semantic Web.  
+
+
 #### Task 5 Global impact assessment  
 At least one impact assessment method will be imported into the triple store.  The impact assessment method describes the impact pathways in the form of mathematical relations between contributors (identified by the inventory data) and final impacts caused.   
 #### Task 6 Product System Algorithms  
