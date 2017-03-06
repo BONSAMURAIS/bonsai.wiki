@@ -7,12 +7,14 @@
 
 # Global Impact Assessment (IA)
 
+The impact assessment method describes the impact pathways in the form of mathematical relations between contributors (identified by the inventory data) and final impacts caused.   
+
 ## Import of IA models
 *  *Priority:* High;
 *  *Estimated man-hour:* 50
 *  *Volunteer(s)/Candidate(s):* Ivan Muñoz, (2.-0 team)
 
-*Functional specifications:* Convert an impact model (e.g. STEPWISE) into a programming language that allow to use the model on the database. We could already now convert impact assessment factors to activity datasets, for inclusion in the Database matrix: if the STEPWISE formulas are available the factors could be calculated as extensions.
+*Functional specifications:* Convert an impact model (e.g. STEPWISE) into a programming language that allow to use the model on the database. We could already now convert impact assessment factors to activity datasets, for inclusion in the Database matrix: if the STEPWISE formulas are available the factors could be calculated as extensions. At least one impact assessment method will be imported into the triple store.  
 
 * Technical specifications:* Make STEPWISE formulas available to allow conversion in programming language.
 
