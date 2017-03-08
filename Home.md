@@ -6,7 +6,7 @@ The aim of BONSAI is to make reliable, unbiased sustainability information on pr
 
 BONSAI is a not-for-profit association, with the aim that all data, software and algorithms to produce “product footprints” are maintained as open source. 
 
-[[https://cloud.githubusercontent.com/assets/25056893/23708824/9ba222e6-0417-11e7-95a7-9897714fece4.png]]
+[[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
 *Simplified structure of the BONSAI database. See [Glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) for definitions*
 
 Visit [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
