@@ -34,7 +34,6 @@ Tasks are given a priority Level according to the following scale: Required for 
 The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version to be used for testing purposes:
 *  [Data Storage](Data Storage)
 *  [Data integration](Data Integration)
-*  [Work plan](Work Plan)
 
 Some of the Core Database Architecture tasks correspond to Working Groups and the respective Work Packages. In this case, the task description is in the Work Package. The Working Groups are distributed over 3 action areas:
 
