@@ -22,3 +22,4 @@
 
 **[FAQ](FAQ)**
 
+[Good Editing Practice](Good-Editing-Practice)
