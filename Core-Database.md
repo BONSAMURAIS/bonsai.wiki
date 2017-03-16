@@ -1,8 +1,8 @@
 This page describes the Core database, data input and data output.
 
 Content  
-[Core database] (https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
-[Data input, quality management and editing] (https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input-quality-management-and-editing)  
+[Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
+[Data input, quality management and editing](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input-quality-management-and-editing)  
 [Data output, product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#calculation-of-product-footprints)  
 
 
