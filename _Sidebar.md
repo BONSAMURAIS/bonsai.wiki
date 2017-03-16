@@ -5,7 +5,7 @@
 
 **[Glossary](Glossary)**
 
-**[Core Database Architecture](Core Database)**
+**[Core Database Architecture](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database)**
 
 *  [Data storage](Data Storage)
 
