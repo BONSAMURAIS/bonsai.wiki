@@ -1,19 +1,17 @@
 
 **[Home](Home)**
 
-[Developer community](Developer Community)
-
 [License and license issues](Licenses)
 
 **[Glossary](Glossary)**
 
-**[ Core Database Architecture](Core Database)**
+**[Core Database Architecture](Core Database)**
 
 *  [Data storage](Data Storage)
 
 *  [Data integration](Data Integration)
 
-**[Work Packages](Work Packages)**
+**[Work Packages](Working Packages)**
 
 *  [Harvest Data](Harvest Data)
 
@@ -22,6 +20,4 @@
 *  [Make Data Usable](Make Data Usable)
 
 **[FAQ](FAQ)**
-
-[Good editing practice](Good Editing Practice)
 
