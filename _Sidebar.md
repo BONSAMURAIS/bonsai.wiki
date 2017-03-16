@@ -8,7 +8,7 @@
 
 **[Core Database Architecture](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database)**
 
-*  [Data storage](Data Storage)
+*  [Data storage](Data-Storage)
 
 *  [Data integration](Data Integration)
 
