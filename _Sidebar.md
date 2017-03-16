@@ -1,6 +1,7 @@
 
 **[Home](Home)**
 
+[Developer community](https://github.com/BONSAMURAIS/bonsai/wiki/Developer-Community)  
 [License and license issues](Licenses)
 
 **[Glossary](Glossary)**
