@@ -1,5 +1,5 @@
 ### Contents
-[Establish core data structure] (https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
+[Establish core data structure](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
 [Core data and metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#core-data-and-metadata)  
 [Storage of calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#storage-of-calculated-product-footprints)  
 [Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#clarification-of-minimum-security-issues)  
@@ -98,7 +98,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 
 *Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
 
-*Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [https://github.com/BONSAMURAIS](https://github.com/BONSAMURAIS)
+*Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [BONSAMURAIS](https://github.com/BONSAMURAIS)
 
 
 
