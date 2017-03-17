@@ -44,11 +44,11 @@ All applied algorithms are stored under open source license.
 
 The three diagrams below give a graphical representation of the different stages of the BONSAI development 
 - The BONSAI state of the art: party proprietary softwares and formats currently in use by some members of the development community.  
-[[https://cloud.githubusercontent.com/assets/25055429/24054132/6cbb6afc-0b3b-11e7-9587-be4e5e787ca3.png]]  
+[[https://cloud.githubusercontent.com/assets/25055429/24054362/362232cc-0b3c-11e7-95bb-f0ad206e6560.png]]  
 - How the BONSAI beta-version will look like
-[[https://cloud.githubusercontent.com/assets/25055429/24054137/70a4b2c2-0b3b-11e7-99eb-76e1a2bc660d.png]]  
+[[https://cloud.githubusercontent.com/assets/25055429/24054365/3828f074-0b3c-11e7-9222-31d109006f87.png]]  
 - How the final version of BONSAI will look like
-[[https://cloud.githubusercontent.com/assets/25055429/24054140/736fae1c-0b3b-11e7-88ea-544f78529bce.png]]  
+[[https://cloud.githubusercontent.com/assets/25055429/24054369/39fcedd8-0b3c-11e7-97b3-cb8e1643b3c0.png]]  
 
 ### Main distinguishing features of BONSAI
 *  Low barrier to data entry supported by an open data review process;
