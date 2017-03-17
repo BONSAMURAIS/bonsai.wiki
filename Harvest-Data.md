@@ -9,9 +9,8 @@ Big Data Harvesting
 [Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-scraping--text-mining)   
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
 Data Provider Interface  
-[Upload of Input-Output data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#upload-of-input-output-data)  
-[Upload of process-based data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#upload-of-process-based-data)  
-[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-upload-template)  
+[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#Data-upload-template)  
+[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#Data-parser)  
 
 # Input Output Framework
 
@@ -174,44 +173,43 @@ This working Group should allow for data upload. A data format template will be 
 ->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
 We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
-## Upload of Input-Output data
+## Data upload template
+*  *Priority:* High;
+*  *Estimated man-hour:* 100
+*  *Volunteer(s)/Candidate(s):*
 
-*Description of task:* Browser-based interface to upload and parse xls files with process information. Parsing SUT in RDF. Interface for parsing supply-use tables to RDF store (See Task Query Parsel in [Data Storage](data_storage)
+*Functional specifications:*
+The template facilitates data uploads. Users should be able to upload new data by using a standardized template for data addition. Data will then be integrated in calculations if fulfilling the validation requirements with the [Data parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#Data-parser). We can hint at how editing will in the future be allowed (versioning and review implementation)
 
-*Technical specifications:*
+The template should provide the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets.
 
-The browser-based interface should allow to upload and parse xls files with process information. 
-The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
+The Template should keep comments and annotations to encourage experts to supply extra information (RDF can handle this). Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info. Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
+
+
+## Data parser
+*  *Priority:* High;
+*  *Estimated man-hour:* 100
+*  *Volunteer(s)/Candidate(s):*
+
+*Technical specifications:*  The browser-based interface should allow to upload and parse xls files with process information. The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
   - Just store additional data without user refinement), 
   - Discard additional information
-
+A quality-score could be attached to conflicting data from competing sources.
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
-## Upload of process-based data
-To allow detailed modelling of very specific activities, the core database needs to be open for storing data at any level of disaggregation: 
+
+### Upload of Data at any level of disaggregation
+*  *Priority:* Low;
+*  *Estimated man-hour:* 100
+*  *Volunteer(s)/Candidate(s):*
+
+To allow detailed modelling of very specific activities, the core database also needs to be open for storing data at any level of disaggregation: 
 
 *  For very specific industrial or household activities, 
 *  For very specific products and environmental objects, 
 *  For complete production functions of an activity,
 *  At any level of geographical detail,
 *  As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
-
-## Data upload template
-*  *Priority:* Low;
-*  *Estimated man-hour:* 100
-*  *Volunteer(s)/Candidate(s):*
-
-*Functional specifications:*
-The template facilitates data uploads. Users should be able to upload new data by using a standardized template for data addition. Data will then be integrated in calculations if fulfilling the validation requirements. We can hint at how editing will in the future be allowed (versioning and review implementation).
-
-The template should provide the requirements regarding the formatting of the raw data, allowing uploading of incomplete or conflicting datasets. A quality-score could be attached to conflicting data from competing sources.
-
-Template parser should keep comments and annotations to encourage experts to supply extra information (RDF can handle this). Three options: 1) take extra data, user provides label (suggestions are provided from drop-down), 2) just store additional data without user refinement), 3) discard additional info
-
-*Technical specifications:* Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
-
-
-
-
+*  Supply and Use Tables
