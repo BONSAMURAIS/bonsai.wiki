@@ -1,4 +1,4 @@
-This page describes the Core database, data input and data output in the BONSAI project.
+This page describes the core database, data input, data output, the main distinguishing features of BONSAI and the three stage in the BONSAI project.
 
 Content  
 [Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
@@ -39,14 +39,6 @@ The Task corresponding to filling the core database is described on the Wiki pag
 A Product footprint (the potential environmental impacts of a product system) is calculated by multiplying the impacts from each activity in the database by a vector of scaling factors. These scaling vectors (collectively known as the [Leontief inverse](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#leontief-inverse)) can be calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). A Direct Requirements Table is constructed from a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) ([raw data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#raw-data)) by applying product system algorithms (collectively described as a [system model](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model)) for filling of data gaps, handling of constraints, elimination of by-products, and activity-specific and system-wide balancing of all balanceable properties. Mis-balances are initially stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
 
 All applied algorithms are stored under open source license.
-
-### Main distinguishing features of BONSAI
-*  Low barrier to data entry supported by an open data review process;
-*  Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
-*  The natural language query interface for final product footprints;
-*  The transparency of the underlying data and routines;
-*  The modular approach to software design
-
 
 ### BONSAI development stages
 
