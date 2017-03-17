@@ -12,6 +12,8 @@ Data access
 [Natural language interface, API](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#natural-language-interface)  
 [Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
 User communities  
+[Interaction flow diagram](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#flow-diagram)
+
 
 # Product System Algorithms
 The Product System algorithms – calculation rules – will be used to calculate product “footprints” from the original unlinked unit process data. The algorithms will be documented and made available as open-source. The first step of this procedure consists in using Linking algorithms to transform the raw data (e.g. Supply Use Table) into a Direct Requirements Matrix (DRM) including the impact assessment vector; the second step consists in calculating the Leontief inverse of the Direct Requirement Matrix to obtain the Product footprints. The Product System Algorithms guarantee mass-balanced systems and provide comparable “footprints”. 
@@ -176,7 +178,10 @@ The aim is to allow users to specify additional data filters and system algorith
 *  Address CGE modellers: cross-elasticities can be interesting, dynamic aspects, scenario vs. short-term perturbation
 *  Address detailed IAM modellers: MARKAL, IMAGE. 
 
-
+***
+### Flow diagram
+See below a flow diagram presenting the interactions between the different items described above.
+[[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
 
 
 
