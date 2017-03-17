@@ -1,7 +1,7 @@
 Page Contents  
-[BONSAI network description]   
-[Contents of the wiki]  
-[Main distinguishing features of BONSAI]  
+[BONSAI network description](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---big-open-network-for-sustainability-assessment-information)   
+[Contents of the wiki](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---contents-of-the-wiki)  
+[Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---main-distinguishing-features-of-bonsai)  
 
 ***
 ## BONSAI - Big Open Network for Sustainability Assessment Information
