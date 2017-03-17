@@ -1,4 +1,6 @@
-### Contents  
+This page describes the tasks of the working groups responsible for making BONSAI data usable.
+
+Contents  
 Product System Algorithms  
 [Datasets interaction algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#dataset-interaction-algorithms)  
 [Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#unit-converter)  
