@@ -103,9 +103,9 @@ Semi-automatic matching routines facilitate matching when no correspondence tabl
 ***
 ### Linking algorithms
 
-*     Priority: High
-*     Estimated man-hour: …
-*     Volunteer(s)/Candidate(s): Stefano
+* *Priority:* High
+* *Estimated man-hour:*
+* *Volunteer(s)/Candidate(s):* Stefano
 
 Functional specifications: Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
 
