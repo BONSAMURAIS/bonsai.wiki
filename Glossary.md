@@ -2,6 +2,8 @@
 
 #### Activity:  
 Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance. Synonym used outside of BONSAI context: Process.
+#### API:  
+An Application Programming Interface is a set of subroutine definitions, protocols, and tools for building application software.  
 #### Core data:  
 Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) in the core database.  
 #### Core database:
