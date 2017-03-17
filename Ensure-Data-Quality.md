@@ -1,9 +1,8 @@
 ### Contents  
 [**Global Impact Assessment**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
-[*Import of Impact Assessment models*](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#import-of-ia-models)  
 [**Uncertainty**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 [**Validation**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#validation)  
-[**Review**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#review)  
+[**Data Review**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review)  
 
 # Global Impact Assessment (IA)
 
@@ -12,11 +11,13 @@ The impact assessment method describes the impact pathways in the form of mathem
 ## Import of IA models
 *  *Priority:* High;
 *  *Estimated man-hour:* 50
-*  *Volunteer(s)/Candidate(s):* Ivan Muñoz, (2.-0 team)
+*  *Volunteer(s)/Candidate(s):* Marie de Saxcé (2.-0 team)
 
 *Functional specifications:* Convert an impact model (e.g. STEPWISE) into a programming language that allow to use the model on the database. We could already now convert impact assessment factors to activity datasets, for inclusion in the Database matrix: if the STEPWISE formulas are available the factors could be calculated as extensions. At least one impact assessment method will be imported into the triple store.  
 
 * Technical specifications:* Make STEPWISE formulas available to allow conversion in programming language.
+
+** Done in Python for Stepwise 1.6, see [Github BONSAI repository](https://github.com/BONSAMURAIS/bonsai/blob/master/Calculate%20product%20footprints%20with%20Stepwise.ipynb) **
 
 ### Long-term requirements: 
 - Regionalization of Impact Assessment
@@ -78,7 +79,7 @@ http://dx.doi.org/10.1162%2F10881980052541981
 
 ***
 
-# Review
+# Data Review
 *  *Priority:* Intermediate
 *  *Estimated man-hour:* ...
 *  *Volunteer(s)/Candidate(s):* Bo Weidema, BONSAI team
