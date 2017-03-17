@@ -47,7 +47,7 @@ The three diagrams below give a graphical representation of the different stages
 - How the BONSAI beta-version will look like
 - How the final version of BONSAI will look like
 
-[[https://cloud.githubusercontent.com/assets/25055429/21983663/aa7f62ee-dbf2-11e6-9c82-1bc12d42cc06.png]]
+[[https://cloud.githubusercontent.com/assets/25055429/24054132/6cbb6afc-0b3b-11e7-9587-be4e5e787ca3.png]]
 
 ### Main distinguishing features of BONSAI
 *  Low barrier to data entry supported by an open data review process;
