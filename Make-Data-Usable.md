@@ -14,7 +14,7 @@ User communities
 # Product System Algorithms
 The Product System algorithms – calculation rules – will be used to calculate product “footprints” from the original unlinked unit process data. The algorithms will be documented and made available as open-source. The first step of this procedure consists in using Linking algorithms to transform the raw data (e.g. Supply Use Table) into a Direct Requirements Matrix (DRM) including the impact assessment vector; the second step consists in calculating the Leontief inverse of the Direct Requirement Matrix to obtain the Product footprints. The Product System Algorithms guarantee mass-balanced systems and provide comparable “footprints”. 
 
-## All dataset interaction algorithms
+## Dataset interaction algorithms
 *Priority:* Intermediate;  
 *Estimated man-hour:* ...  
 *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt  
