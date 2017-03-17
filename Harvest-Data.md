@@ -1,11 +1,10 @@
 ### Contents
 Input Output Framework  
-[Fill the beta version with default SUTs](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#fill-the-beta-version-with-default-suts)  
+[Fill the beta version with default Supply and Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#fill-the-beta-version-with-default-suts)  
 [Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#documenting-procedures)   
 [Re-balancing routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#re-balancing-routines)  
-[SUT gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#sut-gap-filling--correction-routines)  
-[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#disaggregation-routines)  
-[Classifications and correspondence tables](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#classifications-and-correspondence-tables)  
+[Supply and Use Tables gap-filling & correction routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#sut-gap-filling--correction-routines)  
+[Disaggregation routines](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#disaggregation-routines)   
 Big Data Harvesting  
 [Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-scraping--text-mining)   
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
