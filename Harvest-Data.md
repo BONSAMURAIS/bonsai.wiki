@@ -12,8 +12,7 @@ Big Data Harvesting
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
 Data Provider Interface  
 [Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-upload-template)  
-[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-parser)  
-[Interaction Flow diagram](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#flow-diagram)  
+[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-parser)    
 
 # Input Output Framework
 
@@ -217,7 +216,3 @@ To allow detailed modelling of very specific activities, the core database also 
 *  As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
 *  Supply and Use Tables
 
-***
-### Flow diagram
-See below a flow diagram presenting the interactions between the different items described above.
-[[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
