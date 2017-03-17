@@ -1,4 +1,6 @@
-### Contents  
+This page describes the tasks for the working groups responsible for ensuring data quality.
+
+Contents  
 [**Global Impact Assessment**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
 [**Uncertainty**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 [**Validation**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#validation)  
