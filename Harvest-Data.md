@@ -1,4 +1,5 @@
-This page describes the tasks of the different working groups responsible for harvesting data for BONSAI.
+This page describes the tasks of the different working groups responsible for harvesting data for BONSAI. See below a flow diagram integrating different structures integrated in the Data harvest action area.
+[[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
 
 Contents  
 Input Output Framework  
