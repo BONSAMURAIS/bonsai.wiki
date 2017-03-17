@@ -66,12 +66,13 @@ http://dx.doi.org/10.1162%2F10881980052541981
 ###  Long-term requirements:
 * Introduce plausibility checks (cross-checks with typical or expected data)
 * Derive new validation rules based on previous identified errors
+* Translate the current GAMs validation routines into Python
 
 
 *Technical specifications:*
-*  ecoinvent registered more than 100 validation rules, including formatting rules, internal consistency checks, consistency against the database, mass balance checks. The procedures do not require any additional knowledge e.g. procedure to indicate and validate natural unit for each flow.
-* The number of checks should be reduced to lower the threshold for uploading. Define minimum validation requirements. Implement ontological validation, validation of the formal structure (string format, number format, units, ...).
-*  First step: ontological validation, formal structure (string format, number format, units, ...)
+*  ecoinvent registered more than 100 validation rules, including formatting rules, internal consistency checks, consistency against the database, mass balance checks. The procedures do not require any additional knowledge e.g. procedure to indicate and validate natural unit for each flow.  
+* The number of checks should be reduced to lower the threshold for uploading. Define minimum validation requirements. Implement ontological validation, validation of the formal structure (string format, number format, units, ...).  
+*  First step: ontological validation, formal structure (string format, number format, units, ...)  
 *  Second step: Plausibility of dataset. Cross-check with typical or expected data. Production volume should not exceed production volume from IO background, electricity generation from fossil fuels should come with GHG emission figures, etc..
 
 *  Not fully validated datasets can be 'parked' for further review.
@@ -93,7 +94,11 @@ http://dx.doi.org/10.1162%2F10881980052541981
    * Anonymous reviewing could be allowed if the impact of the dataset on the region total is below a certain threshold. 
    * For validation at the data point/field level, review could be a simple yes/no decision based on a gaming approach.  
  
--> To incentivize editing, there could be a list of top contributors, with company data when they want to promote their products, Relate to publications; add DOI that refers to your contribution, Relate to ResearchGate, Github etc. where you can publish your contributions, GWAP (game with a purpose), making it something ordinary people would like to work on, see [Crowd science user contribution patterns and their implications](http://www.pnas.org/content/112/3/679.abstract)
+-> Ideas to incentivize editing: 
+Create a list of top contributors e.g. with company data who wanted to promote their products on BONSAI.  
+Relate to publications, add DOI that refers to your contribution.   
+Relate to ResearchGate, Github etc. where you can publish your contributions.
+Create a Game With A Purpose (GWAP) to make it something ordinary people would like to work on, see [Crowd science user contribution patterns and their implications](http://www.pnas.org/content/112/3/679.abstract).
 
 
 ***
