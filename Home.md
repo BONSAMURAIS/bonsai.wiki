@@ -1,3 +1,8 @@
+Page Contents  
+[BONSAI network description]   
+[Contents of the wiki]  
+[Main distinguishing features of BONSAI]  
+
 ***
 ## BONSAI - Big Open Network for Sustainability Assessment Information
 
