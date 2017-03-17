@@ -1,9 +1,8 @@
-The rest of the wiki is organized in three action areas, or eight working groups (or working packages).  
-The Figure below shows the BONSAI flow diagram organized in Working Groups.
+This page describes the organization of the BONSAI network in 8 Working Packages as illustrated in the BONSAI flow diagram below.
 
 ![Bonsai flow diagram](https://cloud.githubusercontent.com/assets/25055429/22017452/cab37c9a-dcaa-11e6-89cf-163ba3a5926d.png)
 
-We divide the Working Packages in tasks and, for each task, we aim at specifying as precisely as possible we which pieces of data /software is available or missing.
+We divide the Working Packages in tasks and, for each task, we aim at specifying as precisely as possible which pieces of data /software is available or missing.
 
 **Harvest data** work packages:  
 [Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#input-output-framework)  
