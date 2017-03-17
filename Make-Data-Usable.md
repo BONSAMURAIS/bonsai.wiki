@@ -153,11 +153,15 @@ It provides, for queries concerning a single product, externalities expressed as
   *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
   *  Introduce BONSAI core data and product footprint data into wikipedia
 
-*Technical specifications:* Graphics:
+*Technical specifications:*  
+For graphics:  
   * visualizing the two products side by side.
   * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
   * visualizing one product in comparison with the best performing 20% of all products of the same category
-  * To introduce BONSAI data into wikipedia, BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
+
+#### Very Long-term requirements: 
+  * Introduction of BONSAI data into wikipedia.  
+*Specifications:* BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
 
 ***
 
