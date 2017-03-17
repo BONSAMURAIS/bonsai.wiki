@@ -7,7 +7,7 @@ Product System Algorithms
 [Markets and marginal production mixes routines](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#markets-and-marginal-production-mixes-routines)  
 Data access  
 [Query parsel on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#query-parsel-on-triplestore)  
-[Product footprint query](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-footprint-query)  
+[Natural language interface](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#natural-language-interface)  
 [Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
 User communities  
 
@@ -123,9 +123,9 @@ Demonstrate SPARQL queries on RDF store:
 
 ***
 
-## Product footprint query
+## Natural language interface
 
-The footprint query interface will allow users to obtain footprints from a free text search. To allow for more speedy access, the pre-calculated footprints will be stored in a separate database (could be a relational database). The user should be able to ask a simple free text question like "What is best: A match or a lighter?" The interface then will use fuzzy text matching to find the most likely corresponding pre-calculated footprints for a match and a lighter, using default (functional) units. This implies that semi-automatic matching routines will be developed to assist users in match missing queried object with the closer proxy available in the database. The result page will provide a visualization of the product externalities as a percentage of the product’s price. The footprints query system will also be made available through a mobile phone application. 
+The natural language interface, also called the footprint query interface, will allow users to obtain footprints from a free text search. To allow for more speedy access, the pre-calculated footprints will be stored in a separate database (could be a relational database). The user should be able to ask a simple free text question like "What is best: A match or a lighter?" The interface then will use fuzzy text matching to find the most likely corresponding pre-calculated footprints for a match and a lighter, using default (functional) units. This implies that semi-automatic matching routines will be developed to assist users in match missing queried object with the closer proxy available in the database. The result page will provide a visualization of the product externalities as a percentage of the product’s price. The footprints query system will also be made available through a mobile phone application. 
 
 *Priority:* High  
 *Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
