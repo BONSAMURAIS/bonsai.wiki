@@ -1,4 +1,6 @@
-### Contents
+This page describes the tasks of the different working groups focused on data harvest.
+
+Contents  
 Input Output Framework  
 [Fill the beta version with default Supply and Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#fill-the-beta-version-with-default-suts)  
 [Documenting procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#documenting-procedures)   
