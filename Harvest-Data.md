@@ -9,8 +9,8 @@ Big Data Harvesting
 [Data scraping & text mining](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-scraping--text-mining)   
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
 Data Provider Interface  
-[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#Data-upload-template)  
-[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#Data-parser)  
+[Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-upload-template)  
+[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-parser)  
 
 # Input Output Framework
 
