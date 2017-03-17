@@ -34,7 +34,7 @@ Version-control using difference files will allow editing, both at datapoint lev
 The Task corresponding to filling the core database is described on the Wiki page [Data Integration] (https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration).
 
 ### Data output
-#### Calculation of [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
+#### [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 
 A Product footprint (the potential environmental impacts of a product system) is calculated by multiplying the impacts from each activity in the database by a vector of scaling factors. These scaling vectors (collectively known as the [Leontief inverse](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#leontief-inverse)) can be calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). A Direct Requirements Table is constructed from a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) ([raw data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#raw-data)) by applying product system algorithms (collectively described as a [system model](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model)) for filling of data gaps, handling of constraints, elimination of by-products, and activity-specific and system-wide balancing of all balanceable properties. Mis-balances are initially stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow.
 
