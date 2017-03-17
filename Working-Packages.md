@@ -1,4 +1,5 @@
-The rest of the work is organized in three action areas, or eight working groups (or working packages). The Figure below shows the BONSAI flow diagram organized in Working Groups.
+The rest of the wiki is organized in three action areas, or eight working groups (or working packages).  
+The Figure below shows the BONSAI flow diagram organized in Working Groups.
 
 ![Bonsai flow diagram](https://cloud.githubusercontent.com/assets/25055429/22017452/cab37c9a-dcaa-11e6-89cf-163ba3a5926d.png)
 
