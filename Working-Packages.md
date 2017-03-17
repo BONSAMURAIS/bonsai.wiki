@@ -1,6 +1,6 @@
 This page describes the organization of the BONSAI network in 8 Working Packages as illustrated in the BONSAI flow diagram below.
 
-![Bonsai flow diagram](https://cloud.githubusercontent.com/assets/25055429/22017452/cab37c9a-dcaa-11e6-89cf-163ba3a5926d.png)
+![Bonsai flow diagram](https://cloud.githubusercontent.com/assets/25055429/24053303/e7dce542-0b38-11e7-9c2d-b0c4e76219c5.png)
 
 We divide the Working Packages in tasks and, for each task, we aim at specifying as precisely as possible which pieces of data /software is available or missing.
 
