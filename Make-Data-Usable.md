@@ -6,7 +6,7 @@ Product System Algorithms
 [Generation of custom geographic data](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#generation-of-custom-geographic-data)  
 [Markets and marginal production mixes routines](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#markets-and-marginal-production-mixes-routines)  
 Data access  
-[Query parsel on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#query-parsel-on-triplestore)  
+[Query parser on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#query-parsel-on-triplestore)  
 [Natural language interface, API](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#natural-language-interface)  
 [Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
 User communities  
@@ -100,7 +100,7 @@ Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontolo
 
 The query parser on the triplestore will allow users to query the database to extract the data that will be used for the Direct Requirement Matrix. The matrix is a linked version of the Supply Use Table, representing a linear, homogeneous steady-state model of the economy, where each activity has only one product output, and all product inputs to an activity is the product of another activity, thus providing a linked product system for each product of each activity. The SPARQL Protocol and RDF Query Language will be used as the query language of the Semantic Web.  
 
-## Query parsel on triplestore
+## Query parser on triplestore
 *Priority:* High;  
 *Estimated man-hour:* 150  
 *Volunteer(s)/Candidate(s):* Chris Davis  
