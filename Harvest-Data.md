@@ -1,4 +1,4 @@
-This page describes the tasks of the different working groups focused on data harvest.
+This page describes the tasks of the different working groups responsible for harvesting data for BONSAI.
 
 Contents  
 Input Output Framework  
