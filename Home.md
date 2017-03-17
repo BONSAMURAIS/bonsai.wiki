@@ -56,6 +56,11 @@ Some of the Core Database Architecture tasks correspond to Working Groups and th
 [User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-communities) 
 
 
-
+### Main distinguishing features of BONSAI
+*  Low barrier to data entry supported by an open data review process;
+*  Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
+*  The natural language query interface for final product footprints;
+*  The transparency of the underlying data and routines;
+*  The modular approach to software design
 
 
