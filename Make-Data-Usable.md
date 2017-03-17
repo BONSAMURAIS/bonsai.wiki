@@ -131,14 +131,18 @@ The natural language interface, also called the footprint query interface, is an
 *Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
 *Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann  
 
-*Functional specifications: Interface to show product comparison (e.g. "match vs lighter")
-
 #### Beta version:
 * Free text interface with query parser on pre-calculated footprints
 * Match between user queries and the database available products. 
 * Allow users to query the database using natural language free-text search
 
 It provides, for queries concerning a single product, externalities expressed as a percentage of the price of the product (price = 100%, externality = e.g. 43% on top of price), with uncertainty, presented graphically.
+
+*Functional specifications: Interface to show product comparison (e.g. "match vs lighter") 
+For graphics:  
+  * visualizing the two products side by side.
+  * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
+  * visualizing one product in comparison with the best performing 20% of all products of the same category
 
 ## Requirements beyond the beta version
 
@@ -151,16 +155,9 @@ It provides, for queries concerning a single product, externalities expressed as
   * For product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: uncertainty is too large to say which one has the lowest smallest footprint, the graph should show an indication of the largest contributor to the uncertainty.
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.   
   *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
-  *  Introduce BONSAI core data and product footprint data into wikipedia
 
-*Technical specifications:*  
-For graphics:  
-  * visualizing the two products side by side.
-  * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
-  * visualizing one product in comparison with the best performing 20% of all products of the same category
-
-#### Very Long-term requirements: 
-  * Introduction of BONSAI data into wikipedia.  
+#### Present BONSAI footprints in wikipedia as wiki-boxes: 
+  *  Introduce BONSAI core data and product footprint data into wikipedia  
 *Specifications:* BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
 
 ***
