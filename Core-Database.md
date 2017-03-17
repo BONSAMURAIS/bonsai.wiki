@@ -42,10 +42,10 @@ All applied algorithms are stored under open source license.
 
 -----------------------------------------------------
 
-The picture below is a draft showing a graphical representation of the BONSAI data flow. 
-- Developing the green structures represent a major investment, 
-- Developing the orange structures represent a minor investment,
-- The blue structures are the party proprietary softwares and formats that are currently in use by some members of the development community.
+The three diagrams below give a graphical representation of the different stages of the BONSAI development 
+- The BONSAI state of the art: party proprietary softwares and formats currently in use by some members of the development community.
+- How the BONSAI beta-version will look like
+- How the final version of BONSAI will look like
 
 [[https://cloud.githubusercontent.com/assets/25055429/21983663/aa7f62ee-dbf2-11e6-9c82-1bc12d42cc06.png]]
 
