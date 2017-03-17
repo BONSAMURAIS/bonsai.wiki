@@ -46,7 +46,7 @@ Some of the Core Database Architecture tasks correspond to Working Groups and th
 [Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
 [Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 [Validation](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#validation)  
-[Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#review)  
+[Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review)  
 
 **Make data usable** work packages:  
 [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-system-algorithms)  
