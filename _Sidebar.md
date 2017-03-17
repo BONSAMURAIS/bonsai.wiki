@@ -2,11 +2,12 @@
 **[Home](Home)**
 
 [Developer community](Developer-Community)  
+
 [License and license issues](Licenses)
 
 **[Glossary](Glossary)**
 
-**[Core Database Architecture](Core-Database)**
+**[Core Database](Core-Database)**
 
 *  [Data storage](Data-Storage)
 
