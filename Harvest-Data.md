@@ -12,7 +12,7 @@ Big Data Harvesting
 [Stock data](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#stock-data)  
 Data Provider Interface  
 [Data upload template](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-upload-template)  
-[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-parser)
+[Data Parser](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#data-parser)  
 [Interaction Flow diagram](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#flow-diagram)  
 
 # Input Output Framework
