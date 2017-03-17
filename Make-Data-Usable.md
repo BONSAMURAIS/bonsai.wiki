@@ -113,7 +113,7 @@ The query parser on the triplestore will allow users to query the database to ex
 * Extract data from SUT, using graphical user interface with pre-defined queries.
 * It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)  
 
-*Test*: Using R, the WIOD database files were converted to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.   
+**Test*: Using R, the WIOD database files were converted to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.*   
  
 Demonstrate SPARQL queries on RDF store:   
 * [SPARQL by example by Cambridge Semantics](http://www.cambridgesemantics.com/semantic-university/sparql-by-example)  
@@ -144,19 +144,15 @@ For graphics:
   * visualizing one product in comparison with the average of all products of the same category (e.g. human vs average of country)
   * visualizing one product in comparison with the best performing 20% of all products of the same category
 
-## Requirements beyond the beta version
+#### Requirements beyond the beta version
 
   * Auto-generated suggestions for improving a specific search may be proposed to the user, such as specifying units, or specifying geography and time.
   * Graphical tools for the Direct Requirement Matrix and Leontief inverse matrix, providing nice visualisations, like Sankey diagrams (examples by [Brandon Kuczenski](http://www.slideshare.net/brandon_kuczenski/antelope-a-web-service-for) or [Google](https://developers.google.com/chart/interactive/docs/gallery/sankey) or [pymrio](https://github.com/konstantinstadler/pymrio) (use initially existing tools to the extent possible).
   * Important challenge is to visualise the meaning of negative flows in an intuitive way, e.g. by using name changes instead of sign changes in the user interface.
   * Allow users to extract data from the SUT, using graphical user interface with pre-defined queries. Users only to see the download link.
-
-#### Long-term requirements: 
   * For product comparison, if uncertainty allows a clear statement, provide which option has the smallest footprint (understood as social cost), possibly with an additional graphics as above. If uncertainty does not allow a clear statement: uncertainty is too large to say which one has the lowest smallest footprint, the graph should show an indication of the largest contributor to the uncertainty.
   * Graphical access to Direct Requirement Matrix and Leontief inverse matrix, using existing user friendly visualizations, like [Sankey diagrams](http://www.sankey-diagrams.com/) or pymrio, visualize the meaning of negative flows in an intuitive way.   
   *  See Research Data Alliance recommendations on [Data citation of evolving data](https://rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf).
-
-#### Present BONSAI footprints in wikipedia as wiki-boxes: 
   *  Introduce BONSAI core data and product footprint data into wikipedia  
 *Specifications:* BONSAI could be linked to other general data providers like  [Wolfram Alpha](http://www.wolframalpha.com/participate/factsfigures.html) (open for any additional data source).
 
