@@ -6,6 +6,7 @@ Content
 [Data output](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-output)  
 [BONSAI development stages](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#bonsai-development-stages)  
 
+***
 ### Core database
 
 The core database can be described as an RDF triplestore, containing data (amounts, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Objects, activities and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
@@ -20,6 +21,7 @@ Each temporal (annual) instance of the [core data](https://github.com/BONSAMURAI
 
 The task of setting of the core database is described on the Wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
 
+***
 ### Data input 
 #### Quality management and editing
 
@@ -33,6 +35,7 @@ Version-control using difference files will allow editing, both at datapoint lev
 
 The Task corresponding to filling the core database is described on the Wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
 
+***
 ### Data output
 #### [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 
@@ -40,6 +43,7 @@ A Product footprint (the potential environmental impacts of a product system) is
 
 All applied algorithms are stored under open source license.
 
+***
 ### BONSAI development stages
 
 The three diagrams below give a graphical representation of the different stages of the BONSAI development 
