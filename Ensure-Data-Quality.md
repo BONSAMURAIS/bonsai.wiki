@@ -1,4 +1,4 @@
-This page describes the tasks for the working groups responsible for ensuring data quality.
+This page describes the tasks for the working groups responsible for ensuring the BONSAI data quality.
 
 Contents  
 [**Global Impact Assessment**](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
