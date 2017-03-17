@@ -4,7 +4,7 @@ Content
 [Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
 [Data input](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input)  
 [Data output](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-output)  
-
+[BONSAI development stages](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#bonsai-development-stages)  
 
 ### Core database
 
@@ -40,7 +40,15 @@ A Product footprint (the potential environmental impacts of a product system) is
 
 All applied algorithms are stored under open source license.
 
------------------------------------------------------
+### Main distinguishing features of BONSAI
+*  Low barrier to data entry supported by an open data review process;
+*  Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
+*  The natural language query interface for final product footprints;
+*  The transparency of the underlying data and routines;
+*  The modular approach to software design
+
+
+### BONSAI development stages
 
 The three diagrams below give a graphical representation of the different stages of the BONSAI development 
 - The BONSAI state of the art (party proprietary softwares and formats currently in use by some members of the development community):  
@@ -50,12 +58,6 @@ The three diagrams below give a graphical representation of the different stages
 - How the final version of BONSAI will look like:
 [[https://cloud.githubusercontent.com/assets/25055429/24054369/39fcedd8-0b3c-11e7-97b3-cb8e1643b3c0.png]]  
 
-### Main distinguishing features of BONSAI
-*  Low barrier to data entry supported by an open data review process;
-*  Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
-*  The natural language query interface for final product footprints;
-*  The transparency of the underlying data and routines;
-*  The modular approach to software design
 
 
 
