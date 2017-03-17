@@ -95,10 +95,10 @@ http://dx.doi.org/10.1162%2F10881980052541981
    * For validation at the data point/field level, review could be a simple yes/no decision based on a gaming approach.  
  
 -> Ideas to incentivize editing:  
-Create a list of top contributors e.g. with company data who wanted to promote their products on BONSAI.  
-Relate to publications, add DOI that refers to your contribution.   
-Relate to ResearchGate, Github etc. where you can publish your contributions.
-Create a Game With A Purpose (GWAP) to make it something ordinary people would like to work on, see [Crowd science user contribution patterns and their implications](http://www.pnas.org/content/112/3/679.abstract).
+* Create a list of top contributors e.g. with company data who wanted to promote their products on BONSAI.  
+* Relate to publications, add DOI that refers to your contribution.   
+* Relate to ResearchGate, Github etc. where you can publish your contributions.
+* Create a Game With A Purpose (GWAP) to make it something ordinary people would like to work on, see [Crowd science user contribution patterns and their implications](http://www.pnas.org/content/112/3/679.abstract).
 
 
 ***
