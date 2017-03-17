@@ -31,7 +31,7 @@ Conflicting data sources will be allowed to co-exist, allowing algorithms for qu
 
 Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
-The Task corresponding to filling the core database is described on the Wiki page [Data Integration] (https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
+The Task corresponding to filling the core database is described on the Wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
 
 ### Data output
 #### [Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
