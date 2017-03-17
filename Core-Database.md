@@ -1,6 +1,6 @@
 This page describes the Core database, data input and data output in the BONSAI project.
 
-Content  
+##### Content  
 [Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
 [Data input](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input)  
 [Data output](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-output)  
