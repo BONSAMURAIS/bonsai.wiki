@@ -1,4 +1,4 @@
-This page describes the specific background tasks necessary to enable additional data integration in BONSAI.
+This page describes the specific background tasks necessary to support data integration in BONSAI.
 
 Contents    
 [Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)  
