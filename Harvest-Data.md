@@ -111,19 +111,6 @@ Functional specifications: Construction of product recipes. Links a product to a
 
 Technical specifications: 
 
-***
-
-### Linking data sources
-*  *Priority:* High 
-*  *Estimated man-hour:* 350
-*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt
-
-*Description of task:*
-
-Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database (???More precise, clearer?)
-Matching geographically specified data (???More precise, clearer?)
-
-*Technical specifications:*
 
 ***
 
