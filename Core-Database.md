@@ -1,4 +1,4 @@
-This page describes the core database, data input, data output and the three stage in the BONSAI project.
+This page describes the core database, data input, data output and the BONSAI development stages.
 
 Content  
 [Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
