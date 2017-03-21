@@ -1,6 +1,8 @@
 
 **[Home](Home)**
 
+[Development stages](Development-stages)
+
 [Developer community](Developer-Community)  
 
 [License and license issues](Licenses)
