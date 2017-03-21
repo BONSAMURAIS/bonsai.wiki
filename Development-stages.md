@@ -10,5 +10,5 @@ The three diagrams below give a graphical representation of the different stages
 
 ***
 ### Interaction Flow diagram
-For another perspective, see below a flow diagram presenting the interactions between the different items described above.
+For another perspective on the BONSAI network, see below a flow diagram presenting the interactions between the different BONSAI structures.
 [[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
