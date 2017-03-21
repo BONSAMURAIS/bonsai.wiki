@@ -178,10 +178,6 @@ The aim is to allow users to specify additional data filters and system algorith
 *  Address CGE modellers: cross-elasticities can be interesting, dynamic aspects, scenario vs. short-term perturbation
 *  Address detailed IAM modellers: MARKAL, IMAGE. 
 
-***
-### Flow diagram
-See below a flow diagram presenting the interactions between the different items described above.
-[[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
 
 
 
