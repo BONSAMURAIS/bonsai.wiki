@@ -8,5 +8,7 @@ The three diagrams below give a graphical representation of the different stages
 - How the final version of BONSAI is intended to be structured:
 [[https://cloud.githubusercontent.com/assets/25055429/24054369/39fcedd8-0b3c-11e7-97b3-cb8e1643b3c0.png]]  
 
-
 ***
+### Interaction Flow diagram
+For another perspective, see below a flow diagram presenting the interactions between the different items described above.
+[[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
