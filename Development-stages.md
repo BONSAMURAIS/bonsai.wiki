@@ -9,3 +9,4 @@ The three diagrams below give a graphical representation of the different stages
 [[https://cloud.githubusercontent.com/assets/25055429/24054369/39fcedd8-0b3c-11e7-97b3-cb8e1643b3c0.png]]  
 
 
+***
