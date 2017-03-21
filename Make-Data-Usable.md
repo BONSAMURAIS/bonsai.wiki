@@ -12,7 +12,6 @@ Data access
 [Natural language interface, API](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#natural-language-interface)  
 [Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
 User communities  
-[Interaction flow diagram](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#flow-diagram)
 
 
 # Product System Algorithms
