@@ -33,7 +33,7 @@ Another example that fulfils the triple store requirements is: http://graphql.or
 
 Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
-## [Core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata)
+## Specify minimum [Core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata) formats
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
@@ -84,16 +84,14 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
       * For the Web server: Apache, Nginx, for https and caching, Python 2.7.x
       * For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
 
-### Source code
-*  *Priority:* High
-*  *Estimated man-hour:* 50
-*  *Volunteer(s)/Candidate(s):* all developers
+### Specify storage of source code
+*  *Priority:* Done
 
 *Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
 
 *Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [BONSAMURAIS](https://github.com/BONSAMURAIS)
 
-### Storage of calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
+### Establish storage for calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 *  *Priority:* Low;
 *  *Estimated man-hour:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
