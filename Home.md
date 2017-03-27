@@ -61,10 +61,12 @@ Some of the Core Database Architecture tasks correspond to Working Groups and th
 
 ***
 ### Main distinguishing features of BONSAI
-*  Low barrier to data entry supported by an open data review process;
+Compared to existing databases and software to produce product footprints, the BONSAI project is distinguished by:
+*  Being based on open data and open code
+*  Having a low barrier to data entry supported by an open data review process;
 *  Completeness of data,  obtained by integrating Multiregional Input Output (MRIO) and detailed process-based data;
 *  The natural language query interface for final product footprints;
-*  The transparency of the underlying data and routines;
+*  Transparency of the underlying data and routines;
 *  The modular approach to software design
 
 
