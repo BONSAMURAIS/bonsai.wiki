@@ -1,4 +1,4 @@
-This page describes how the BONSAI data will be stored: type of data to be stored, format requirements, storage security requirements, etc.
+This page describes the tasks related to establishing the data storage of BONSAI, including types of data to be stored, format issues, storage security, etc.
 
 Contents  
 [Establish core data structure](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
