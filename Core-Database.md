@@ -1,4 +1,4 @@
-This page describes the core database, data input, data output and the BONSAI development stages.
+This page describes the core database, data input, and data output:
  
 [Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
 [Data input](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input)  
@@ -17,21 +17,21 @@ Furthermore, metadata can be assigned to each identifier and each datapoint (e.g
 
 Each temporal (annual) instance of the core data (flow-properties, objects and activities) of BONSAI can be understood as a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) (SUT): a matrix of flows of objects into and out of activities. Traditionally, the objects in a SUT are limited to products and the [flow property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-properties) limited to monetary value, but in BONSAI the objects may also be environmental, i.e. without economic value, and the flow-properties may be physical (in units of mass (dry, wet, water, or elemental), energy, or person-time). A SUT represents data for individual activities before any linking or other data manipulation. This represents the raw starting point for product system algorithms that fill data gaps and link the data for individual activities into product systems, as represented by a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). The linked data can be stored in the same RDF-store as the raw data, distinguished from raw data by their provenance.
 
-The task of establishing the core database is described on the Wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
+The task of establishing the core database is described on the wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
 
 ***
 ### Data input 
 #### Quality management and editing
 
-The database will be open for additions and annual updates of national [Supply Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table), trade data, as well as individual flow/activity data.
+The Task corresponding to filling the core database is described on the wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
+
+The database will be open for additions and annual updates of national [Supply Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut), trade data, as well as individual flow/activity data.
 
 The requirements on data will be kept as low as possible to stimulate data supply. Quality of the data will instead be scored and reviewed subsequently.
 
 Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
 
 Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
-
-The Task corresponding to filling the core database is described on the Wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
 
 ***
 ### Data output
