@@ -1,10 +1,10 @@
 This page describes the tasks related to establishing the data storage of BONSAI, including types of data to be stored, format issues, storage security, etc.
 
 [Establish core data structure](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
-[Core data and metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#core-data-and-metadata)    
+[Specify minimum core data and metadata formats](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#core-data-and-metadata)    
 [Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#clarification-of-minimum-security-issues)  
-[Source code](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#source-code)  
-[Storage of calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#storage-of-calculated-product-footprints)
+[Specify storage of source code](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#source-code)  
+[Establish storage for calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#storage-of-calculated-product-footprints)
 
 ## Establish core data structure
 *  *Priority:* High
@@ -33,7 +33,7 @@ Another example that fulfils the triple store requirements is: http://graphql.or
 
 Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
 
-## Specify minimum [Core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata) formats
+## Specify minimum [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata) formats
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
@@ -84,14 +84,14 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
       * For the Web server: Apache, Nginx, for https and caching, Python 2.7.x
       * For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
 
-### Specify storage of source code
+## Specify storage of source code
 *  *Priority:* Done
 
 *Description of task:* Besides the core database BONSAI will store algorithms and software code for estimating missing data, and accessing and working with data. Storing algorithms will allow users to transparently reproduce calculations, reuse algorithms on new data and develop derived algorithms with a clear provenance trail.
 
 *Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [BONSAMURAIS](https://github.com/BONSAMURAIS)
 
-### Establish storage for calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
+## Establish storage for calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
 *  *Priority:* Low;
 *  *Estimated man-hour:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
