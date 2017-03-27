@@ -1,7 +1,7 @@
 This page describes the tasks related to establishing the data storage of BONSAI, including types of data to be stored, format issues, storage security, etc.
 
 [Establish core data structure](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
-[Specify minimum core data and metadata formats](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#Specify-minimum-core-data-and-metadata-formats)    
+[Specify minimum core data and metadata formats](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#specify-minimum-core-data-and-metadata-formats)    
 [Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#clarification-of-minimum-security-issues)  
 [Specify storage of source code](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#specify-storage-of-source-code)  
 [Establish storage for calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-storage-for-calculated-product-footprints)
