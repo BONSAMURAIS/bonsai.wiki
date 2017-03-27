@@ -1,10 +1,10 @@
 This page describes the tasks related to establishing the data storage of BONSAI, including types of data to be stored, format issues, storage security, etc.
 
 [Establish core data structure](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-core-data-structure)  
-[Specify minimum core data and metadata formats](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#core-data-and-metadata)    
+[Specify minimum core data and metadata formats](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#Specify-minimum-core-data-and-metadata-formats)    
 [Clarification of minimum security issues](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#clarification-of-minimum-security-issues)  
-[Specify storage of source code](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#source-code)  
-[Establish storage for calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#storage-of-calculated-product-footprints)
+[Specify storage of source code](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#specify-storage-of-source-code)  
+[Establish storage for calculated product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Storage#establish-storage-for-calculated-product-footprints)
 
 ## Establish core data structure
 *  *Priority:* High
@@ -94,7 +94,7 @@ NOTE: This description needs to be complemented on topics such as access control
 
 *Technical specifications:* The BONSAI source code should be made available from this public repository in Github: [BONSAMURAIS](https://github.com/BONSAMURAIS)
 
-## Establish storage for calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint)
+## Establish storage for calculated product footprints
 *  *Priority:* Low;
 *  *Estimated man-hour:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
