@@ -11,7 +11,7 @@ This page describes the tasks related to establishing the data storage of BONSAI
 *  *Estimated man-hour:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team?
 
-*Functional specification*: Establish and maintain the [core triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database) and fill it with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). 
+*Functional specification*: Establish a maintainable [core triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database) able to be filled with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). 
 
 The argument for using the RDF triple format (subject - predicate - object) and storing data as separate datapoints ([object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
 
@@ -101,7 +101,7 @@ NOTE: This description needs to be complemented on topics such as access control
 
 *Functional specifications:* Although product footprints may be produced on the fly from the the Direct Requirements Matrix, the calculated footprints may need to be stored (temporarily) to allow more speedy access.
 
-*Technical specifications:* Store calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) in a form that makes them quickly accessible for web-queries, e.g. as csv files.
+*Technical specifications:* Provide a store for calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 
 
