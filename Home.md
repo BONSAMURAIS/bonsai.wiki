@@ -1,4 +1,3 @@
-Home page contents  
 [BONSAI network description](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---big-open-network-for-sustainability-assessment-information)   
 [Contents of the wiki](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)  
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
