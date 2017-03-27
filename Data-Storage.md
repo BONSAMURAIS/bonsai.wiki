@@ -17,6 +17,8 @@ The argument for using the RDF triple format (subject - predicate - object) and 
 
 Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
 
+To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrix) needs to be stored.
+
 *Technical specifications:*
 
 We could use CKAN (Comprehensive Knowledge Archive Network). It is a data management system that makes data accessible – by providing tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses:
@@ -97,9 +99,9 @@ NOTE: This description needs to be complemented on topics such as access control
 *  *Estimated man-hour:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
 
-*Functional specifications:* Essentially, the database only needs to store raw data and the algorithms used for calculation. In principle, calculation results and derived data can also be stored, but this would be redundant and increase database size unnecessarily. The only reason for storing calculation results (temporarily) is to allow more speedy access.
+*Functional specifications:* Although product footprints may be produced on the fly from the the Direct Requirements Matrix, the calculated footprints may need to be stored (temporarily) to allow more speedy access.
 
-*Technical specifications:* Calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) will be stored in a form that makes them quickly accessible for web-queries, e.g. as csv files.
+*Technical specifications:* Store calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) in a form that makes them quickly accessible for web-queries, e.g. as csv files.
 
 
 
