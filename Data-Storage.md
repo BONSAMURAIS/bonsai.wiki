@@ -71,6 +71,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé, ckan
 
 *Description of task:* 
+NOTE: This description needs to be complemented on topics such as access control, access monitoring, nefarious code injection, and other relevant security issues.
 *  The Web and DB can be on same server but we recommend separation for security reasons so DB is not publicly available.
 *  As well as the production servers above we would also recommend creating a staging environment so any new development work can be tested prior to deploying to the live environment. This staging environment can use lower specification hardware but the configuration should obviously mirror the production environment.
 
