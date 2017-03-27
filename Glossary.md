@@ -27,7 +27,7 @@ Causal, directional relationship between an [activity](https://github.com/BONSAM
 #### Leontief Inverse:  
 A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object), representing the amount of units of each activity in a [product system](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-system) that is required in order for this product system to produce one unit of each of the objects in this table. The Leontief inverse is calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) that represents the product system.  
 #### Location:  
-Point, line or face.  
+Geographical point, line or face.  
 #### Macro-economic scenario:  
 Socioeconomic metadescription/narrative that is used to produce internally consistent instances of datapoints for future time periods. In the [ecoinvent terminology](http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf), it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this data represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, but forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
 #### Metadata:  
