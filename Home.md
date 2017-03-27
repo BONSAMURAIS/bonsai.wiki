@@ -3,7 +3,7 @@
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
 
 ***
-## BONSAI - Big Open Network for Sustainability Assessment Information
+## BONSAI - Big Open Network for Sustainability Assessment Information - network description
 
 
 The aim of BONSAI is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
