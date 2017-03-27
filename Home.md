@@ -1,5 +1,5 @@
 [BONSAI network description](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---big-open-network-for-sustainability-assessment-information)   
-[Contents of the wiki](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)  
+[The BONSAI wiki and its contents](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)  
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
 
 ***
@@ -35,7 +35,7 @@ The wiki is therefore used to:
 Tasks are given a priority Level according to the following scale: Required for Beta Version = High; Required for widespread public use = Intermediate; General nice-to-have = Low.
 
 ***
-## Contents of the wiki
+### Contents of the wiki
 
 The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version to be used for testing purposes:
 *  [Data Storage](Data-Storage)
@@ -60,7 +60,7 @@ Some of the Core Database Architecture tasks correspond to Working Groups and th
 [User Communities](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#user-communities) 
 
 ***
-### Main distinguishing features of BONSAI
+## Main distinguishing features of BONSAI
 Compared to existing databases and software to produce product footprints, the BONSAI project is distinguished by:
 *  Being based on open data and open code
 *  Having a low barrier to data entry supported by an open data review process;
