@@ -1,4 +1,4 @@
-This page describes the core database, data input, and data output:
+This page describes the principles for the core database, data input, and data output:
  
 [Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
 [Data input](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input)  
@@ -21,7 +21,7 @@ The task of establishing the core database is described on the wiki page [Data S
 
 ***
 ### Data input 
-#### Quality management and editing
+#### Principles of data input, quality management and editing
 
 The Task corresponding to filling the core database is described on the wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
 
