@@ -1,9 +1,7 @@
 This page describes the specific background tasks necessary to support data integration in BONSAI.
 
 Contents    
-[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)  
-[Linking data sources](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#linking-data-sources)  
-[Data format converter](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration#data-format-converter)  
+[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)   
 
 ***
 ## Classifications and correspondence tables
