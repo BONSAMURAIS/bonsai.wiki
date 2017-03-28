@@ -194,16 +194,6 @@ XML schemas can  be translated to RDF/OWL via XSLT [conversion of ILCD to RDF](h
   * ILCD files --> parsing to RDF store? (start with (https://github.com/cbdavis/ILCD-to-RDF))
 Browser-integration of the above is required.
 
-Further work: 
-
-Interface for batch editing of RDF store, using difference files? Needs user cases and stress testing
-  * Expanding Excel template parsing to cover more data fields and less well-structured files(machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine the description)
-  * Expanding parsing to cover other file types than Excel
-  * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
-  * What sort of provenance checks need to be done on public edits?  
-->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
-We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
-
 #### Upload of Data at any level of disaggregation
 *  *Priority:* Low;
 *  *Estimated man-hour:* 100
@@ -217,4 +207,14 @@ To allow detailed modelling of very specific activities, the core database also 
 *  At any level of geographical detail,
 *  As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
 *  Supply and Use Tables
+
+*Technical specifications*: 
+
+Interface for batch editing of RDF store, using difference files? Needs user cases and stress testing
+  * Expanding Excel template parsing to cover more data fields and less well-structured files(machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine the description)
+  * Expanding parsing to cover other file types than Excel
+  * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
+  * What sort of provenance checks need to be done on public edits?  
+->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
+We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
