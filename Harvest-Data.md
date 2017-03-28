@@ -158,10 +158,6 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 
 This working Group should allow for data upload. A data format template will be specified to allow users to add data into the RDF store. To further integrate the new data in the existing RDF store, the template will have to specify the 6 dimensions (Amount, Unit, Uncertainty, Time, Location, Macro-economic scenario) corresponding to each datapoint. This way, for example, if the data provided is region-specific when the database only contains country-specific data, then the parser should be able to “relocate” the dataset within the RDF store using the pre-established correspondence tables.   
 
--> What sort of provenance checks need to be done on public edits?
-->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
-We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
-
 ## Data upload template
 *  *Priority:* High;
 *  *Estimated man-hour:* 100
@@ -180,7 +176,7 @@ The Template should keep comments and annotations to encourage experts to supply
 *  *Estimated man-hour:* 100
 *  *Volunteer(s)/Candidate(s):*
 
-*Technical specifications:*  The browser-based interface should allow to upload and parse xls files with process information. The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
+*Functional specifications:*  The browser-based interface should allow to upload and parse xls files with process information. The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
 Three options: 
   - Take extra data, user provides label (suggestions are provided from drop-down), 
   - Just store additional data without user refinement), 
@@ -188,6 +184,25 @@ Three options:
 A quality-score could be attached to conflicting data from competing sources.
 Only accepts datasets that cover a time period of minimum 1 year as in ecoinvent.
 
+*Technical specifications:*
+All formats are text based. [Example of tool for format conversions](http://librdf.org/raptor/rapper.html). The format converter should turn any entry in a Resource Description Framework (RDF) format.
+Data format conversion is also required to convert RDF to CSV format for matrix inversion.
+
+XML schemas can  be translated to RDF/OWL via XSLT [conversion of ILCD to RDF](https://github.com/cbdavis/ILCD-to-RDF) 
+  * Excel template --> parsing to RDF store (Stefan)
+  * Ecospold2 files --> parsing to RDF store (Chris Mutel) 
+  * ILCD files --> parsing to RDF store? (start with (https://github.com/cbdavis/ILCD-to-RDF))
+Browser-integration of the above is required.
+
+Further work: 
+
+Interface for batch editing of RDF store, using difference files? Needs user cases and stress testing
+  * Expanding Excel template parsing to cover more data fields and less well-structured files(machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine the description)
+  * Expanding parsing to cover other file types than Excel
+  * Allowing comments/edits on wikidata query interface to be stored as RDF difference files?
+  * What sort of provenance checks need to be done on public edits?  
+->[Flagged reviews](https://www.mediawiki.org/wiki/Extension/FlaggedRevs) is an extension used for some Wikipedia language versions so that people can contribute, but their edit does not show up until verified. 
+We could also think of a semi-automatic way of correcting the editing that does not meet the quality requirements e.g. allow an error margin for mass balance issues.
 
 #### Upload of Data at any level of disaggregation
 *  *Priority:* Low;
