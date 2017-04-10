@@ -7,7 +7,7 @@ Contents
 ## Classifications and correspondence tables
 *  *Priority:* Intermediate
 *  *Estimated man-hour:* 100
-*  *Volunteer(s)/Candidate(s):* Stefano Merciai
+*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Chris Davis
 
 *Functional specifications:* The integration of object/activity flow data at many different levels of (dis-)aggregation, within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of correspondence tables that can translate between the different names and classifications of objects, activities and properties. 
 
