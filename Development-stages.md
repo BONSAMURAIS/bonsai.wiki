@@ -1,7 +1,7 @@
 ### BONSAI development stages
 
 The three diagrams below give a graphical representation of the different stages of the BONSAI development 
-- The current state of the art (party proprietary softwares and formats currently in use by some members of the development community) upon which we wish to improve:  
+- The current state of the art (partly proprietary softwares and formats currently in use by some members of the development community) upon which we wish to improve:  
 [[https://cloud.githubusercontent.com/assets/25055429/24054362/362232cc-0b3c-11e7-95bb-f0ad206e6560.png]]  
 - What is intended to be included in the BONSAI beta-version:
 [[https://cloud.githubusercontent.com/assets/25055429/24054365/3828f074-0b3c-11e7-9222-31d109006f87.png]]  
