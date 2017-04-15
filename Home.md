@@ -1,9 +1,8 @@
-You can **Search this Wiki** by first installing a [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
-
 [BONSAI network description](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---big-open-network-for-sustainability-assessment-information)   
 [The BONSAI wiki and its contents](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)  
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
-
+***
+You can **Search this Wiki** by first installing a [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 ***
 ## BONSAI - Big Open Network for Sustainability Assessment Information - network description
 
