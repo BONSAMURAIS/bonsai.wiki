@@ -1,8 +1,4 @@
-This page describes the principles for the core database, data input, and data output:
- 
-[Core database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database)  
-[Data input](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-input)  
-[Data output](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#data-output)  
+This page describes the principles for the core database.
 
 ***
 ### Core database
@@ -19,19 +15,7 @@ Each temporal (annual) instance of the core data (flow-properties, objects and a
 
 The task of establishing the core database is described on the wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
 
-***
-### Data input 
-#### Principles of data input, quality management and editing
-
 The Task corresponding to filling the core database is described on the wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
-
-The database will be open for additions and annual updates of national [Supply Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut), trade data, as well as individual flow/activity data.
-
-The requirements on data will be kept as low as possible to stimulate data supply. Quality of the data will instead be scored and reviewed subsequently.
-
-Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
-
-Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
 ***
 ### Data output
