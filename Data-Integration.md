@@ -2,16 +2,15 @@ This page describes the specific background tasks necessary to support data inte
 
 Contents    
 [Principles of data input, quality management and editing](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#Principles-of-data-input-quality-management-and-editing)  
-[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)   
+[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)
+[Version control](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#version-control)   
 
 ***
 ## Principles of data input, quality management and editing
 
 The database will be open for additions and annual updates of national [Supply Use Tables](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut), trade data, as well as individual flow/activity data.
 
-The requirements on data will be kept as low as possible to stimulate data supply. Quality of the data will instead be scored and reviewed subsequently; see [Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review).
-
-Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
+The requirements on data will be kept as low as possible to stimulate data supply. Quality of the data will instead be scored and reviewed subsequently; see [Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review). Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
 
 Version-control using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
@@ -35,6 +34,10 @@ Since there is no property that is common to all objects or flows, the Direct Re
 
 Correspondence tables can take the form of a product's substitutability matrix  
 *Technical specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. 
+
+***
+##Version control  
+(text to be added)
 
 
 
