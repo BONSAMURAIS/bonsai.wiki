@@ -2,7 +2,7 @@ This page describes the specific background tasks necessary to support data inte
 
 Contents    
 [Principles of data input, quality management and editing](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#Principles-of-data-input-quality-management-and-editing)  
-[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)
+[Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)  
 [Version control](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#version-control)   
 
 ***
@@ -36,7 +36,7 @@ Correspondence tables can take the form of a product's substitutability matrix
 *Technical specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. 
 
 ***
-##Version control  
+## Version control  
 (text to be added)
 
 
