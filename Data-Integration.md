@@ -2,7 +2,6 @@ This page describes the specific background tasks necessary to support data inte
 
 Contents    
 [Principles of data input, quality management and editing](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#Principles-of-data-input-quality-management-and-editing)
-
 [Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)   
 
 ***
