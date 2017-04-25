@@ -7,7 +7,7 @@ Contents
 [Uncertainty propagation](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#uncertainty-propagation)  
 [Generation of custom geographic data](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#generation-of-custom-geographic-data)  
 [Markets and marginal production mixes routines](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#markets-and-marginal-production-mixes-routines)  
-[Data access]((https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-access)    
+[Data access](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-access)    
 [Query parser on triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#query-parser-on-triplestore)  
 [Natural language interface, API](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#natural-language-interface)  
 [Data download](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#data-download)  
