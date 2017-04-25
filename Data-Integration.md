@@ -1,7 +1,7 @@
 This page describes the specific background tasks necessary to support data integration in BONSAI. 
 
 Contents    
-[Principles of data input, quality management and editing](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#Principles-of-data-input-quality-management-and-editing)
+[Principles of data input, quality management and editing](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#Principles-of-data-input-quality-management-and-editing)  
 [Classification and correspondance tables](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#classifications-and-correspondence-tables)   
 
 ***
@@ -33,7 +33,7 @@ Since there is no property that is common to all objects or flows, the Direct Re
 *  WIOD seems to use [ISIC Rev. 4](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), although it groups multiple ISIC codes into single codes (are these derived from [KLEMS](http://www.euklems.net/eukISIC4.shtml)? compare [KLEMS codes](http://www.euklems.net/data/09i/sources/readme_09i.txt) to [ISIC Rev. 3](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=2)).
 *  Check existing reconciliation tools, e.g. [OpenRefine](https://github.com/OpenRefine) (particularly the clustering tools, see especially [Clustering in depth](https://github.com/OpenRefine/OpenRefine/wiki/Clustering-In-Depth)).
 
-Correspondance tables can take the form of a product's substitutability matrix  
+Correspondence tables can take the form of a product's substitutability matrix  
 *Technical specifications:* A separate flow-by-flow matrix should store information on complementarity and substitutability between products. 
 
 
