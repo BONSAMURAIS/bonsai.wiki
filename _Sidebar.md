@@ -25,4 +25,4 @@
 
 **[FAQ](FAQ)**
 
-[Good Editing Practice](Good-Editing-Practice)
+[Good Wiki Editing Practice](Good-Editing-Practice)
