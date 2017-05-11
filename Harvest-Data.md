@@ -202,10 +202,10 @@ Browser-integration of the above is required.
 To allow detailed modelling of very specific activities, the core database also needs to be open for storing data at any level of disaggregation: 
 
 *  For very specific industrial or household activities, 
-*  For very specific products and environmental objects, 
+*  For very specific products and environmental flow-objects, 
 *  For complete production functions of an activity,
 *  At any level of geographical detail,
-*  As well as for single datapoints (flows) for activities or objects for which this datapoint is the only one available at that level of detail.
+*  As well as for single datapoints (flows) for activities or flow-objects for which this datapoint is the only one available at that level of detail.
 *  Supply and Use Tables
 
 *Technical specifications*: 
