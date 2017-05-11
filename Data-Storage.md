@@ -13,9 +13,9 @@ This page describes the tasks related to establishing the data storage of BONSAI
 
 *Functional specification*: Establish a maintainable [core triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database) able to be filled with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). 
 
-The argument for using the RDF triple format (subject - predicate - object) and storing data as separate datapoints ([object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
+The argument for using the RDF triple format (subject - predicate - object) and storing data as separate datapoints ([flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
 
-Each object dimension must have only one unit type. One balanceable object property unit must be defined as the natural unit for each object.
+Each flow-object dimension must have only one unit type. One balanceable flow-object property unit must be defined as the natural unit for each flow-object.
 
 To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrix) needs to be stored.
 
@@ -47,7 +47,7 @@ Unit
 Uncertainty  
 *  The 6 identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
       [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
-      [Object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#object)  
+      [Flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object)  
       [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
       [Location](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location)  
       Time  
