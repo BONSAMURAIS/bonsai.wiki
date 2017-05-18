@@ -113,7 +113,9 @@ The query parser on the triplestore will allow users to query the database to ex
 *Functional specifications:* The query parsel should allow users to query the database to extract the data that will be used for the direct requirement matrix. 
 
 *Technical specifications:* Make JSON API available for querying and accessing the RDF store (see [CKAN](http://ckan.org/features/#store). As SQL queries relational databases, SPARQL queries RDF data. The result of a SPARQL query can be a result set (as in SQL) but it can also be RDF graph - subset of the original graph queried.
-  
+
+For practicality and speed, it may be preferable to place a [Solr](http://lucene.apache.org/solr/) instance on top of the triple store.
+
 #### Beta-version:  
 * Extract data from SUT, using graphical user interface with pre-defined queries.
 * It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)  
