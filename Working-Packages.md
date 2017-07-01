@@ -1,8 +1,8 @@
-This page describes the organization of the BONSAI network in 8 Working Packages as illustrated in the BONSAI flow diagram below.
+This page describes the organisation of the BONSAI network in 10 Work Packages as illustrated in the BONSAI flow diagram below.
 
 ![Bonsai flow diagram](https://cloud.githubusercontent.com/assets/25055429/24053303/e7dce542-0b38-11e7-9c2d-b0c4e76219c5.png)
 
-We divide the Working Packages in tasks and, for each task, we aim at specifying as precisely as possible which pieces of data /software is available or missing.
+We divide the Work Packages in tasks and, for each task, we aim at specifying as precisely as possible which pieces of data /software is available or missing.
 
 **Harvest data** work packages:  
 [Input Output Framework](https://github.com/BONSAMURAIS/bonsai/wiki/Harvest%20Data#input-output-framework)  
