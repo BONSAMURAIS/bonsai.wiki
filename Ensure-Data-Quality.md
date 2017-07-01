@@ -12,7 +12,7 @@ The impact assessment method describes the impact pathways in the form of mathem
 
 ## Import of IA models
 *  *Priority:* High;
-*  *Estimated man-hour:* 50
+*  *Estimated person-hours:* 50
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé (2.-0 team)
 
 *Functional specifications:* Convert an impact model (e.g. STEPWISE) into a programming language that allow to use the model on the database. We could already now convert impact assessment factors to activity datasets, for inclusion in the Database matrix: if the STEPWISE formulas are available the factors could be calculated as extensions. At least one impact assessment method will be imported into the triple store.  
@@ -30,7 +30,7 @@ The impact assessment method describes the impact pathways in the form of mathem
 
 # Validation
 *  *Priority:* Intermediate;
-*  *Estimated man-hour:* ...
+*  *Estimated person-hours:* ...
 *  *Volunteer(s)/Candidate(s):* Stefan Pauliuk
 
 *Description of task:*  Investigate potential for automatic corrections routines. Design software scanning for anomalies in the datasets.
@@ -59,7 +59,7 @@ The impact assessment method describes the impact pathways in the form of mathem
 
 # Data Review
 *  *Priority:* Intermediate
-*  *Estimated man-hour:* ...
+*  *Estimated person-hours:* ...
 *  *Volunteer(s)/Candidate(s):* Bo Weidema, BONSAI team
 
 *Description of task:* A crucial feature to supply new data is to allow editing of user contributions. User contributions should be tagged in order to distinguish them from data scraped from external databases.
@@ -89,7 +89,7 @@ The impact assessment method describes the impact pathways in the form of mathem
 
 # Uncertainty
 *  *Priority:* Low/Intermediate
-*  *Estimated man-hour:* 150
+*  *Estimated person-hours:* 150
 *  *Volunteer(s)/Candidate(s):* Andreas Ciroth
 
 *Description of task:* Discuss and document available and assumed model uncertainty. Refer to UNEP/SETAC working group for input.
