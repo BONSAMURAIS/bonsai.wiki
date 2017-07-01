@@ -11,9 +11,9 @@ We divide the Work Packages in tasks and, for each task, we aim at specifying as
 
 **Ensure data quality** work packages:  
 [Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
-[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 [Validation](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#validation)  
 [Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#review)  
+[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 
 **Make data usable** work packages:  
 [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-system-algorithms)  
