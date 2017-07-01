@@ -8,7 +8,7 @@ This page describes the tasks related to establishing the data storage of BONSAI
 
 ## Establish core data structure
 *  *Priority:* High
-*  *Estimated man-hour:* 70
+*  *Estimated person-hours:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, professional data management service providers
 
 *Functional specification*: Establish a maintainable and expandable [core triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database) able to be filled with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). 
@@ -37,7 +37,7 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 
 ## Specify minimum core data and metadata formats
 *  *Priority:* High;
-*  *Estimated man-hour:* 70
+*  *Estimated person-hours:* 70
 *  *Volunteer(s)/Candidate(s):* Chris Davis, professional data management service providers
 
 *Functional specifications:* Provide further specifications for the formats of:  
@@ -96,7 +96,7 @@ NOTE: This description needs to be complemented on topics such as access control
 
 ## Establish storage for calculated product footprints
 *  *Priority:* Low;
-*  *Estimated man-hour:* 5
+*  *Estimated person-hours:* 5
 *  *Volunteer(s)/Candidate(s):* Marie de Saxcé
 
 *Functional specifications:* Although product footprints may be produced on the fly from the the Direct Requirements Matrix, the calculated footprints may need to be stored (temporarily) to allow more speedy access.
