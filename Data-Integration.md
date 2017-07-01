@@ -12,7 +12,7 @@ The database will be open for additions and annual updates of national [Supply U
 
 The requirements on data will be kept as low as possible to stimulate data supply. Quality of the data will instead be scored and reviewed subsequently; see [Data review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review). Conflicting data sources will be allowed to co-exist, allowing algorithms for quality scoring and consolidation to provide thresholds for temporary inclusion/exclusion and to derive preferred datapoints.
 
-[Version-control](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#version-control) using difference files will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
+[Version-control](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Integration#version-control) using timestamps will allow editing, both at datapoint level and batch-editing of larger selections of datapoints.
 
 ***
 ## Classifications and correspondence tables
