@@ -48,15 +48,25 @@ Property classifications: Since there is no property that is common to all flow-
 The aim of versioning is to allow identification, citing and retrieval of arbitrary views of data, from a single data point to an entire dataset, as it existed at a certain point in time, in a precise, machine-actionable manner that is stable across different technologies and technological changes. The RDA WG on “Data Citation of Evolving Data” [recommendation document](https://www.rd-alliance.org/system/files/RDA-DC-Recommendations_151020.pdf) contains 13 specific recommendations, the basic idea of which is that all that is needed to reach this aim is to ensure timestamping of each change to individual data points and each query (and query output).
 
 *Technical specifications:* (numbers in brackets refer to the RDA recommendations)
+
 ●	Ensure that any additions, edits and deletions on individual data points and datasets are marked with a timestamp, which at the same time works as version information (R1&2)
+
 ●	Ensure that data points in dataset can be sorted unambiguously and reproducibly (R5)
+
 ●	Normalise queries and compute a checksum of the normalised queries so that identical queries can be detected efficiently (R4)
+
 ●	Assign a new PID to new queries and store queries and the associated metadata in order to re-execute them in the future (R3, R8&9)
+
 ●	Provide checksum of query results to enable verification of the correctness of a result upon re-execution (R6)
+
 ●	Mark query results with a timestamp based on the query execution time or the last update to the database prior to the query execution time. This allows retrieving the data as it existed at the time a user issued a query (R7)
+
 ●	Assign a new PID to each new query result, and assign the existing identical PID to identical query results, i.e. query results with identical checksums, with the same query PID, performed on an unchanged database (R8)
+
 ●	Lower the barrier for citing the data by generating citation text snippets for query results, including the query PID and query result PID (R10)
+
 ●	Make the PIDs resolve to a human readable and machine actionable landing page that provides the data (via query re-execution) and metadata, including citation text snippet and the PID of the database (R11&12)
+
 ●	Add to data management policy that when data is migrated to a new representation (e.g. new database system, a new schema or a completely different technology), also the queries and associated checksums are migrated, and the migration verified, ensuring that queries can be re-executed correctly (R13&14).
 
 
