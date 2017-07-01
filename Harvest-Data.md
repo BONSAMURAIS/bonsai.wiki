@@ -22,7 +22,7 @@ The data in the BONSAI database needs to be provided with a fully open license (
 
 ## Fill the beta version with default SUTs
 *  *Priority:* High;
-*  *Estimated man-hour:* 300
+*  *Estimated person-hours:* 300
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin, Marie, Michele
 
 *Functional specifications:* The ideal "raw" data for BONSAI are the national SUTs with environmental and social extensions from national statistical agencies and other government and academic institutions and NGOs. While SUTs directly in the form supplied by national statistical agencies will be an important source of data for BONSAI in the longer run, for the beta version we need to fill the database with relatively high quality data in a short time. Currently we are investigating the possibility to use [WIOD SUTs](http://www.wiod.org/new_site/database/int_suts.htm), since this is open also for commercial use.
@@ -42,7 +42,7 @@ For the beta-version an option could be to make a very simple back-calculation f
 ***
 ## Documenting procedures
 *  *Priority:* High;
-*  *Estimated man-hour:* 100
+*  *Estimated person-hours:* 100
 *  *Volunteer(s)/Candidate(s):* Stefano, Konstantin
 
 *Functional specifications:*
@@ -59,7 +59,7 @@ For the beta-version an option could be to make a very simple back-calculation f
 ***
 ## Re-balancing routines  
 *Priority:* Low;
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 *Volunteer(s)/Candidate(s):*  
 
 *Description of task:* Routines to combine data from different sources, years, classifications, layers, levels of aggregation in common database; 
@@ -70,7 +70,7 @@ Store balancing errors as separate vectors (re-balancing only used as last resor
 ***
 ## SUT gap-filling & correction routines  
 *Priority:* Intermediate;  
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 *Volunteer(s)/Candidate(s):* Stefano, Konstantin  
 
 *Functional specifications:*
@@ -101,7 +101,7 @@ Semi-automatic matching routines facilitate matching when no correspondence tabl
 ### Linking algorithms
 
 * *Priority:* High
-* *Estimated man-hour:*
+* *Estimated person-hours:*
 * *Volunteer(s)/Candidate(s):* Stefano
 
 Functional specifications: Construction of product recipes. Links a product to a set of products. This is the case when there is not a one-to-one correspondence between what the user wants to analyze and the products of the datasets
@@ -119,7 +119,7 @@ Large amounts of footprint-relevant data are available in the public domain, but
 *Priority:* intermediate;
 
 ### Data scraping
-*  *Estimated man-hour:* ...
+*  *Estimated person-hours:* ...
 *  *Volunteer(s)/Candidate(s):*
 
 *Task Description:* Data Harvesting Scripts / Scrapers (Scraping of bulk data sources). 
@@ -129,7 +129,7 @@ Data such as FAOSTAT (or USDA data?) data could be integrated first as an exampl
 *Technical specifications:* The [DeepDive](http://deepdive.stanford.edu/) project is quite interesting for this and has already been applied for tasks such as [improving paleological databases](http://arxiv.org/abs/1406.2963).
 
 ### Text mining
-*  *Estimated man-hour:* ...
+*  *Estimated person-hours:* ...
 *  *Volunteer(s)/Candidate(s):*
 
 *Task Description:*  Text mining of specific data sources, corporate sustainability reports. Also, for understanding in amore structured way the raw text aready contained in LCA data.
@@ -143,7 +143,7 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 
 ## Stock data
 *  *Priority:* Low;
-*  *Estimated man-hour:* 
+*  *Estimated person-hours:* 
 
 *Task Description:* Storing stocks information (economic and environmental), separate from accumulation of stocks, to serve material flow community;
 
@@ -157,7 +157,7 @@ This working Group should allow for data upload. A data format template will be 
 
 ## Data upload template
 *  *Priority:* High;
-*  *Estimated man-hour:* 100
+*  *Estimated person-hours:* 100
 *  *Volunteer(s)/Candidate(s):*
 
 *Functional specifications:*
@@ -170,7 +170,7 @@ The Template should keep comments and annotations to encourage experts to supply
 
 ## Data parser
 *  *Priority:* High;
-*  *Estimated man-hour:* 100
+*  *Estimated person-hours:* 100
 *  *Volunteer(s)/Candidate(s):*
 
 *Functional specifications:*  The browser-based interface should allow to upload and parse xls files with process information. The six identifiers (activity, flow, flow-property, time, space, scenario) are parsed and the DB parser suggests a machine-made interpretation of the data, which the provider of data can accept, modify, or use to refine his process description. That helps the data provider by providing feedback on the readability of data before uploading. 
@@ -193,7 +193,7 @@ Browser-integration of the above is required.
 
 #### Upload of Data at any level of disaggregation
 *  *Priority:* Low;
-*  *Estimated man-hour:* 100
+*  *Estimated person-hours:* 100
 *  *Volunteer(s)/Candidate(s):*
 
 To allow detailed modelling of very specific activities, the core database also needs to be open for storing data at any level of disaggregation: 
