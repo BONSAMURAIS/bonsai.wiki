@@ -17,7 +17,7 @@ The requirements on data will be kept as low as possible to stimulate data suppl
 ***
 ## Classifications and correspondence tables
 *  *Priority:* Intermediate
-*  *Estimated man-hour:* 100
+*  *Estimated person-hours:* 100
 *  *Volunteer(s)/Candidate(s):* Stefano Merciai, Chris Davis
 
 *Functional specifications:* The integration of object/activity flow data at many different levels of (dis-)aggregation, within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of correspondence tables that can translate between the different names and classifications of flow-objects, activities and properties. 
@@ -41,7 +41,7 @@ Property classifications: Since there is no property that is common to all flow-
 ***
 ## Version control  
 *  *Priority:* Intermediate
-*  *Estimated man-hour:* 
+*  *Estimated person-hours:* 
 *  *Volunteer(s)/Candidate(s):* 
 
 *Functional specifications:* 
