@@ -9,21 +9,21 @@ This page describes the tasks related to establishing the data storage of BONSAI
 ## Establish core data structure
 *  *Priority:* High
 *  *Estimated man-hour:* 70
-*  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team?
+*  *Volunteer(s)/Candidate(s):* Chris Davis, professional data management service providers
 
-*Functional specification*: Establish a maintainable [core triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database) able to be filled with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). 
+*Functional specification*: Establish a maintainable and expandable [core triplestore](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database#core-database) able to be filled with a limited amount of preliminary data showing application examples of the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data) and [metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata). 
 
-The argument for using the RDF triple format (subject - predicate - object) and storing data as separate datapoints ([flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). 
+The argument for using the RDF triple format (subject - predicate - object) and storing data as separate datapoints ([flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object, e.g., "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This is a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https://en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https://jena.apache.org/documentation/query/property_paths.html). These allow traversing a network of facts until some sort of terminating condition is met.
 
-Each flow-object dimension must have only one unit type. One balanceable flow-object property unit must be defined as the natural unit for each flow-object.
+Each flow-object dimension must have only one unit type. One balanceable flow-object property must be defined as the natural property for each flow-object.
 
-To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrix) needs to be stored.
+To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrices) needs to be stored.
 
 *Technical specifications:*
 
-We could use CKAN (Comprehensive Knowledge Archive Network). It is a data management system that makes data accessible – by providing tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses:
+A potential data management service for this purpose is CKAN (Comprehensive Knowledge Archive Network). It is a data management system that provides tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses:
 
-*  RDF (Resource Description Framework): the data modelling language for the Semantic Web. All Semantic Web information is stored and represented in the RDF. The RDF format (subject - predicate - object) can be used to assign to a subject a property stated by the object. e.g. "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This is a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https://en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https://jena.apache.org/documentation/query/property_paths.html). These allow traversing a network of facts until some sort of terminating condition is met.
+*  RDF (Resource Description Framework)
 
 *  SPARQL (SPARQL Protocol and RDF Query Language): The query language of the Semantic Web. A variety of systems exist that use mapping strategies between RDF and relational models to expose relational data to SPARQL queries.
 
@@ -38,7 +38,7 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 ## Specify minimum core data and metadata formats
 *  *Priority:* High;
 *  *Estimated man-hour:* 70
-*  *Volunteer(s)/Candidate(s):* Chris Davis, cKan team
+*  *Volunteer(s)/Candidate(s):* Chris Davis, professional data management service providers
 
 *Functional specifications:* Provide further specifications for the formats of:  
 *  [Datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
@@ -60,10 +60,10 @@ Uncertainty
 
 *Technical specifications:*
 We should use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
-*  *Units*: Units types and unit conversions shall be defined. Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties (??). Possibility to use: [QUDT (Quantity, Unit, Dimension and Type ontology)](http://www.qudt.org/)
-*  [*Properties*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property): Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
-*  *Time*: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibility to use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
-*  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql).
+*  *Units*: Units types and unit conversions shall be defined. Possibly use: [QUDT (Quantity, Unit, Dimension and Type ontology)](http://www.qudt.org/). Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties. 
+*  [*Properties*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property): Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (properties for which the sum for all input flows must equal the sum for all output flows, such as dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other (non-balanceable) properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
+*  *Time*: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibly use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
+*  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql). Heed recommendations from the UNEP/SETAC sub-group on LCIA  regionalization (Chris Mutel).
 *  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
 * How to differentiate 0 from non-available data ("not available") in RDF format?
 
@@ -77,7 +77,7 @@ NOTE: This description needs to be complemented on topics such as access control
 *  The Web and DB can be on same server but we recommend separation for security reasons so DB is not publicly available.
 *  As well as the production servers above we would also recommend creating a staging environment so any new development work can be tested prior to deploying to the live environment. This staging environment can use lower specification hardware but the configuration should obviously mirror the production environment.
 
-*Technical specifications:* cKan recommends for a city level portal with lower traffic levels:
+*Technical specifications:* cKan recommends a city level portal with lower traffic levels:
 *  2 * Servers with 2GB of RAM (Web and DB/solr)
 *  80GB hard drive on both. (You may want more storage on the Web server if you intend to do a lot of file storage)
 *  Dual core processors
