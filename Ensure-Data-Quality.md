@@ -2,9 +2,9 @@ This page describes the tasks for the working groups responsible for ensuring th
 
 Contents  
 [Global Impact Assessment](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#global-impact-assessment-ia)  
-[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 [Validation](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#validation)  
 [Data Review](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review)  
+[Uncertainty](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#uncertainty)  
 
 # Global Impact Assessment (IA)
 
@@ -25,31 +25,6 @@ The impact assessment method describes the impact pathways in the form of mathem
 - Regionalization of Impact Assessment
 - Inclusion of temporal aspects of Impact Assessment
 - Allow for flexible system boundary between nature and culture
-
-***
-
-# Uncertainty
-*  *Priority:* Low/Intermediate
-*  *Estimated man-hour:* 150
-*  *Volunteer(s)/Candidate(s):* Andreas Ciroth
-
-*Description of task:* Discuss and document available and assumed model uncertainty. Refer to UNEP/SETAC working group for input.
-
-*Technical specifications:* 
-*  Include EcoSpold uncertainty format. 
-*  How to include uncertainties in SUTs tables?
-IO/SUT Existing work:
-Stochastic uncertainty (incl sensitivity analysis)  
-http://dx.doi.org/10.1080/09535311003661226  
-http://www.tandfonline.com/doi/full/10.1080/09535314.2013.769938#abstract  
-http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935298#abstract  
-http://www.tandfonline.com/doi/full/10.1080/09535314.2011.628302#abstract  
-
-Other forms of uncertainty:  
-http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935299#abstract  
-http://www.tandfonline.com/doi/full/10.1080/09535314.2014.934325#abstract  
-https://www.iioa.org/conferences/intermediate-2008/pdf/5d4_Weber.pdf  
-http://dx.doi.org/10.1162%2F10881980052541981  
 
 ***
 
@@ -110,3 +85,27 @@ http://dx.doi.org/10.1162%2F10881980052541981
   * The Wikidata project has an interesting way of dealing with this - "facts" are represented as claims with a "preferred" fact being shown on Wikipedia. For data, this isn't completely about revision control - not about having a final version and then going back to previous versions, but more like having branches, multiple values from different sources.  What matters is filtering - how to pick the "preferred" data and be able to retrieve the other data for comparison. Ideas on how to do RDF with version control:[how to implemeent semantic data versioning](http://answers.semanticweb.com/questions/453/how-to-implement-semantic-data-versioning), [semantic publication for vernacular e-science](https://www.repository.cam.ac.uk/bitstream/handle/1810/223838/ieee-lensfield.pdf;jsessionid=D06756A6053D2422EEE4EDD9D1B23CFF?sequence=1), [version control for RDF triple stores](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.156.6980), [triplestore with revisions](https://stackoverflow.com/questions/2116582/triplestore-with-revisions) and [version control strategies](https://github.com/timrdf/csv2rdf4lod-automation/wiki/Version-control-strategies:-only-the-essential-minimum-is-needed).
 * Batch editing (across activities, across flows) needs to be supported. Wikis work well for editing one page at a time; other platforms/techniques will be needed for batch editing, the [R Semantic Media Wiki Bot](https://github.com/cbdavis/RSemanticMediaWikiBot) by Chris Davis offers a solution.
 
+***
+
+# Uncertainty
+*  *Priority:* Low/Intermediate
+*  *Estimated man-hour:* 150
+*  *Volunteer(s)/Candidate(s):* Andreas Ciroth
+
+*Description of task:* Discuss and document available and assumed model uncertainty. Refer to UNEP/SETAC working group for input.
+
+*Technical specifications:* 
+*  Include EcoSpold uncertainty format. 
+*  How to include uncertainties in SUTs tables?
+IO/SUT Existing work:
+Stochastic uncertainty (incl sensitivity analysis)  
+http://dx.doi.org/10.1080/09535311003661226  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2013.769938#abstract  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935298#abstract  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2011.628302#abstract  
+
+Other forms of uncertainty:  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2014.935299#abstract  
+http://www.tandfonline.com/doi/full/10.1080/09535314.2014.934325#abstract  
+https://www.iioa.org/conferences/intermediate-2008/pdf/5d4_Weber.pdf  
+http://dx.doi.org/10.1162%2F10881980052541981  
