@@ -15,5 +15,5 @@ Each temporal (annual) instance of the core data (flow-properties, flow-objects 
 
 The task of establishing the core database is described on the wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
 
-The Task corresponding to filling the core database is described on the wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
+The Task corresponding to making the core database ready for integrating data of different origins is described on the wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
 
