@@ -7,7 +7,7 @@ Here a few suggestions to facilitate the collaboration within the community:
 *  For chats, discussion and sketches you may also use [Bonsamurais](https://pad.riseup.net/p/bonsamurais)
 *  In order to make the project operational, if possible, it would help to suggest for each task:
       * the technical specifications for developers (e.g. required inputs from other tasks, tools, resources and/or expected outcome/functions deliverables useful for other tasks)
-      * the estimation of work load (in man-hour)
+      * the estimation of work load (in person-hours)
 
 ***
 
@@ -18,7 +18,7 @@ Use the Template below when adding a new task
 
 #### New task name
 - *Priority:* Beta Version = High; Release Candidate = Intermediate; General availability = Low
-- *Estimated man-hour:* ...
+- *Estimated person-hours:* ...
 - *Volunteer(s)/Candidate(s):* ...
 
 *Functional specification:*...
