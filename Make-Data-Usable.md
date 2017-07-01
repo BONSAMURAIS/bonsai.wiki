@@ -21,7 +21,7 @@ Contents
 
 ## Dataset interaction algorithms
 *Priority:* Intermediate;  
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 *Volunteer(s)/Candidate(s):* Stefano Merciai, Jannick Schmidt  
 
 *Description of task:* Algorithms handling the interaction between:
@@ -46,7 +46,7 @@ Contents
 
 ### Uncertainty propagation
 *Priority:* Itermediate;  
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 *Volunteer(s)/Candidate(s):*  
 
 *Description of task:* Algorithms handling the propagation of uncertainty from raw data to calculated/reconciled data and handling conflicts between flow properties arising when data propagate (e.g. wood density; heating values etc. from supplying activity to receiving activity or vice versa) 
@@ -56,7 +56,7 @@ Contents
 ***
 ### Generation of custom geographic data  
 *Priority:* Low  
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 *Volunteer(s)/Candidate(s):* Chris Mutel  
 
 *Description of task:* 
@@ -71,7 +71,7 @@ Example of a [repository](https://bitbucket.org/cmutel/constructive-geometries/o
 ***
 ### Markets and marginal production mixes routines
 *Priority:* Low  
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 *Volunteer(s)/Candidate(s):* Bo, Stefan, Konstantin, Stefano  
 
 *Description of task:* 
@@ -85,7 +85,7 @@ Represent marginal suppliers in matrix form to match SUT.
 
 ## Unit converter
 *Priority:* intermediate;  
-*Estimated man-hour:* ...  
+*Estimated person-hours:* ...  
 
 *Task Description:* 
 Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontology is necessary to perform conversions to standard units (kg) and recognize the types of units (mass, energy, etc) being used.
@@ -107,7 +107,7 @@ The query parser on the triplestore will allow users to query the database to ex
 
 ## Query parser on triplestore
 *Priority:* High;  
-*Estimated man-hour:* 150  
+*Estimated person-hours:* 150  
 *Volunteer(s)/Candidate(s):* Chris Davis  
 
 *Functional specifications:* The query parsel should allow users to query the database to extract the data that will be used for the direct requirement matrix. 
@@ -135,7 +135,7 @@ Demonstrate SPARQL queries on RDF store:
 The natural language interface, also called the footprint query interface, is an Application Programming Interface (API). It should allow users to obtain footprints from a free text search. To allow for more speedy access, the pre-calculated footprints will be stored in a separate database (could be a relational database). The user should be able to ask a simple free text question like "What is best: A match or a lighter?" The interface then will use fuzzy text matching to find the most likely corresponding pre-calculated footprints for a match and a lighter, using default (functional) units. This implies that semi-automatic matching routines will be developed to assist users in matching missing queried objects with the closer proxy available in the database. The result page will provide a visualisation of the product externalities as a percentage of the product’s price. The footprints query system will also be made available through a mobile phone application. 
 
 *Priority:* High  
-*Estimated man-hour:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
+*Estimated person-hours:* 200h according to Eaternity's "Minimal Viable Product" (MVP) (This corresponds to 25 Storypoints (SP) each one corresponding to a day)  
 *Volunteer(s)/Candidate(s):* (preliminary) Manuel Klarmann, Dominik Stefancik, Matthias Munder, Jens Hinkelmann  
 
 #### Beta version:
