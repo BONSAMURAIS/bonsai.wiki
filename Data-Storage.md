@@ -66,6 +66,7 @@ We should use as much as possible the same specifications as in the ecoSpold2 fo
 *  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql). Heed recommendations from the UNEP/SETAC sub-group on LCIA  regionalization (Chris Mutel).
 *  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
 * How to differentiate 0 from non-available data ("not available") in RDF format?
+* *Structured metadata*: Initially, a field is required to distinguish determining products from by-products and wastes. Since the identification of determining products is [algorithm-based](https://consequential-lca.org/clca/determining-or-dependent-co-products/) it may later be possible to make this a non-obligatory field. 
 
 ## Clarification of minimum security issues
 *  *Priority:* High;
