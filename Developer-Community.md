@@ -8,6 +8,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Konstantin Stadler, from NTNU
 *  Manuel Klarmann, from Eaternity
 *  Marie de Saxcé, from 2.-0 LCA consultants
+*  Massimo Pizzol, from Aalborg University
 *  Michele De Rosa, from 2.-0 LCA consultants
 *  Pascal Lesage, from école Polytechnique de Montréal
 *  Radek Lonka, from Norwegian University of Science and Technology, Trondheim
