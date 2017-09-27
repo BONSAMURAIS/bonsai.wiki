@@ -1,23 +1,23 @@
 This wiki is the result of the collective intelligence of a community of developers:  
 *  Andreas Ciroth, from GreenDelta/OpenLCA
-*  Ben Zhu, from TU Delft
-*  Bo Weidema, from Aalborg University
-*  Chris Davis, from University of Groningen
-*  Chris Mutel, from PSI/Brightway
+*  Ben Zhu, TU Delft
+*  Bo Weidema, Aalborg University
+*  Chris Davis, University of Groningen
+*  Chris Mutel, PSI/Brightway
 *  João Rodrigues, Leiden University
-*  Konstantin Stadler, from Norwegian University of Science and Technology, Trondheim
-*  Manuel Klarmann, from Eaternity
-*  Marie de Saxcé, from 2.-0 LCA consultants
-*  Massimo Pizzol, from Aalborg University
-*  Michele De Rosa, from BONSAI/2.-0 LCA consultants
-*  Pascal Lesage, from école Polytechnique de Montréal
-*  Radek Lonka, from Norwegian University of Science and Technology, Trondheim
-*  Richard Wood, from Norwegian University of Science and Technology, Trondheim
-*  Romain Sacchi, from Aalborg University
-*  Stefano Merciai, from 2.-0 LCA consultants
-*  Stefan Pauliuk, from Albert-Ludwigs-Universität Freiburg
+*  Konstantin Stadler, Norwegian University of Science and Technology, Trondheim
+*  Manuel Klarmann, Eaternity
+*  Marie de Saxcé, 2.-0 LCA consultants
+*  Massimo Pizzol, Aalborg University
+*  Michele De Rosa, BONSAI/2.-0 LCA consultants
+*  Pascal Lesage, école Polytechnique de Montréal
+*  Radek Lonka, Norwegian University of Science and Technology, Trondheim
+*  Richard Wood, Norwegian University of Science and Technology, Trondheim
+*  Romain Sacchi, Aalborg University
+*  Stefano Merciai, 2.-0 LCA consultants
+*  Stefan Pauliuk, Albert-Ludwigs-Universität Freiburg
 *  Tomas Navarrete, Luxembourg Institute of Science & Technology
-*  Tom Gloria, from Industrial Ecology
+*  Tom Gloria, Industrial Ecology
 
 Sister initiatives (and state of cooperation):  
 *  [International Society for Industrial Ecology](https://github.com/IndEcol/Dashboard) (some BONSAmurais are members)
