@@ -12,6 +12,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Pascal Lesage, from école Polytechnique de Montréal
 *  Radek Lonka, from Norwegian University of Science and Technology, Trondheim
 *  Richard Wood, from NTNU
+*  Romain Sacchi, from Aalborg University
 *  Stefano Merciai, from 2.-0 LCA consultants
 *  Stefan Pauliuk, from Albert-Ludwigs-Universität Freiburg
 *  Tomas Navarrete, Luxembourg Institute of Science & Technology
