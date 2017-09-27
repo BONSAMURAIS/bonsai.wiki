@@ -9,7 +9,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Manuel Klarmann, from Eaternity
 *  Marie de Saxcé, from 2.-0 LCA consultants
 *  Massimo Pizzol, from Aalborg University
-*  Michele De Rosa, from 2.-0 LCA consultants/BONSAI
+*  Michele De Rosa, from BONSAI/2.-0 LCA consultants
 *  Pascal Lesage, from école Polytechnique de Montréal
 *  Radek Lonka, from Norwegian University of Science and Technology, Trondheim
 *  Richard Wood, from NTNU
