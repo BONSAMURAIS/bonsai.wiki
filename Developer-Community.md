@@ -5,14 +5,14 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Chris Davis, University of Groningen
 *  Chris Mutel, PSI/Brightway
 *  João Rodrigues, Leiden University
-*  Konstantin Stadler, Norwegian University of Science and Technology, Trondheim
+*  Konstantin Stadler, Norwegian University of Science and Technology
 *  Manuel Klarmann, Eaternity
 *  Marie de Saxcé, 2.-0 LCA consultants
 *  Massimo Pizzol, Aalborg University
 *  Michele De Rosa, BONSAI/2.-0 LCA consultants
 *  Pascal Lesage, école Polytechnique de Montréal
-*  Radek Lonka, Norwegian University of Science and Technology, Trondheim
-*  Richard Wood, Norwegian University of Science and Technology, Trondheim
+*  Radek Lonka, Norwegian University of Science and Technology
+*  Richard Wood, Norwegian University of Science and Technology
 *  Romain Sacchi, Aalborg University
 *  Stefano Merciai, 2.-0 LCA consultants
 *  Stefan Pauliuk, Albert-Ludwigs-Universität Freiburg
