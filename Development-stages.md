@@ -10,5 +10,5 @@ The three diagrams below give a graphical representation of the different stages
 
 ***
 ### Interaction Flow diagram
-For another perspective on the software interactions in BONSAI, the below graphical representation contain the same elements as in the above graphs, but with some additional detail on the conceptual structure of the [Direct Requirements Matrix](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) in the RDF-store and the data output side (product footprints and options for contribution analysis):
+For another perspective on the software interactions in BONSAI, the below graphical representation contain the same elements as in the above graphs, but with some additional detail on the conceptual structure of the [Direct Requirements Matrix](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) and the data output side (product footprints and options for contribution analysis):
 [[https://cloud.githubusercontent.com/assets/25056893/23708998/394e4f42-0418-11e7-97fc-e5793a8ae347.png]]
