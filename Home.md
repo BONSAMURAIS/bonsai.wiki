@@ -1,33 +1,37 @@
 [BONSAI network description](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---big-open-network-for-sustainability-assessment-information)   
 [The BONSAI wiki and its contents](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)  
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
+
 ***
+
 You can **Search this Wiki** by first installing a [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 ***
+
 ## BONSAI - Big Open Network for Sustainability Assessment Information - network description
 
 ## The BONSAI wiki
 
-The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
+The BONSAI wiki is an evolving document updated by the developers community and it is therefore the result of a collective effort. It contains a draft description of work packages and tasks, aiming at developing a clear definition of their: 
 
 *  *Functional specifications*: a description of the specific functions that a component must perform. The purposes is to achieve a team consensus on what the program is to achieve before moving to more time-consuming effort of writing source code.
 
 *  *Technical specifications*: a description of the technical requirements to fulfil the function defined by the functional specification, e.g.: software to be used, inputs that can be provided to the software system and how the system responds to those inputs. The purpose is to facilitate the harmonisation of different components and avoid errors due to lack of compatibility and interoperability issues.
 
 The wiki is therefore used to:  
-*  communicate decisions and development issues to the BONSAI developer community;
-*  keep the community constantly aligned and updated;
-*  provide descriptions and links to relevant existing software code and data;
-*  outline the missing parts of the database system, and define and organise tasks and actions to be taken.
+*  identify existing and missing components of the database system, and define and organise tasks;
+*  communicate development issues to the BONSAI developer community;
+*  keep the community constantly aligned and updated on ongoing projects;
+*  provide descriptions and links to relevant existing software code and data.
 
-Tasks are given a priority Level according to the following scale: Required for Beta Version = High; Required for widespread public use = Intermediate; General nice-to-have = Low.
+
+When possible, tasks should be given a priority level according to the following scale: Required for Beta Version = High; Required for widespread public use = Intermediate; General nice-to-have = Low.
 
 ***
-The aim of BONSAI is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
+The aim of the BONSAI network is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
 
-BONSAI is a not-for-profit association, with the aim that all data, software and algorithms to produce “product footprints” are maintained as open source. 
+BONSAI is a not-for-profit organization, with the objective to maintain open access data and open source software and algorithms to produce “product footprints”. 
 
-See below a representation of the BONSAI network as a flow diagram organized in working groups. Additional descriptions are provided on each action areas and Working Groups in the following wiki-pages.  
+The pictures below draft the BONSAI flow diagram according to potential working groups. Additional descriptions are provided for each Working Groups in the following wiki-pages.  
 
 [[https://cloud.githubusercontent.com/assets/25055429/24053303/e7dce542-0b38-11e7-9c2d-b0c4e76219c5.png]]
 *Simplified structure of the BONSAI database. See [Glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) for definitions*
