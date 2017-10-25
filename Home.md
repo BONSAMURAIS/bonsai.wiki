@@ -6,19 +6,6 @@ You can **Search this Wiki** by first installing a [[Google Chrome extension for
 ***
 ## BONSAI - Big Open Network for Sustainability Assessment Information - network description
 
-
-The aim of BONSAI is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
-
-BONSAI is a not-for-profit association, with the aim that all data, software and algorithms to produce “product footprints” are maintained as open source. 
-
-See below a representation of the BONSAI network as a flow diagram organized in working groups. Additional descriptions are provided on each action areas and Working Groups in the following wiki-pages.  
-
-[[https://cloud.githubusercontent.com/assets/25055429/24053303/e7dce542-0b38-11e7-9c2d-b0c4e76219c5.png]]
-*Simplified structure of the BONSAI database. See [Glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) for definitions*
-
-Visit [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
-
-***
 ## The BONSAI wiki
 
 The BONSAI wiki contains description of work packages and tasks, aiming at developing a clear definition of their: 
@@ -36,6 +23,19 @@ The wiki is therefore used to:
 Tasks are given a priority Level according to the following scale: Required for Beta Version = High; Required for widespread public use = Intermediate; General nice-to-have = Low.
 
 ***
+The aim of BONSAI is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
+
+BONSAI is a not-for-profit association, with the aim that all data, software and algorithms to produce “product footprints” are maintained as open source. 
+
+See below a representation of the BONSAI network as a flow diagram organized in working groups. Additional descriptions are provided on each action areas and Working Groups in the following wiki-pages.  
+
+[[https://cloud.githubusercontent.com/assets/25055429/24053303/e7dce542-0b38-11e7-9c2d-b0c4e76219c5.png]]
+*Simplified structure of the BONSAI database. See [Glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) for definitions*
+
+Visit [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
+
+***
+
 ### Contents of the wiki
 
 The following pages are dedicated to the fundamental tasks for the completion of the BONSAI Beta version, a future complete version to be used for testing purposes:
