@@ -64,7 +64,7 @@ A conceptual model describing a procedure for linking [activities](https://githu
 References to existing ontologies:
 *  Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015): "[Toward a Practical Ontology for Socioeconomic Metabolism](http://onlinelibrary.wiley.com/doi/10.1111/jiec.12386/abstract)",  Journal of Industrial Ecology.
 
-*  Weidema, Schmidt, Fantke, and Pauliuk (2017). "On the boundary between economy and environment in Life Cycle Assessment" Forthcoming in International Journal of Life Cycle Assessment.
+*  Weidema, Schmidt, Fantke, and Pauliuk (2017). "On the boundary between economy and environment in Life Cycle Assessment" Forthcoming in International Journal of Life Cycle Assessment. Now published on https://lca-net.com/publications/show/boundary-economy-environment-lca/
 
 *  The schema for OpenLCA is documented [here](http://greendelta.github.io/olca-schema)
 
