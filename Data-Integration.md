@@ -38,7 +38,7 @@ Whenever a new user-suggested class does not have a direct correspondence to one
 
 Property classifications: Since there is no property that is common to all flow-objects or flows, the Direct Requirements Table that is used for producing the Leontief inverse needs to be produced in hybrid units. This requires that for each flow, a property must be defined as the natural property to be used for the hybrid Direct Requirements Table.
 
-[Example of correspondence of classifications] (https://github.com/BONSAMURAIS/bonsai/blob/489be869d079ccef95315bdfac14c9883d7169e4)
+[Example of correspondence between classifications](https://github.com/BONSAMURAIS/bonsai/blob/489be869d079ccef95315bdfac14c9883d7169e4/FAO_vs_EXIOBASE_prod_classification_correspondence.xlsx)
 ***
 ## Version control  
 *  *Priority:* Intermediate
