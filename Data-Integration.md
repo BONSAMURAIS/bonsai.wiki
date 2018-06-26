@@ -16,13 +16,15 @@ The requirements on data will be kept as low as possible to stimulate data suppl
 
 ***
 ## Classifications and correspondence tables
-*  *Priority:* Intermediate
+*  *Priority:* High
 *  *Estimated person-hours:* 100
-*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Chris Davis
+*  *Volunteer(s)/Candidate(s):* Stefano Merciai, Romain Sacchi
 
 *Functional specifications:* The integration of object/activity flow data at many different levels of (dis-)aggregation, within the framework of national supply-use tables, which each may have their own native classification, requires the use and maintenance of correspondence tables that can translate between the different names and classifications of flow-objects, activities and properties. 
 
 To allow continuous development, further disaggregation of the initial classification shall be possible whenever needed to accommodate data that represent a specific part of a lowest–level class. In this way, the classification will develop over time towards increasing detail. A “not classified elsewhere” class, should be available whenever relevant (i.e. when the existing classes are not logically exhaustive). This will also allow establishing correspondence between classifications with overlapping definitions. For example, a class X in one classification covering items A and B and a class Y in another classification covering items B and C can be matched by defining separate classes for A, B and C, so that class X can be expressed as an aggregated class of A and B and class Y an aggregated class of B and C. 
+
+A well-functioning interface for the classification shall allow to identify where in the existing database any newly supplied datapoint belongs, in terms of the three core data identifiers (flow-objects, activities and properties). This can either occur as an automated matching of its identifiers with existing lowest-level or aggregated classes for each of these identifiers, or when this matching fails, as a manual addition of the missing identifiers as a new lowest-level or aggregated class with indication of the relationship between the new class and the pre-existing classes.  
 
 As far as possible, freedom shall be kept in meaning and definitions. Example: "Waste" can be defined (and tagged) in different ways by different users. Best practice will be to avoid using such terms in classifications and instead apply a flexible definition that relates to properties, which is then used as an identifier, e.g., using price as identifier for waste: waste when negative, and positive when it is a by-product.
 
@@ -32,7 +34,12 @@ Classification of flow-objects beyond products (i.e. for flows outside the techn
 
 Activity classifications: For human activities, it would be natural to start from the [ISIC Rev. 4](http://unstats.un.org/unsd/cr/registry/regcst.asp?Cl=27), and add classes from classifications in current use by national statistical agencies, adding also market activity datasets (in the ecospold format, the name of such datasets will begin with “market for …” referring to the commodity name) and import, export and re-export activities (in the ecospold format, the name of such datasets will be identical to the commodity name but with the additions “, import[ from X]”, “, export[ to X]” and “, re-export[ to X]” where the content of the square brackets is optional and X signifies the geography of origin or destination, respectively. For activities beyond the technosphere, the environmental mechanisms modelled by current impact assessment methods should be covered, including those in currently applied fate models, exposure models and effect models. 
 
-*Technical specifications:* Users should be allowed to add their own classifications. Assistance for automatic creation of correspondence to the existing classification should be developed. Check if we can integrate features from existing reconciliation tools, e.g. [OpenRefine](https://github.com/OpenRefine) (particularly the clustering tools, see especially [Clustering in depth](https://github.com/OpenRefine/OpenRefine/wiki/Clustering-In-Depth)).
+*Technical specifications:* 
+For each of the three core data identifiers one classification shall be maintained as the time-stamped BONSAI base classification. 
+
+For flow-objects, activities and properties the base classification develops continuously when a class instance is further disaggregated. In addition to the base classification, synonyms for class instances and aggregated classes shall be stored and be searchable, allowing to match the identifiers of any newly supplied datapoint to either a base class, an aggregated class, or a synonym for either of these. Language variants may be treated as synonyms with a language tag.    
+
+Users should be allowed to add their own classifications. Assistance for automatic creation of correspondence to the existing classification should be developed. Check if we can integrate features from existing reconciliation tools, e.g. [OpenRefine](https://github.com/OpenRefine) (particularly the clustering tools, see especially [Clustering in depth](https://github.com/OpenRefine/OpenRefine/wiki/Clustering-In-Depth)).
 
 Whenever a new user-suggested class does not have a direct correspondence to one or more existing classes, the user is required to identify an existing class to which the newly suggested class is a sub-class.
 
