@@ -47,7 +47,7 @@ Whenever a new user-suggested identifier instance does not have a direct corresp
 
 Property classifications: Since there is no property that is common to all flow-objects or flows, the Direct Requirements Table that is used for producing the Leontief inverse needs to be produced in hybrid units. This requires that for each flow-object, a property must be defined as the natural property to be used for the hybrid Direct Requirements Table.
 
-Obviously, when data are supplied from many different sources, the same name may be used with different semantic meaning. Thus, even a direct naming match between the identifiers of a new datapoint and any existing class does not guarantee that the datapoint is indeed correctly identified. The automatic matchings, both exact and fuzzy, should therefore be part of the issued manually reviewed in the subsequent ([review procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review)). 
+Obviously, when data are supplied from many different sources, the same name may be used with different semantic meaning. Thus, even a direct naming match between the identifiers of a new datapoint and any existing class does not guarantee that the datapoint is indeed correctly identified. The automatic matchings, both exact and fuzzy, should therefore be part of the issued manually reviewed in the subsequent [review procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review). 
 
 ([Example of correspondence between classifications](https://github.com/BONSAMURAIS/bonsai/blob/master/Correspondences_table_example_1.ipynb))
 ***
