@@ -37,6 +37,7 @@ Activity classifications: For human activities, it would be natural to start fro
 Obviously, when data are supplied from many different sources, the same name may be used with different semantic meaning. Thus, even a direct naming match between the identifiers of a new datapoint and any existing class does not guarantee that the datapoint is indeed correctly identified. The automatic matchings, both exact and fuzzy, should therefore be part of the issued manually reviewed in the subsequent [review procedures](https://github.com/BONSAMURAIS/bonsai/wiki/Ensure%20Data%20Quality#data-review). 
 
 *Technical specifications:* 
+
 _Managing classifications:_
 For each of the three core data identifiers (flow-objects, activities and properties) one classification shall be maintained as the time-stamped BONSAI base classification. 
 
