@@ -1,9 +1,11 @@
 *Please insert new items in alphabetic order. Thank you.*
 
 #### Activity:  
-Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance. Synonym used outside of BONSAI context: Process.
+Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance. Synonym used outside of BONSAI context: Process. This is one of the identifying dimensions of a datapoint (and the database).
 #### API:  
 An Application Programming Interface is a set of subroutine definitions, protocols, and tools for building software for communication between separate software components.
+#### Balanceable property:
+A [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). This is one of the identifying dimensions of a datapoint (and the database).
 #### Core data:  
 Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) in the core database.  
 #### Core database:
@@ -25,7 +27,7 @@ A [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-prope
 #### Flow:  
 Causal, directional exchange of a flow-object between two [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
 #### Flow-object:  
-Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock). 
+Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock). This is one of the identifying dimensions of a datapoint (and the database).
 #### Flow-properties:  
 [Properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property) of flows. This includes balanceable properties, properties for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). Other flow-properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while others may vary and therefore need to be recorded with the specific flow.  
 #### Impact:  
@@ -35,7 +37,7 @@ A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bons
 #### Location:  
 Geographical point, line or face.  
 #### Macro-economic scenario:  
-Socioeconomic metadescription/narrative that is used to produce internally consistent instances of [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) for future time periods. In the [ecoinvent terminology](http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf), it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this data represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, but forecasting needs to be stored with the additional scenario name or tag that corresponds to it.
+Socioeconomic metadescription/narrative that is used to produce internally consistent instances of [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) for future time periods. In the [ecoinvent terminology](http://www.ecoinvent.org/files/dataqualityguideline_ecoinvent_3_20130506.pdf), it is a specification of the surrounding narrative that the modelling fits into (not a version issue). It is the identifier that allows to express e.g. that this data represents Amsterdam in 2 years with less growth, and then another scenario represents Amsterdam in 2 years with other conditions. Raw data are always in the past, but forecasting needs to be stored with the additional scenario name or tag that corresponds to it. The macro-economic scenario is one of the identifying dimensions of a datapoint (and the database).
 #### Metadata:  
 Any attribute/description of a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) that is _not_ necessary to define a [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) (e.g. copyright holder, data source, ...), i.e. everything which is not the number, unit, uncertainty or necessary identifier of a datapoint. Complement to the [core data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#core-data).   
 #### Product:  
