@@ -4,6 +4,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Bo Weidema, Aalborg University
 *  Chris Davis, University of Groningen
 *  Chris Mutel, PSI/Brightway
+*  Cyril Francois, Université Grenoble Alpes
 *  João Rodrigues, Leiden University
 *  Konstantin Stadler, Norwegian University of Science and Technology
 *  Manuel Klarmann, Eaternity
