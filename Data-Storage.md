@@ -46,13 +46,13 @@ Amount
 Unit  
 Uncertainty  
 Property-relation  
-*  The 6 identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
+*  The 6 (or 7) identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
       [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
       [Flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object)  
       [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
       [Location](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location)  
       Time  
-      [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)
+      [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)  
       [Provenance status](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#provenance-status)
 *  [Metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata):  
      Author  
@@ -61,9 +61,9 @@ Property-relation
      Free text  
 
 *Technical specifications:*
-We should use as much as possible the same specifications as in the ecoSpold2 format and generally accepted standards.
+We should use as much as possible the same specifications as in the [ecoSpold2 format](https://www.ecoinvent.org/data-provider/data-provider-toolkit/ecospold2/ecospold2.html) and generally accepted standards, using as far as possible generally used [ontologies](https://en.wikipedia.org/wiki/Ontology_(information_science)). 
 *  *Units*: Units types and unit conversions shall be defined. Possibly use: [QUDT (Quantity, Unit, Dimension and Type ontology)](http://www.qudt.org/). Particular attention should be paid to currency conversions because currency values change over time (inflation-correction) and currency exchange rates exist in both nominal and purchasing power corrected versions. Different valuations (basic price, producers' price, purchasers' price) may be seen as a unit issue or as different (but related) properties. 
-*  [*Properties*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property): Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It may be useful to distinguish between balanceable properties (properties for which the sum for all input flows must equal the sum for all output flows, such as dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other (non-balanceable) properties (e.g. feedstock yields, lifetime, heating values, biodegradability).
+*  [*Properties*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property): Numerical properties should remain flexible in relation to what they refer to (e.g. mass per flow unit or mass per unit output of the activity) to avoid locking in to a specific data format. It is useful to distinguish between two types of properties: balanceable properties (properties for which the sum for all input flows must equal the sum for all output flows, such as dry mass, wet mass, water mass, elemental mass, monetary value, person-time) and other (non-balanceable) properties (e.g. feedstock yields, lifetime, heating values, biodegradability), since the former type is an identifying dimension of the datapoints.
 *  *Time*: We follow - for the time being - the limitation of [ecoinvent](http://www.ecoinvent.org/) to only accept datapoints that cover a time period of minimum 1 year. Possibly use [OWL Time (time ontology)](http://www.isi.edu/~hobbs/owl-time.html).
 *  [*Location*](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location): Possibility to use [GeoSPARQL (geospatial ontology)](http://www.opengeospatial.org/standards/geosparql). Heed recommendations from the UNEP/SETAC sub-group on LCIA  regionalization (Chris Mutel).
 *  *Author and provenance*: How data is generated? where did it come from? how was it processed? etc. Possibility to use [PROV](http://www.w3.org/TR/prov-overview/), [Dublin Core](http://dublincore.org/), [PROV](http://www.w3.org/TR/prov-overview/), [VoID](http://www.w3.org/TR/void/), [SKOS](http://www.w3.org/2004/02/skos/)
