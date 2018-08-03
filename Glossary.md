@@ -9,7 +9,7 @@ Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#
 #### Core database:
 The core database can be described as a triplestore, containing data (amounts, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Activities, flow-objects and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
 #### Datapoint: 
-Quantification of a specific property of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) or [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow); geographically and temporally specified. Has amount, unit and uncertainty, and [property-relation](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property-relation).  
+Quantification of an observation for a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) for a specific property of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object); geographically and temporally specified. Has amount, unit and uncertainty, and [property-relation](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property-relation).  
 #### Digital object:
 A bitstream described by metadata and referenced and identified by a persistent identifier.
 #### Direct Requirements Table: 
@@ -47,7 +47,7 @@ System of consecutive and interlinked [activities](https://github.com/BONSAMURAI
 #### Production function:  
 The inputs and outputs of an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), given per product output.  
 #### Property:  
-Attributes/characteristics of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow). 
+Attributes/characteristics of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow). Note that this is different from an [RDF property](https://www.w3.org/TR/rdf11-primer/), which is the predicate of a data triple.
 #### Property-relation:
 The amount and ID of the [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) to which the amount of a datapoint should be seen as proportional to. For example, a flow of a specific amount of CO2 from an activity may be related to another flow of this activity (e.g. 1 km) or to a time period (it may for example be the annual flow from this activity). 
 #### Raw data:  
