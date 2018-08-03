@@ -44,14 +44,16 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 *  [Datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
 Amount  
 Unit  
-Uncertainty  
+Uncertainty
+Property-relation  
 *  The 6 identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
       [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
       [Flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object)  
       [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
       [Location](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location)  
       Time  
-      [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)   
+      [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)
+      [Provenance status](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#provenance-status)
 *  [Metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata):  
      Author  
      Provenance  
