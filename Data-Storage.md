@@ -44,7 +44,7 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 *  [Datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
 Amount  
 Unit  
-Uncertainty
+Uncertainty  
 Property-relation  
 *  The 6 identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
       [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
