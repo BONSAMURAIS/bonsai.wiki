@@ -38,14 +38,14 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
 ## Specify minimum core data and metadata formats
 *  *Priority:* High;
 *  *Estimated person-hours:* 70
-*  *Volunteer(s)/Candidate(s):* Cyril François, professional data management service providers
+*  *Volunteer(s)/Candidate(s):* @cfrancois7 Cyril François, professional data management service providers
 
 *Functional specifications:* Provide further specifications for the formats of:  
 *  [Datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
-Amount  
-Unit  
-Uncertainty  
-Property-relation  
+   - Amount  
+   - Unit  
+   - Uncertainty  
+   - Property-relation  
 *  The 6 (or 7) identifying data dimensions of each [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
       [Activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity)  
       [Flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object)  
