@@ -51,7 +51,7 @@ Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was develope
    - [Flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object)  
    - [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property)  
    - [Location](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location)  
-      Time  
+   -  Time  
    - [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)  
    - [Provenance status](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#provenance-status)
 *  [Metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata):  
