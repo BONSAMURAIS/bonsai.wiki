@@ -15,25 +15,17 @@ This page describes the tasks related to establishing the data storage of BONSAI
 
 The argument for using the [RDF](https://www.w3.org/TR/rdf11-primer/) triple format (subject - predicate - object) and storing data as separate datapoints ([flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow)) is that this provides the largest flexibility in designing data structures, which is not the case in relational or object based data structures. At the same time, the format can be interpreted by a computer, which is not the case with raw data (plain text). The RDF format (subject - predicate - object) can be used to relate a subject to an object through the predicate, e.g., "Production of 1 kg steel - has input of - 2 kg coal". Such triples combined create a graph of data that has no predetermined boundaries. The graph is also not limited by any predetermined structure beyond the structure of a triple. This is a crucial feature of the RDF format. The creator of the graph is not required to know the resulting data structure before starting to add information to it. Metadata can be stored as [graphs](https://en.wikipedia.org/wiki/Named_graph) and as [property paths queries](https://jena.apache.org/documentation/query/property_paths.html). These allow traversing a network of facts until some sort of terminating condition is met.
 
-Each flow-object dimension must have only one unit type. One balanceable flow-object property must be defined as the natural property for each flow-object.
+For another example of RDF database development see [Bio2RDF](https://github.com/bio2rdf/bio2rdf-scripts/wiki).
 
 To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrices) needs to be stored.
 
+In the longer run, it may be considered to place the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see [IPLD](https://ipld.io/) and https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 ). A parallel that focus more on social media data is [SOLID](https://solid.mit.edu/).
+
 *Technical specifications:*
 
-A potential data management service for this purpose is CKAN (Comprehensive Knowledge Archive Network). It is a data management system that provides tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses:
+An option is to use the tools of the [SDMX community](https://sdmx.org/), which is sponsored and used by UN, the World Bank, EUROSTAT, OECD, and others, and is specially developed for exchange and sharing of open data and metadata among these organisations. The [tools](https://sdmx.org/?page_id=4500), which all have as basis the ISO 17369 [SDMX standard](https://sdmx.org/?page_id=5008), are provided by the developers of this standard. Probably the most relevant in this context is the [Fusion Registry](https://metadatatechnology.com/), which contains all that is needed to set up a management system for distributed data. Support contracts are available from [MetaData Technology Ltd](https://metadatatechnology.com/).
 
-*  RDF (Resource Description Framework)
-
-*  SPARQL (SPARQL Protocol and RDF Query Language): The query language of the Semantic Web. A variety of systems exist that use mapping strategies between RDF and relational models to expose relational data to SPARQL queries.
-
-*  OWL (Web Ontology Language): The schema language, or knowledge representation (KR) language, of the Semantic Web. OWL enables you to define concepts composably so that these concepts can be reused as much and as often as possible. Composability means that each concept is carefully defined so that it can be selected and assembled in various combinations with other concepts as needed for many different applications and purposes.
-
-For another example of RDF database development see [Bio2RDF](https://github.com/bio2rdf/bio2rdf-scripts/wiki).
-
-Another example that fulfils the triple store requirements is: http://graphql.org
-
-Consider placing the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 )
+Another option is to use for this purpose a data management service like CKAN (Comprehensive Knowledge Archive Network). CKAN is a data management system that provides tools to streamline publishing, sharing, finding and using data. The cKan API (Application Programming Interface) uses RDF (Resource Description Framework), SPARQL (SPARQL Protocol and RDF Query Language), and OWL (Web Ontology Language).
 
 ## Specify minimum core data and metadata formats
 *  *Priority:* High;
@@ -74,22 +66,10 @@ We should use as much as possible the same specifications as in the [ecoSpold2 f
 ## Clarification of minimum security issues
 *  *Priority:* High;
 *  *Estimated person-hours:* 5
-*  *Volunteer(s)/Candidate(s):* Marie de Saxcé, ckan
+*  *Volunteer(s)/Candidate(s):* 
 
 *Description of task:* 
-NOTE: This description needs to be complemented on topics such as access control, access monitoring, nefarious code injection, and other relevant security issues.
-*  The Web and DB can be on same server but we recommend separation for security reasons so DB is not publicly available.
-*  As well as the production servers above we would also recommend creating a staging environment so any new development work can be tested prior to deploying to the live environment. This staging environment can use lower specification hardware but the configuration should obviously mirror the production environment.
-
-*Technical specifications:* cKan recommends a city level portal with lower traffic levels:
-*  2 * Servers with 2GB of RAM (Web and DB/solr)
-*  80GB hard drive on both. (You may want more storage on the Web server if you intend to do a lot of file storage)
-*  Dual core processors
-
-*  And for the software requirements, ckan recommends: 
-      * Ubuntu 14.04 64bit (deb package available). Redhat/Centos have also been tested and all main linux distributions should work.
-      * For the Web server: Apache, Nginx, for https and caching, Python 2.7.x
-      * For the DB server: Tomcat/Jetty + Solr, Postgres 9.3 
+This description needs to cover topics such as access control, access monitoring, nefarious code injection, and other relevant security issues.
 
 ## Specify storage of source code
 *  *Priority:* Done
