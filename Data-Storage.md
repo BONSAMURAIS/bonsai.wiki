@@ -19,7 +19,7 @@ The argument for using the [RDF](https://www.w3.org/TR/rdf11-primer/) triple for
 
 For another example of RDF database development see [Bio2RDF](https://github.com/bio2rdf/bio2rdf-scripts/wiki).
 
-To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrices) needs to be stored.
+To apply e.g. contribution analysis on the calculated footprints, not only raw data need to be stored, but also the linked data (the Direct Requirements Matrices) needs to be stored. In addition to the RDF stores, other database formats can be used when speed of search and calculation makes this desirable.
 
 In the longer run, it may be considered to place the triple-store on [IPFS](https://ipfs.io/). IPFS was developed out of http://dat-data.com - where the second focuses specifically on scientific data (see [IPLD](https://ipld.io/) and https://github.com/ipfs/faq/issues/119 and the discussion near the end of https://github.com/ipfs/ipfs/issues/36 ). A parallel that focus more on social media data is [SOLID](https://solid.mit.edu/).
 
@@ -49,7 +49,6 @@ The latter allows the full use of the tools of the [SDMX community](https://sdmx
    - [Location](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#location)  
    -  Time  
    - [Macro-economic scenario](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#macro-economic-scenario)  
-   - [Provenance status](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#provenance-status)
 *  [Metadata](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#metadata):  
    - Author  
    - Provenance  
@@ -91,6 +90,3 @@ This description needs to cover topics such as access control, access monitoring
 *Functional specifications:* Although product footprints may be produced on the fly from the the Direct Requirements Matrix, the calculated footprints may need to be stored (temporarily) to allow more speedy access.
 
 *Technical specifications:* Provide a store for calculated [product footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) in a form that makes them quickly accessible for web-queries, e.g. as csv files.
-
-
-
