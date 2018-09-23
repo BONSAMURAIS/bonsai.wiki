@@ -9,9 +9,9 @@ A [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-prope
 #### Core data:  
 Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) in the core database.  
 #### Core database:
-The core database can be described as a triplestore, containing data (quantities, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Activities, flow-objects and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
+The core database can be described as a triplestore, containing data (numbers, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Activities, flow-objects and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
 #### Datapoint: 
-Quantification of an observation for a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) for a specific [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object); geographically and temporally specified. Has quantity, unit and uncertainty, and [property-relation](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property-relation).  
+Quantification of an observation for a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) for a specific [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object); geographically and temporally specified. Has number, unit and uncertainty, and [property-relation](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property-relation).  
 #### Digital object:
 A bitstream described by metadata and referenced and identified by a persistent identifier.
 #### Direct Requirements Table: 
@@ -33,7 +33,7 @@ Entity that is able to be exchanged between two activities, produced or consumed
 #### Impact:  
 Causal, directional relationship between an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and an environmental issue of concern.  
 #### Leontief Inverse:  
-A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), representing the quantity of production volume of each activity in a [product system](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-system) that is required in order for this product system to produce one unit of each of the flow-objects in this table. The Leontief inverse is calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) that represents the product system.  
+A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), representing the production volume of each activity in a [product system](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-system) that is required in order for this product system to produce one unit of each of the flow-objects in this table. The Leontief inverse is calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) that represents the product system.  
 #### Location:  
 Geographical point, line or face.  
 #### Macro-economic scenario:  
