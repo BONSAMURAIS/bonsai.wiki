@@ -3,7 +3,6 @@ This page describes the tasks of the working groups responsible for making BONSA
 Contents  
 [Product System Algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#product-system-algorithms)  
 * [Datasets interaction algorithms](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#dataset-interaction-algorithms)  
-* [Unit converter](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#unit-converter)  
 * [Uncertainty propagation](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#uncertainty-propagation)  
 * [Generation of custom geographic data](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#generation-of-custom-geographic-data)  
 * [Markets and marginal production mixes routines](https://github.com/BONSAMURAIS/bonsai/wiki/Make%20Data%20Usable#markets-and-marginal-production-mixes-routines)   
@@ -17,7 +16,7 @@ Contents
 
 
 # Product System Algorithms
-[Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) are calculated by multiplying the impacts from each activity in the database by a vector of scaling factors. These scaling vectors (collectively known as the [Leontief inverse](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#leontief-inverse)) can be calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). A Direct Requirements Table is constructed from a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) ([raw data](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#raw-data)) by applying product system algorithms (collectively described as a [system model](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model)) for filling of data gaps, handling of constraints, elimination of by-products, and activity-specific and system-wide balancing of all balanceable properties. The product system algorithms shall guarantee mass-balanced systems and provide comparable “product footprints”. Mis-balances are initially stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow. All applied algorithms are documented and stored under open-source license.  
+[Product Footprints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-footprint) are calculated by multiplying the impacts from each activity in the database by a vector of scaling factors. These scaling vectors (collectively known as the [Leontief inverse](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#leontief-inverse)) can be calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). A Direct Requirements Table is constructed from a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) by applying product system algorithms (collectively described as a [system model](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#system-model)) for filling of data gaps, handling of constraints, elimination of by-products, and activity-specific and system-wide balancing of all balanceable properties. The product system algorithms shall guarantee product systems that are balanced physically and economically and provide comparable “product footprints”. Mis-balances are initially stored as work-items, minimising the use of re-balancing algorithms and postponing them to the end of the workflow. All applied algorithms are documented and stored under open-source license.  
 
 ## Dataset interaction algorithms
 *Priority:* Intermediate;  
@@ -80,25 +79,6 @@ Routines for markets and marginal production mixes. Identify marginal suppliers 
 *Technical specifications:* 
 Implement validations required to deal with all possible co-production situations. 
 Represent marginal suppliers in matrix form to match SUT. 
-
-***
-
-## Unit converter
-*Priority:* intermediate;  
-*Estimated person-hours:* ...  
-
-*Task Description:* 
-Raw data may be in mixed units (e.g. monetary, physical, energy). A units ontology is necessary to perform conversions to standard units (kg) and recognize the types of units (mass, energy, etc) being used.
-
-*Technical specifications:*
-(needs to be edited)
-  * Use property information to estimate from e.g. monetary to physical/energy layer, the property would give the conversion factor (0.1 EUR/MJ electricity from wind)
-  * User may submit "patch" to existing data or data that needs to be validated into the existing schema in order to be incorporated.
-  * Conversion Factors, property relations. These could be filtered based on the level of detail - search for the industrial sector, then see if specific country is matched, then year. In practice, the SPARQL OPTIONAL with SORT could be used for this - this would prioritize conversion factors that have the most amount of filled data in detail. 
-     * Attributes - like assumptions (Dry matter content - transfer coefficients, HHV, grade of ores, supplemental clarifying information). 
-     * Extra supporting information to aid with balancing (originating activity -> consuming activity);
-     * Macroeconomic data that gives information about how the flows should add up e.g. Country GDP;
-   * In principle, the property information should be tied with knowledge about classifications. 
 
 ***
 # Data access
