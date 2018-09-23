@@ -153,7 +153,7 @@ Data updates and adding new data points: Potential to assign tasks to Master stu
 
 # Data Provider Interface
 
-This working Group should allow for data upload. A data format template will be specified to allow users to add data into the RDF store. To further integrate the new data in the existing RDF store, the template will have to specify the 6 dimensions (Activity, Flow-object, Property, Time, Location, Macro-economic scenario) corresponding to each datapoint. This way, for example, if the data provided is region-specific when the database only contains country-specific data, then the parser should be able to “relocate” the dataset within the RDF store using the pre-established correspondence tables.   
+This working Group should allow for data upload. A data format template will be specified to allow users to add data into the RDF store. To further integrate the new data in the existing RDF store, the template will have to specify the 6 dimensions (Activity, Flow-object, Flow-property, Time, Location, Macro-economic scenario) corresponding to each datapoint. This way, for example, if the data provided is region-specific when the database only contains country-specific data, then the parser should be able to “relocate” the dataset within the RDF store using the pre-established correspondence tables.   
 
 ## Data upload template
 *  *Priority:* High;
