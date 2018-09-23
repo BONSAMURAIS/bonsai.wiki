@@ -33,7 +33,7 @@ Entity that is able to be exchanged between two activities, produced or consumed
 #### Impact:  
 Causal, directional relationship between an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and an environmental issue of concern.  
 #### Leontief Inverse:  
-A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), representing the extent of each activity in a [product system](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-system) that is required in order for this product system to produce one unit of each of the flow-objects in this table. The Leontief inverse is calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) that represents the product system.  
+A matrix of scaling factors for [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), representing the quantity of production volume of each activity in a [product system](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-system) that is required in order for this product system to produce one unit of each of the flow-objects in this table. The Leontief inverse is calculated by matrix inversion of the [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table) that represents the product system.  
 #### Location:  
 Geographical point, line or face.  
 #### Macro-economic scenario:  
