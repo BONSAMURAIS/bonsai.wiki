@@ -25,6 +25,8 @@ In the longer run, it may be considered to place the triple-store on [IPFS](http
 
 *Technical specifications:*
 
+Since RDF is an abstract syntax, the triples need to be serialised in a concrete RDF syntax. As default syntax, we use [JSON-LD](https://www.w3.org/TR/json-ld/). For exchange of large amounts of RDF and for processing with line oriented tools, [N-triples](http://www.w3.org/TR/n-triples/) may also be relevant. [RDF Translator](https://rdf-translator.appspot.com/) provides a conversion tool between the different serialisations.
+
 Several database management systems exist for RDF. The currently most widely used is [Apache Jena](http://jena.apache.org/). An alternative to Apache Jena that has been considered is the open data management service [CKAN](https://ckan.org/) (Comprehensive Knowledge Archive Network). CKAN is built with Python on the backend and Javascript on the frontend, and uses The Pylons web framework and SQLAlchemy as its ORM. Its database engine is PostgreSQL and its search is powered by SOLR. See the [EUDAT funded assessment](http://ceur-ws.org/Vol-1536/paper5.pdf) of CKAN vs. Apache Jena.
  
 There are also many [converters for external data to RDF](https://www.w3.org/wiki/ConverterToRdf), some of the most relevant are [CSV2RDF](https://www.w3.org/TR/csv2rdf/) for tabular data, [D2RQ](http://d2rq.org/) for relational database data, and [XSLT](https://www.w3.org/community/rax/wiki/XML_to_RDF_Transformation_processes_using_XSLT) for XML formatted data.
