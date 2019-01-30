@@ -25,4 +25,6 @@
 
 **[FAQ](FAQ)**
 
+**[Hackathon 2019](Hackathon-2019-planning)**
+
 [Good Wiki Editing Practice](Good-Editing-Practice)
