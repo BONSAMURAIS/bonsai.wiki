@@ -6,6 +6,10 @@ We have reserved multiple spots for outside participants, and we invite students
 
 To apply to join us in Barcelona, or to work during the hackathon remotely, [please fill out the following form](https://docs.google.com/forms/d/e/1FAIpQLScZPRSCMMhtFT8VfKsnjarC0RxIDAWS78ri7rcNuIT-hETDGA/viewform?usp=sf_link).
 
+# Schedule (preliminary)
+
+https://github.com/BONSAMURAIS/bonsai/blob/master/hackathon-2019-agenda.md
+
 # Currently confirmed participants
 
 * Chris Mutel (BONSAI)
