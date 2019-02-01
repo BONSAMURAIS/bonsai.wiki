@@ -24,9 +24,9 @@ https://github.com/BONSAMURAIS/bonsai/blob/master/hackathon-2019-agenda.md
 
 Here is a rough breakdown on how this money will be spent:
 
-Meeting room: 250 €/day
-Hotel: 100 €/person/day
-Travel: 300 €/person
-Expenses (mostly food): 60 €/person/day
+* Meeting room: 250 €/day
+* Hotel: 100 €/person/day
+* Travel: 300 €/person
+* Expenses (mostly food): 60 €/person/day
 
 With this budget, we could pay for 8 participants.
