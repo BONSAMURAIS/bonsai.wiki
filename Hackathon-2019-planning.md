@@ -12,11 +12,19 @@ https://github.com/BONSAMURAIS/bonsai/blob/master/hackathon-2019-agenda.md
 
 # Currently confirmed participants
 
+## In Barcelona
+
 * Chris Mutel (BONSAI)
 * Bo Weidema (BONSAI)
 * Tomas Navarrete (BONSAI)
 * Matteo Lissandrini (Aalborg)
 * Rutger Schurgers (PRé)
+
+## Working remotely
+
+* Miguel Remolona (Univ. Philippines Diliman)
+* Brandon Kuczenski (UCSB)
+* Massimo Pizzol (Aalborg)
 
 # Budget
 
