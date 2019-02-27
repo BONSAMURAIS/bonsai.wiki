@@ -1,13 +1,11 @@
-Here a few suggestions to facilitate the collaboration within the community:
+We would like to extend participation to the highest possible number of developers from diverse backgrounds. Everybody should be able to understand the content of the wiki or find links to documents where concepts are better explained. Here a few suggestions to ensure the wiki effectively serves it's [purpose](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki):
 
-*  Write in a simple language; give sentences a clear and simple structure, making them complete and easy to read. Use acronymes after having defined them and/or added to the glossary;
-*  Contributions to the [Discussions](open_discussions), to answer [FAQ](faq) and to add/edit the definition of key terms in the Glossary are very welcome; 
-*  We would like to extend the participation to the highest possible number of developers, which may have very different (and helpful) backgrounds. Thus, a basic principle is that everybody should be able to understand the content of the wiki or find links to documents where concepts are better explained;
-*  Write topics/tasks under the appropriate **Working Group** (WG) and **Work Package** (WP) under each WG. Tasks concerning more than a WG are listed under "Core Database Architecture" (CDA)
+*  Write sentences with simple structures and vocabuluary
+*  Add terms to the [glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) and use acronyms where necessary
+*  Question and answer contributions are welcome in the [FAQ](https://github.com/BONSAMURAIS/bonsai/wiki/FAQ)
 *  For chats, discussion and sketches you may also use [Bonsamurais](https://pad.riseup.net/p/bonsamurais)
-*  In order to make the project operational, if possible, it would help to suggest for each task:
-      * the technical specifications for developers (e.g. required inputs from other tasks, tools, resources and/or expected outcome/functions deliverables useful for other tasks)
-      * the estimation of work load (in person-hours)
+
+*  Write topics/tasks under the appropriate **Working Group** (WG) and **Work Package** (WP) under each WG. Tasks concerning more than a WG are listed under [Core Database](https://github.com/BONSAMURAIS/bonsai/wiki/Core-Database)
 
 ***
 
@@ -21,15 +19,12 @@ Use the Template below when adding a new task
 - *Estimated person-hours:* ...
 - *Volunteer(s)/Candidate(s):* ...
 
-*Functional specification:*...
+*Functional specification:* ...
 
-*Technical specification:*...
-
-***
-For questions and discussions, to make the issue more visible, write it in [FAQ](faq) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG,WP and TASK first.
+*Technical specification:* ...
 
 ***
-> On the Discussion page, please give a number to each topic and refer to specific Working Group (WG) and Work PAckage (WP) or Core Database Architecture (CDA) in order to contextualize the discussion. Follow the format below:*
-Specify working package or CDA issue.
+For questions and discussions, to make the issue more visible, write it in [FAQ](https://github.com/BONSAMURAIS/bonsai/wiki/FAQ) or [Bonsamurais](https://pad.riseup.net/p/bonsamurais) specifying WG, WP and Task.
 
-
+***
+> On the Discussion page, please give a number to each topic and refer to specific WG and WP or Core Database in order to contextualize the discussion. 
