@@ -1,13 +1,7 @@
 
-**[Home](Home)**
+[Home](Home)
 
 [Development stages](Development-stages)
-
-[Developer community](Developer-Community)  
-
-[License and license issues](Licenses)
-
-**[Glossary](Glossary)**
 
 **[Core Database](Core-Database)**
 
@@ -15,16 +9,22 @@
 
 *  [Data integration](Data-Integration)
 
-**[Work Packages](Working-Packages)**
+**[Work packages](Working-Packages)**
 
-*  [Harvest Data](Harvest-Data)
+*  [Harvest data](Harvest-Data)
 
-*  [Ensure Data Quality](Ensure-Data-Quality)
+*  [Ensure data quality](Ensure-Data-Quality)
 
-*  [Make Data Usable](Make-Data-Usable)
+*  [Make data usable](Make-Data-Usable)
 
-**[FAQ](FAQ)**
+[Hackathon 2019](Hackathon-2019-planning)
 
-**[Hackathon 2019](Hackathon-2019-planning)**
+[Developer community](Developer-Community)  
 
-[Good Wiki Editing Practice](Good-Editing-Practice)
+[License issues](Licenses)
+
+[Glossary](Glossary)
+
+[FAQ](FAQ)
+
+[Good wiki editing practice](Good-Editing-Practice)
