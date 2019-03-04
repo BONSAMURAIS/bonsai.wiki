@@ -20,6 +20,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Stefan Pauliuk, Albert-Ludwigs-Universität Freiburg
 *  Tomas Navarrete, Luxembourg Institute of Science & Technology
 *  Tom Gloria, Industrial Ecology
+*  Tom Millross, no present affiliation
 
 Sister initiatives (and state of cooperation):  
 *  [International Society for Industrial Ecology](https://github.com/IndEcol/Dashboard) (some BONSAmurais are members)
