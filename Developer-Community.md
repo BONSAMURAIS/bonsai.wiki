@@ -12,6 +12,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Massimo Pizzol, Aalborg University
 *  Matteo Lissandrini, Aalborg University
 *  Michele De Rosa, BONSAI/2.-0 LCA consultants
+*  Miguel F. Astudillo, 2.-0 LCA consultants
 *  Pascal Lesage, école Polytechnique de Montréal
 *  Radek Lonka, Norwegian University of Science and Technology
 *  Richard Wood, Norwegian University of Science and Technology
