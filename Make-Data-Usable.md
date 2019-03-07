@@ -98,7 +98,8 @@ For practicality and speed, it may be preferable to place a [Solr](http://lucene
 
 #### Beta-version:  
 * Extract data from SUT, using graphical user interface with pre-defined queries.
-* It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)  
+* It should be possible to filter data by license type, in order to look only for open-source information, or only data by a particular user (include reprocessing of data after filtering)
+*   BONSAI data should be as open as possible, but allowing for more restrictive datapoints as well, so that the license applicable to any query result will depend on the datapoint with the most restrictive license. A query can then filter out those data points that have too restrictive a license for the intended application. The practical implementation of this requires a definite hierarchy of license types.
 
 **Test*: Using R, the WIOD database files were converted to RDF and, placing a [Fuseki server](http://jena.apache.org/documentation/serving_data/) in front, it is possible to query on the RDF database.*   
  
