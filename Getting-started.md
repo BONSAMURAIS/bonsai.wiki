@@ -4,24 +4,21 @@ If you're a potential Bonsai **developer/contributor** or are simply interested 
 
 If you are a potential Bonsai **user**, we recommend to bookmark this Wiki and return after March 29th 2019, when the [hackathon](https://github.com/BONSAMURAIS/hackathon-2019) is completed and there should be something ready to use! [link to deliverables]
 
-## Bonsai?
-The term _Bonsai_ (**b**ig **o**pen **n**etwork **o**f **s**ustainability **a**ssessment **i**nformation) is used within the community for various related concepts. The BONSAI association is a non-profit headquartered in Denmark. The _big open network_ extends well-beyond this organisation, to include the volunteers, digital artefacts, concepts and processes which constitute the full Bonsai project. Core software modules may also be referred to collectively as _Bonsai_, although the boundaries of correct usage here are not yet final or formalised.
-
-## How to communicate with other developers?
-The [open mailing list](https://bonsai.groups.io) is the primary means of communication. Free discussion occurs here, organised by groups and topic tags. These conversations lead to actions which are often realised here on Github. (e.g [this page followed this thread](https://bonsai.groups.io/g/main/topic/online_knowledgemanagement/30174153))
-
-## Expected knowledge to contribute
-Contributing to Bonsai will be most effective if you have are familiar with the following concepts and technologies...
-### GitHub
-As a distributed collaborative open-source project, we have chosen GitHub for our version control management and project management (decision pending). To contribute source code, you will need to understand the [standard GitHub workflow](https://guides.github.com/introduction/flow/). To help with task management and organisation, familiarity with [Project Boards](https://help.github.com/en/articles/tracking-the-progress-of-your-work-with-project-boards) will help.
-### Sustainability Assessments 
-The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most contributors have a background connected to [Lifecycle Assessment](https://en.wikipedia.org/wiki/Life-cycle_assessment) (LCA) and/or [environmentally extended input-output analysis](https://en.wikipedia.org/wiki/Environmentally_extended_input-output_analysis) (EIOA). High-level decision making requires knowledge of this context. However vital low-level contributions do not require this background knowledge.
-
-## What is the current development status?
-
-## Which projects currently require contributions?
+## Which projects or tasks currently require contributions?
+[A proposal](https://github.com/BONSAMURAIS/bonsai/issues/10) for organisating tasks is in progress. Currently, a number of locations have task suggestions and descriptions. The [wiki pages](https://github.com/BONSAMURAIS/bonsai/wiki/Development-stages) are probably the most comprehensive. 
 
 ## Where are the current priorities listed?
+The ['pre-hackathon' milestone label](https://github.com/BONSAMURAIS/bonsai/milestone/2) can be used to identify tasks which should be completed ASAP. [The 'alpha-release' milestone](https://github.com/BONSAMURAIS/bonsai/milestone/1) holds tasks also considered high-priority (both pending widespread usage). The [project dependencies image](https://github.com/BONSAMURAIS/hackathon-2019/blob/master/project-dependencies.png) may help with prioritisation.
+
+## What is the current development status?
+The Bonsai project is currently undergoing an intense period of organisation and development, since [~February 22nd 2019](https://bonsai.groups.io/g/hackathon2019/topics?p=RecentPostDate%2FSticky,,,20,1,0,0). It is presently in pre-alpha, with no usable tools or software released.
+
+## How to communicate with other developers?
+The [open mailing list](https://bonsai.groups.io) is the primary means of communication. Free discussion occurs here, organised by groups and topic tags. These conversations lead to actions which are often realised here on Github. (e.g [this page followed this thread](https://bonsai.groups.io/g/main/topic/online_knowledgemanagement/30174153)).
+The [Bonsai Slack Workspace](https://bonsai-open.slack.com) is not yet in active usage. This may change during the Hackathon week of March 25th 2019.
+
+## What do we mean when we say 'Bonsai'?
+The term _Bonsai_ (**b**ig **o**pen **n**etwork **o**f **s**ustainability **a**ssessment **i**nformation) is used within the community for various related concepts. The BONSAI association is a non-profit headquartered in Denmark. The _big open network_ extends well-beyond this organisation, to include the volunteers, digital artefacts, concepts and processes which constitute the full Bonsai project. Core software modules may also be referred to collectively as _Bonsai_, although the boundaries of correct usage here are not yet final or formalised.
 
 ## Where is Bonsai described?
 The most up-to-date consensus description of the Bonsai project are available on this Wiki.
@@ -29,23 +26,22 @@ High-level descriptions which are not expected to continuously change are availa
 An authoritative description of the existing Bonsai-related functionality can be found within the source code and associated documentation in the various repositories under the [Bonsai GitHub orgasnisation](https://github.com/BONSAMURAIS). 
 
 ## Where is the decision-making process described?
+A proposal for using Python-style Bonsai enhancement proposals (BEPs) [has been made](https://github.com/BONSAMURAIS/enhancements/blob/master/beps/0002-bonsai-project-community-governance-structure.md) and is [under discussion.](https://bonsai.groups.io/g/main/topic/bep0002_proposal_open_for/30399914?p=,,,20,0,0,0::recentpostdate%2Fsticky,,,20,1,0,30399914) 
 
 ## Where is the documentation?
+The documentation will be written alongside the code, and hence does not yet exist.
 
 ## Does Bonsai need translators?
+Not yet.
 
 ## Why contribute?
 We assume that you recognise the importance of sustainability assessments: to create a world which is more sustainable - society must have a scientifically-grounded understanding of environmental and social impacts of products and processes. But why should you put your efforts into the Bonsai project specifically? 
-[links to resources arguing for this direction]
+_add links to resources arguing for this direction_
 
-## How does Bonsai compare to existing LCA software and databases?
-[write descriptions highlighting similarities and differences]
-### LCA software & Frameworks
-SimaPro, OpenLCA, CMLCA
-Brightway2 (& Activity Browser GUI), LCA-tools
-
-### Lifecycle inventory databases
-ecoinvent, Forwast
-
-### Multi-regional input-output databases
-Exiobase
+## Expected knowledge for contributions
+Contributing to Bonsai will be most effective if you have are familiar with the following concepts and technologies. 
+### GitHub
+As a distributed collaborative open-source project, we have chosen GitHub for our version control management and project management (decision pending). To contribute source code, you will need to understand the [standard GitHub workflow](https://guides.github.com/introduction/flow/). To help with task management and organisation, familiarity with [Project Boards](https://help.github.com/en/articles/tracking-the-progress-of-your-work-with-project-boards) will help.
+### Sustainability Assessments 
+The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most contributors have a background connected to [Lifecycle Assessment](https://en.wikipedia.org/wiki/Life-cycle_assessment) (LCA) and/or [environmentally extended input-output analysis](https://en.wikipedia.org/wiki/Environmentally_extended_input-output_analysis) (EIOA). High-level decision making requires knowledge of this context. However vital low-level contributions do not require this background knowledge.
+### other?
