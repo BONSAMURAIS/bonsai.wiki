@@ -4,10 +4,6 @@ If you're a potential Bonsai **developer/contributor** or are simply interested 
 
 If you are a potential Bonsai **user**, we recommend to bookmark this Wiki and return after March 29th 2019, when the [hackathon](https://github.com/BONSAMURAIS/hackathon-2019) is completed and there should be something ready to use! [link to deliverables]
 
-## Why contribute?
-We assume that you recognise the importance of sustainability assessments: to create a world which is more sustainable - society must have a scientifically-grounded understanding of environmental and social impacts of products and processes. But why should you put your efforts into the Bonsai project specifically? 
-[links to resources arguing for this direction]
-
 ## Bonsai?
 The term _Bonsai_ (**b**ig **o**pen **n**etwork **o**f **s**ustainability **a**ssessment **i**nformation) is used within the community for various related concepts. The BONSAI association is a non-profit headquartered in Denmark. The _big open network_ extends well-beyond this organisation, to include the volunteers, digital artefacts, concepts and processes which constitute the full Bonsai project. Core software modules may also be referred to collectively as _Bonsai_, although the boundaries of correct usage here are not yet final or formalised.
 
@@ -37,6 +33,10 @@ The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most c
 ## Where is the documentation?
 
 ## Does Bonsai need translators?
+
+## Why contribute?
+We assume that you recognise the importance of sustainability assessments: to create a world which is more sustainable - society must have a scientifically-grounded understanding of environmental and social impacts of products and processes. But why should you put your efforts into the Bonsai project specifically? 
+[links to resources arguing for this direction]
 
 ## How does Bonsai compare to existing LCA software and databases?
 [write descriptions highlighting similarities and differences]
