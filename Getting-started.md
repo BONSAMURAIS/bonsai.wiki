@@ -1,17 +1,20 @@
 **[Work in progress]**
 
-If you're a potential Bonsai developer/contributor or are simply interested in finding out more: you've come to the right place. 
-If you are a potential Bonsai user, then we recommend you bookmark this Wiki and return after the Hackathon ends on March 29th 2019, when there should be something ready to use! [link to deliverables]
+If you're a potential Bonsai **developer/contributor** or are simply interested in finding out more: you've come to the right place. There are many ways to contribute. This page will try to effectively direct your energies.
 
-## Bonsai?
-_Bonsai_ (Big Open Network Of Sustainability Assessment Information) is used within the community for a few related concepts. The BONSAI association is a non-profit headquartered in Denmark. The _big open network_ extends well-beyond this organisation, to include the volunteers, digital artefacts, concepts and processes which constitute the full Bonsai project. Core software modules may also be referred to as _Bonsai_.
+If you are a potential Bonsai **user**, we recommend to bookmark this Wiki and return after March 29th 2019, when the [hackathon](https://github.com/BONSAMURAIS/hackathon-2019) is completed and there should be something ready to use! [link to deliverables]
 
 ## Why contribute?
+We assume that you recognise the importance of sustainability assessments: to create a world which is more sustainable - society must have a scientifically-grounded understanding of environmental and social impacts of products and processes. But why should you put your efforts into the Bonsai project specifically? 
+[links to resources arguing for this direction]
+
+## Bonsai?
+The term _Bonsai_ (**b**ig **o**pen **n**etwork **o**f **s**ustainability **a**ssessment **i**nformation) is used within the community for various related concepts. The BONSAI association is a non-profit headquartered in Denmark. The _big open network_ extends well-beyond this organisation, to include the volunteers, digital artefacts, concepts and processes which constitute the full Bonsai project. Core software modules may also be referred to collectively as _Bonsai_, although the boundaries of correct usage here are not yet final or formalised.
 
 ## Where is Bonsai described?
-This wiki is the most up-to-date consensus description of the Bonsai project.
-The [Bonsai website](https://bonsai.uno/) contains static information.
-The documented source code in the repositories under the [Bonsai GitHub orgasnisation](https://github.com/BONSAMURAIS) are an authoritative description of the current functionality.
+The most up-to-date consensus description of the Bonsai project are available on this Wiki.
+High-level descriptions which are not expected to continuously change are avaiable at the [Bonsai website](https://bonsai.uno/). Note that the tasks and planning on the Wiki supercede the static [work plan](https://bonsai.uno/strategy-work-plan/) on the website.
+The source code and associated documentation in the repositories under the [Bonsai GitHub orgasnisation](https://github.com/BONSAMURAIS) are an authoritative description of the existing Bonsai-related functionality.
 
 ## How to communicate with other developers?
 The [open mailing list](https://bonsai.groups.io) is the primary means of communication. Free discussion occurs here, organised by groups and topic tags. These conversations lead to actions which are often realised here on Github. (e.g [this page followed this thread](https://bonsai.groups.io/g/main/topic/online_knowledgemanagement/30174153))
