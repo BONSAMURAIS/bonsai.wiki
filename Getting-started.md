@@ -13,11 +13,13 @@ The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most c
 
 ## What is the current development status?
 
-## What are the current priorities?
+## Which projects currently require contributions?
+
+## Where are the current priorities listed?
 
 ## How to communicate with other developers?
 
-## How are decisions made?
+## Where is the decision-making process described?
 
 ## Where is the documentation?
 
