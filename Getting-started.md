@@ -21,8 +21,10 @@ The [open mailing list](https://bonsai.groups.io) is the primary means of commun
 
 ## Expected knowledge to contribute
 Contributing to Bonsai will be most effective if you have are familiar with the following concepts and technologies...
-
-The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most contributors have a background connected to [Lifecycle Assessment](https://en.wikipedia.org/wiki/Life-cycle_assessment) (LCA) and/or [environmentally extended input-output analysis](https://en.wikipedia.org/wiki/Environmentally_extended_input-output_analysis) (EIOA). 
+### GitHub
+As a distributed collaborative open-source project, we have chosen GitHub for our version control management and project management (decision pending). To contribute source code, you will need to understand the [standard GitHub workflow](https://guides.github.com/introduction/flow/). To help with task management and organisation, familiarity with [Project Boards](https://help.github.com/en/articles/tracking-the-progress-of-your-work-with-project-boards) will help.
+### Sustainability Assessments 
+The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most contributors have a background connected to [Lifecycle Assessment](https://en.wikipedia.org/wiki/Life-cycle_assessment) (LCA) and/or [environmentally extended input-output analysis](https://en.wikipedia.org/wiki/Environmentally_extended_input-output_analysis) (EIOA). High-level decision making requires knowledge of this context. However vital low-level contributions do not require this background knowledge.
 
 ## What is the current development status?
 
