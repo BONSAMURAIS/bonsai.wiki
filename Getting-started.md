@@ -7,11 +7,6 @@ If you are a potential Bonsai **user**, we recommend to bookmark this Wiki and r
 ## Bonsai?
 The term _Bonsai_ (**b**ig **o**pen **n**etwork **o**f **s**ustainability **a**ssessment **i**nformation) is used within the community for various related concepts. The BONSAI association is a non-profit headquartered in Denmark. The _big open network_ extends well-beyond this organisation, to include the volunteers, digital artefacts, concepts and processes which constitute the full Bonsai project. Core software modules may also be referred to collectively as _Bonsai_, although the boundaries of correct usage here are not yet final or formalised.
 
-## Where is Bonsai described?
-The most up-to-date consensus description of the Bonsai project are available on this Wiki.
-High-level descriptions which are not expected to continuously change are avaiable at the [Bonsai website](https://bonsai.uno/). Note that the tasks and planning on the Wiki supercede the static [work plan](https://bonsai.uno/strategy-work-plan/) on the website.
-The source code and associated documentation in the repositories under the [Bonsai GitHub orgasnisation](https://github.com/BONSAMURAIS) are an authoritative description of the existing Bonsai-related functionality.
-
 ## How to communicate with other developers?
 The [open mailing list](https://bonsai.groups.io) is the primary means of communication. Free discussion occurs here, organised by groups and topic tags. These conversations lead to actions which are often realised here on Github. (e.g [this page followed this thread](https://bonsai.groups.io/g/main/topic/online_knowledgemanagement/30174153))
 
@@ -27,6 +22,11 @@ The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most c
 ## Which projects currently require contributions?
 
 ## Where are the current priorities listed?
+
+## Where is Bonsai described?
+The most up-to-date consensus description of the Bonsai project are available on this Wiki.
+High-level descriptions which are not expected to continuously change are available at the [Bonsai website](https://bonsai.uno/). Note that the tasks and planning on the Wiki supercede the static [work plan](https://bonsai.uno/strategy-work-plan/) hosted on the website.
+An authoritative description of the existing Bonsai-related functionality can be found within the source code and associated documentation in the various repositories under the [Bonsai GitHub orgasnisation](https://github.com/BONSAMURAIS). 
 
 ## Where is the decision-making process described?
 
