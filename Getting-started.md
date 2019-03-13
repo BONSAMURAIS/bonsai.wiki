@@ -1,5 +1,3 @@
-**[Work in progress]**
-
 If you're a potential Bonsai **developer/contributor** or are simply interested in finding out more: you've come to the right place. There are many ways to contribute. This page will try to effectively direct your energies.
 
 If you are a potential Bonsai **user**, we recommend to bookmark this Wiki and return after March 29th 2019, when the [hackathon](https://github.com/BONSAMURAIS/hackathon-2019) is completed and there should be something ready to use! [link to deliverables]
