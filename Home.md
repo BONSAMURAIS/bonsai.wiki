@@ -1,20 +1,23 @@
-[BONSAI network description](https://github.com/BONSAMURAIS/bonsai/wiki#bonsai---big-open-network-for-sustainability-assessment-information)   
-[The BONSAI wiki and its contents](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)  
+**Page contents**
+
+[Bonsai Wiki description](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)   
+[Wiki contents overview](https://github.com/BONSAMURAIS/bonsai/wiki#contents-of-the-wiki)  
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
 
 ***
 
-## BONSAI - Big Open Network for Sustainability Assessment Information - network description
+# BONSAI - Big Open Network for Sustainability Assessment Information
+Thinking of contributing? Head to the [getting started page](https://github.com/BONSAMURAIS/bonsai/wiki/Getting-started) for guidance.
 
 ## The BONSAI wiki
 
-The BONSAI wiki is an evolving document updated by the developers community and it is therefore the result of a collective effort. It contains a draft description of work packages and tasks, aiming at developing a clear definition of their: 
+The BONSAI wiki is the result of a collective ongoing effort by the developers community. It contains a draft description of the functional and technical specifications of the project, as described below.
 
 *  *Functional specifications*: a description of the specific functions that a component must perform. The purposes is to achieve a team consensus on what the program is to achieve before moving to more time-consuming effort of writing source code.
 
 *  *Technical specifications*: a description of the technical requirements to fulfil the function defined by the functional specification, e.g.: software to be used, inputs that can be provided to the software system and how the system responds to those inputs. The purpose is to facilitate the harmonisation of different components and avoid errors due to lack of compatibility and interoperability issues.
 
-The wiki is therefore used to:  
+The wiki is therefore used to: 
 *  identify existing and missing components of the database system, and define and organise tasks;
 *  communicate development issues to the BONSAI developer community;
 *  keep the community constantly aligned and updated on ongoing projects;
