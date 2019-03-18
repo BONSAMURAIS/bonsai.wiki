@@ -36,11 +36,13 @@ Not yet.
 We assume that you recognise the importance of sustainability assessments: to create a world which is more sustainable - society must have a scientifically-grounded understanding of environmental and social impacts of products and processes. But why should you put your efforts into the Bonsai project specifically? 
 _add links to resources arguing for this direction_
 
-## Expected knowledge for contributors
+## Expected/useful knowledge for contributors
 There are many ways to conribute, which require different knowledge and skills, mostly relating to software development. Some general knowledge areas that are useful for all contribution forms are suggested here.
 ### GitHub
 As a distributed collaborative open-source project, we have chosen GitHub for our version control management and project management (decision pending). To contribute source code, you will need to understand the [standard GitHub workflow](https://guides.github.com/introduction/flow/). To help with task management and organisation, familiarity with the usage of [Issues](https://guides.github.com/features/issues/) will help.
 
 ### Sustainability Assessments 
 The _sai_ in _Bonsai_ stands for _sustainability assessment information_. Most contributors have a background connected to [Lifecycle Assessment](https://en.wikipedia.org/wiki/Life-cycle_assessment) (LCA) and/or [environmentally extended input-output analysis](https://en.wikipedia.org/wiki/Environmentally_extended_input-output_analysis) (EIOA). High-level decision making requires knowledge of this context. However vital low-level contributions do not require this background knowledge.
-### other?
+
+### Resource Description Framework
+The W3C standard [RDF](https://en.wikipedia.org/wiki/Resource_Description_Framework) is used for modelling knowledge. This is related to Linked Data, and the Semantic Web. Understanding RDF will help you to understand what makes Bonsai unique and potentially very powerful. The final two sets of presentation slides of [this Web Fundamentals course](https://rubenverborgh.github.io/WebFundamentals/semantic-web/) are a good starting point and contain links to many other resources. 
