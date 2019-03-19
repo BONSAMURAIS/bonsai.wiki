@@ -12,6 +12,8 @@ Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#
 The core database can be described as a triplestore, containing data (numbers, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Activities, flow-objects and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
 #### Datapoint: 
 Quantification of an observation for a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) for a specific [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object); geographically and temporally specified. Has number, unit and uncertainty, and [property-relation](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property-relation).  
+#### Determining Flow:
+A specific flow of an activity for which a change in demand or supply will affect the activity level (such as its production volume or extent). All other output flows are co-produced by or demanded for in that specific activity but do not determine its existence. A determining flow is the cause of the activity while all other flows are caused by it.
 #### Digital object:
 A bitstream described by metadata and referenced and identified by a persistent identifier.
 #### Direct Requirements Table: 
@@ -27,7 +29,7 @@ A [property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property) that 
 #### Flow:  
 Causal, directional exchange of a flow-object to or from an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or between two activities. The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
 #### Flow-object:  
-Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock). This is one of the identifying dimensions of a datapoint (and the database).
+Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored by a (stock accumulation) activity. This is one of the identifying dimensions of a datapoint (and the database).
 #### Flow-property:  
 [Property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property) of a flow. This includes balanceable properties, properties for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). Other flow-properties may translate between the balanceable properties, e.g. carbon content translating between dry mass and elemental mass of carbon, price per weight translating between mass and monetary property. Other flow-properties that are not balanceable may be fixed properties of e.g. the substance (chemical properties, etc.) while others may vary and therefore need to be recorded with the specific flow.  
 #### Impact:  
