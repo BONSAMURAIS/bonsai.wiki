@@ -25,7 +25,7 @@ The FAIR principle is a set of foundational principles and guiding practices wit
 #### Fixed property:  
 A [property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property) that is stable across all identifying dimensions, and which therefore need only to be stored once for the [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) or it belongs to, separately from the individual [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint).  
 #### Flow:  
-Causal, directional exchange of a flow-object between two [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
+Causal, directional exchange of a flow-object to or from an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or between two activities. The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
 #### Flow-object:  
 Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored within an activity (stock). This is one of the identifying dimensions of a datapoint (and the database).
 #### Flow-property:  
