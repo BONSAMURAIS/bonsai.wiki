@@ -15,7 +15,7 @@ Each temporal (annual) instance of the core data (flow-properties, flow-objects 
 
 Multiple, competing observations for each datapoint are be allowed for the raw data, distinguished by their provenance. The different steps in the production (from raw data --> SUT --> Direct Requirements Table --> Leontief inverse --> Product footprints) will be stored in separate databases. Separate versions of each step may also be stored as separate databases, reflecting, e.g., alternative algorithms for data reconciliation and gap-filling for the creation of SUTs, alternative algorithms for producing Direct Requirements Tables, and alternative resulting product footprints. For such multiple database instances, one must be agreed as default by the BONSAI community. Relevant parts of the RDF databases may be converted to other database formats when speed of search and calculation makes this desirable. 
 
-The task of establishing the core database is described on the wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage).
+The task of establishing the core database is described on the wiki page [Data Storage](https://github.com/BONSAMURAIS/bonsai/wiki/Data%20Storage). Based on the core database described here an [ontology and RDF framework](https://github.com/BONSAMURAIS/BONSAI-ontology-RDF-framework) was developed.
 
 The Task corresponding to making the core database ready for integrating data of different origins is described on the wiki page [Data Integration](https://github.com/BONSAMURAIS/bonsai/wiki/Data-Integration).
 
