@@ -2,7 +2,7 @@
 
 The decisions here reflect the [mailing list discussion](https://bonsai.groups.io/g/hackathon2019/topic/default_bonsai_licenses/30172797), and could be changed as BONSAI evolves. 
 
-*  Code authors retain copyright for code hosted under the [BONSAMURAIS](https://github.com/BONSAMURAIS) repository. Such code should be [BSD](https://opensource.org/licenses/BSD-3-Clause) (default) or [MIT](https://opensource.org/licenses/MIT) licensed. At this point, we are not accepting copyleft licenses like the [GPL](https://opensource.org/licenses/gpl-license), which could limit the spread of BONSAI's ideas and technologies into the private sector.  
+*  Code authors retain copyright for code hosted under the [BONSAMURAIS](https://github.com/BONSAMURAIS) repository. Such code should be [3-clause BSD](https://opensource.org/licenses/BSD-3-Clause) (default) or [MIT](https://opensource.org/licenses/MIT) licensed. At this point, we are not accepting copyleft licenses like the [GPL](https://opensource.org/licenses/gpl-license), which could limit the spread of BONSAI's ideas and technologies into the private sector.  
 
 * For those working in their own repositories, we request that you mention that the code was developed in the context of BONSAI and/or with the support of BONSAI if applicable.
 
