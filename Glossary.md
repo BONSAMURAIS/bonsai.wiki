@@ -5,7 +5,7 @@ Making or doing something, including both human activities (production, consumpt
 #### API:  
 An Application Programming Interface is a set of subroutine definitions, protocols, and tools for building software for communication between separate software components.
 #### Balanceable property:
-A [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). This is one of the identifying dimensions of a datapoint (and the database).
+A [Quantity] for which the sum for all input flows must equal the sum for all output flows e.g. dry mass, water mass, energy, elemental mass, person-time, monetary value (when measured in the same valuation). This is one of the identifying dimensions of a datapoint (and the database).
 #### Core data:  
 Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) in the core database.  
 #### Core database:
@@ -27,7 +27,7 @@ The FAIR principle is a set of foundational principles and guiding practices wit
 #### Fixed property:  
 A [property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property) that is stable across all identifying dimensions, and which therefore need only to be stored once for the [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) or it belongs to, separately from the individual [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint).  
 #### Flow:  
-An observation representing a causal, directional exchange of a quantity of flow-object that is consumed as input or produced as output of an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or between two activities.  The direction of the flow is indicated by the predicates "isInputOf" or "isOutputOf" relating to the activity(ies). Outside of the BONSAI context, the direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
+An observation representing a causal, directional exchange of a quantity of flow-object that is consumed as input or produced as output of an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or between two activities.  The direction of the flow is indicated by the predicates "inputOf" or "outputOf" relating to the activity(ies). Outside of the BONSAI context, the direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
 #### Flow-object:  
 Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored by a (stock accumulation) activity. This is one of the identifying dimensions of a datapoint (and the database).
 #### Flow-property:  
