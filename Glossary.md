@@ -1,7 +1,7 @@
 *Please insert new items in alphabetic order. Thank you.*
 
 #### Activity:  
-Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. radiative forcing, deposition, pollination), irrespective of their economic significance. Synonym used outside of BONSAI context: Process. This is one of the identifying dimensions of a datapoint (and the database).
+Making or doing something, including both human activities (production, consumption, and market activities, as well as accumulation of stocks) and environmental mechanisms (e.g. atmospheric energy balance, deposition, pollination), irrespective of their economic significance. Synonym used outside of BONSAI context: Process. This is one of the identifying dimensions of a datapoint (and the database).
 #### API:  
 An Application Programming Interface is a set of subroutine definitions, protocols, and tools for building software for communication between separate software components.
 #### Balanceable property:
@@ -11,7 +11,7 @@ Set of all the [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#
 #### Core database:
 The core database can be described as a triplestore, containing data (numbers, units and uncertainty) on the [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) between [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity). Activities, flow-objects and flows can have [properties](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property).
 #### Datapoint: 
-Quantification of an observation for a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) for a specific [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object); geographically and temporally specified. Has number, unit and uncertainty, and [property-relation](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property-relation).  
+Quantification of an observation for a [flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) for a specific [flow-property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-property) of a specific [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) and [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object); geographically and temporally specified. Has number, unit and uncertainty, and [Reference unit](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#reference-unit).  
 #### Determining Flow:
 A specific flow of an activity for which a change in demand or supply will affect the activity level (such as its production volume or extent). All other output flows are co-produced by or demanded for in that specific activity but do not determine its existence. A determining flow is the cause of the activity while all other flows are caused by it.
 #### Digital object:
@@ -27,7 +27,7 @@ The FAIR principle is a set of foundational principles and guiding practices wit
 #### Fixed property:  
 A [property](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#property) that is stable across all identifying dimensions, and which therefore need only to be stored once for the [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flow-object](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object) or it belongs to, separately from the individual [datapoints](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint).  
 #### Flow:  
-Causal, directional exchange of a flow-object to or from an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or between two activities. The direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
+An observation representing a causal, directional exchange of a quantity of flow-object that is consumed as input or produced as output of an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or between two activities.  The direction of the flow is indicated by the predicates "isInputOf" or "isOutputOf" relating to the activity(ies). Outside of the BONSAI context, the direction of the flow is usually indicated by a sign convention, e.g. negative for inputs and positive for outputs. 
 #### Flow-object:  
 Entity that is able to be exchanged between two activities, produced or consumed by activities, or stored by a (stock accumulation) activity. This is one of the identifying dimensions of a datapoint (and the database).
 #### Flow-property:  
@@ -52,10 +52,10 @@ System of consecutive and interlinked [activities](https://github.com/BONSAMURAI
 The inputs and outputs of an [activity](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity), given per product output.  
 #### Property:  
 Attributes/characteristics of [flow-objects](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow-object), [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) or [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow). Note that this is different from an [RDF property](https://www.w3.org/TR/rdf11-primer/), which is the predicate of a data triple.
-#### Property-relation:
-The quantity and ID of the [datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint) to which the quantity of a datapoint should be seen as proportional to. For example, a flow of a specific quantity of CO2 from an activity may be related to another flow of this activity (e.g. 1 km) or to a time period (it may for example be the annual flow from this activity). 
 #### Raw data:  
 Data that cannot be traced further back as derived from other data. Non-raw data are defined by their explicit traceability: "From what other data was this data calculated?" If you cut the explicit connection, then such data becomes raw data again (which is of course not desirable).  
+#### Reference unit:
+The quantity to which the quantity of a [Flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) to which the quantity of a datapoint should be seen as proportional to. For example, a flow of a specific quantity of CO2 from an activity may be related to another flow of this activity (e.g. 1 km) or to a time period (it may for example be the annual flow from this activity). 
 #### Semantic:
 The meaning or intent of a digital object
 #### Supply Use Table (SUT):  
