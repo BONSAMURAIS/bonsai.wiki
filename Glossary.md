@@ -66,6 +66,8 @@ The accumulated input minus the accumulated output of a stock accumulation [acti
 A conceptual model describing a procedure for linking [activities](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#activity) through their [flows](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) to form [product systems](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#product-system), or more generally for transforming a [Supply Use Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#supply-use-table-sut) to a [Direct Requirements Table](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#direct-requirements-table). Synonyms used in input-output economics: Technology model/assumption/construct.  
 
 References to existing ontologies:
+* [BONSAI ontology](https://ontology.bonsai.uno/core/)
+
 *  Pauliuk, Majeau-Bettez, Mueller, and Hertwich (2015): "[Toward a Practical Ontology for Socioeconomic Metabolism](http://onlinelibrary.wiley.com/doi/10.1111/jiec.12386/abstract)",  Journal of Industrial Ecology.
 
 *  Weidema, Schmidt, Fantke, and Pauliuk (2017). "On the boundary between economy and environment in Life Cycle Assessment" The International Journal of Life Cycle Assessment 23(9):1839-1846. https://lca-net.com/publications/show/boundary-economy-environment-lca/
