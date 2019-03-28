@@ -1,5 +1,6 @@
 This wiki is the result of the collective intelligence of a community of developers:  
 *  Andreas Ciroth, GreenDelta/OpenLCA
+*  Agneta Ghose, Aalborg University
 *  Ben Zhu, TU Delft
 *  Bo Weidema, Aalborg University
 *  Chris Davis, University of Groningen
