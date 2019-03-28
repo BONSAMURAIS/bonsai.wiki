@@ -7,7 +7,7 @@
 ***
 
 # BONSAI - Big Open Network for Sustainability Assessment Information
-Thinking of contributing? Head to the [getting started page](https://github.com/BONSAMURAIS/bonsai/wiki/Getting-started) for guidance.
+Thinking of contributing? Head to the [getting started readme](https://github.com/BONSAMURAIS/bonsai) for guidance.
 
 ## The BONSAI wiki
 
@@ -17,14 +17,6 @@ The BONSAI wiki is the result of a collective ongoing effort by the developers c
 
 *  *Technical specifications*: a description of the technical requirements to fulfil the function defined by the functional specification, e.g.: software to be used, inputs that can be provided to the software system and how the system responds to those inputs. The purpose is to facilitate the harmonisation of different components and avoid errors due to lack of compatibility and interoperability issues.
 
-The wiki is therefore used to: 
-*  identify existing and missing components of the database system, and define and organise tasks;
-*  communicate development issues to the BONSAI developer community;
-*  keep the community constantly aligned and updated on ongoing projects;
-*  provide descriptions and links to relevant existing software code and data.
-
-
-When possible, tasks should be given a priority level according to the following scale: Required for Beta Version = High; Required for widespread public use = Intermediate; General nice-to-have = Low.
 
 ***
 The aim of the BONSAI network is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
@@ -74,5 +66,4 @@ Compared to existing databases and software to produce product footprints, the B
 *  The natural language query interface for final product footprints;
 *  Transparency of the underlying data and routines;
 *  The modular approach to software design.
-
 
