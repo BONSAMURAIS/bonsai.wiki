@@ -1,3 +1,5 @@
+This Glossary should match the [BONSAI ontology](https://ontology.bonsai.uno/core/). In case of discrepancies, the official hosted ontology takes precedence.
+
 *Please insert new items in alphabetic order. Thank you.*
 
 #### Activity:  
