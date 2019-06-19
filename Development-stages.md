@@ -2,11 +2,11 @@
 
 The three diagrams below give a graphical representation of the different stages of the BONSAI development 
 - The current state of the art (partly proprietary softwares and formats currently in use by some members of the development community) upon which we wish to improve:  
-[[https://cloud.githubusercontent.com/assets/25055429/24054362/362232cc-0b3c-11e7-95bb-f0ad206e6560.png]]  
+![image](https://user-images.githubusercontent.com/40568855/59773992-ed9d8900-92ae-11e9-942a-1cda3252e83d.png)
 - What is intended to be included in the BONSAI beta-version:
-[[https://cloud.githubusercontent.com/assets/25055429/24054365/3828f074-0b3c-11e7-9222-31d109006f87.png]]  
+![image](https://user-images.githubusercontent.com/40568855/59774014-f8581e00-92ae-11e9-9521-192a9d3300c6.png)
 - How the final version of BONSAI is intended to be structured:
-[[https://cloud.githubusercontent.com/assets/25055429/24054369/39fcedd8-0b3c-11e7-97b3-cb8e1643b3c0.png]]  
+![image](https://user-images.githubusercontent.com/40568855/59774177-51c04d00-92af-11e9-9f51-dd827efb2032.png)
 
 ***
 ### Interaction Flow diagram
