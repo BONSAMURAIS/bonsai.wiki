@@ -25,7 +25,7 @@ BONSAI is a not-for-profit organization, with the objective to maintain open acc
 
 The pictures below draft the BONSAI flow diagram according to potential working groups. Additional descriptions are provided for each Working Groups in the following wiki-pages.  
 
-[[https://cloud.githubusercontent.com/assets/25055429/24053303/e7dce542-0b38-11e7-9c2d-b0c4e76219c5.png]]
+![image](https://user-images.githubusercontent.com/40568855/59767690-220b4800-92a3-11e9-9acb-64611aea95d0.png)
 *Simplified structure of the BONSAI database. See [Glossary](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary) for definitions*
 
 Visit [BONSAI website](https://bonsai.uno/) for a more exhaustive description of the BONSAI vision, organisation and strategy.
