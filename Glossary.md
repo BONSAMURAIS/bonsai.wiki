@@ -57,7 +57,7 @@ Attributes/characteristics of [flow-objects](https://github.com/BONSAMURAIS/bons
 #### Raw data:  
 Data that cannot be traced further back as derived from other data. Non-raw data are defined by their explicit traceability: "From what other data was this data calculated?" If you cut the explicit connection, then such data becomes raw data again (which is of course not desirable).  
 #### Reference unit:
-The quantity to which the quantity of a [Flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) to which the quantity of a datapoint should be seen as proportional to. For example, a flow of a specific quantity of CO2 from an activity may be related to another flow of this activity (e.g. 1 km) or to a time period (it may for example be the annual flow from this activity). 
+The quantity to which the quantity of a [Flow](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#flow) should be seen as proportional to. For example, a flow of a specific quantity of CO2 from an activity may be related to another flow of this activity (e.g. 1 km) or to a time period (it may for example be the annual flow from this activity). 
 #### Semantic:
 The meaning or intent of a digital object
 #### Supply Use Table (SUT):  
