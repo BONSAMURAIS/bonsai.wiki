@@ -18,7 +18,7 @@ This wiki is the result of the collective intelligence of a community of develop
 *  Radek Lonka, Norwegian University of Science and Technology
 *  Richard Wood, Norwegian University of Science and Technology
 *  Romain Sacchi, Paul Scherrer Institute (PSI) 
-*  Rutger Schurgers PRé Sustainability 
+*  Rutger Schurgers, PRé Sustainability 
 *  Stefano Merciai, 2.-0 LCA consultants
 *  Stefan Pauliuk, Albert-Ludwigs-Universität Freiburg
 *  Tomas Navarrete, Luxembourg Institute of Science & Technology
