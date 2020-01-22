@@ -1,13 +1,35 @@
+# BONSAI - Big Open Network for Sustainability Assessment Information
+
+The aim of the BONSAI network is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
+
+BONSAI is a not-for-profit organization, with the objective to maintain open access data and open source software and algorithms to produce “product footprints”. 
+
+Thinking of contributing? Head to the [getting started readme](https://github.com/BONSAMURAIS/bonsai) for guidance.
+
+***
+
 **Page contents**
 
+[The BONSAI Open Database](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-database)  
 [Bonsai Wiki description](https://github.com/BONSAMURAIS/bonsai/wiki#the-bonsai-wiki)   
 [Wiki contents overview](https://github.com/BONSAMURAIS/bonsai/wiki#contents-of-the-wiki)  
 [Main distinguishing features of BONSAI](https://github.com/BONSAMURAIS/bonsai/wiki#main-distinguishing-features-of-bonsai)  
 
-***
 
-# BONSAI - Big Open Network for Sustainability Assessment Information
-Thinking of contributing? Head to the [getting started readme](https://github.com/BONSAMURAIS/bonsai) for guidance.
+## The BONSAI Database
+
+The BONSAI project aims to build a shared resource where the community can contribute to data generation, validation, and management decisions.
+In particular, its main goal is to maintain an **Open Database** of LCA data and an *open source toolchain* capable of supporting LCA calculations.
+This will allow the science of lifecycle assessment to perform in a more transparent and more reproducible way, and will foster data integration and sharing.
+Supporting in this way the use of LCA studies in democratic decision making.
+
+Linked Open Data and semantic technologies are a natural choice for achieving this goal.
+The BONSAI Database is a community resource built around (1) [a comprehensive ontology for industrial ecology](https://github.com/BONSAMURAIS/ontology) and associated relevant data; and (2) the **Linked Open Data** [database and endpoint](http://odas.aau.dk/) aggregating and distributing the collected data.
+
+Currently we have developed an official [ontology](https://github.com/BONSAMURAIS/ontology) to model all the core aspects related to the domain of Life Cycle Assessment.
+Moreover, we are in the process of converting many distinct datasets (e.g., Multi-Regional Environmentally Extended Supply-Use Tables, as well trade and supply chain inventory data.
+The current converted data is available as linked open data on the  [official SPARQL endpoint](http://odas.aau.dk/fuseki).
+
 
 ## The BONSAI wiki
 
@@ -19,9 +41,6 @@ The BONSAI wiki is the result of a collective ongoing effort by the developers c
 
 
 ***
-The aim of the BONSAI network is to make reliable, unbiased sustainability information on products – “product footprints” – readily and freely available whenever and wherever it is needed to support product comparisons and decisions.
-
-BONSAI is a not-for-profit organization, with the objective to maintain open access data and open source software and algorithms to produce “product footprints”. 
 
 The pictures below draft the BONSAI flow diagram according to potential working groups. Additional descriptions are provided for each Working Groups in the following wiki-pages.  
 
@@ -66,4 +85,3 @@ Compared to existing databases and software to produce product footprints, the B
 *  The natural language query interface for final product footprints;
 *  Transparency of the underlying data and routines;
 *  The modular approach to software design.
-
