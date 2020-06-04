@@ -9,7 +9,7 @@ This page describes the tasks related to establishing the data storage of BONSAI
 ## Establish core data structure
 *  *Priority:* High
 *  *Estimated person-hours:* 70
-*  *Volunteer(s)/Candidate(s):* Professional data management service providers
+*  *Volunteer(s)/Candidate(s):* Matteo Lissandrini; Emil Riis Hansen
 
 *Functional specification*: 
 
@@ -36,7 +36,7 @@ The latter allows the full use of the tools of the [SDMX community](https://sdmx
 ## Specify minimum core data and metadata formats
 *  *Priority:* High;
 *  *Estimated person-hours:* 70
-*  *Volunteer(s)/Candidate(s):* Cyril François, professional data management service providers
+*  *Volunteer(s)/Candidate(s):* Matteo Lissandrini, Agneta Ghose, Bo Weidema
 
 *Functional specifications:* Provide further specifications for the formats of:  
 *  [Datapoint](https://github.com/BONSAMURAIS/bonsai/wiki/Glossary#datapoint):  
@@ -90,7 +90,7 @@ This description needs to cover topics such as access control, access monitoring
 ## Establish storage for calculated product footprints
 *  *Priority:* Low;
 *  *Estimated person-hours:* 5
-*  *Volunteer(s)/Candidate(s):* Marie de Saxcé
+*  *Volunteer(s)/Candidate(s):* Domain experts and professional data providers
 
 *Functional specifications:* Although product footprints may be produced on the fly from the the Direct Requirements Matrix, the calculated footprints may need to be stored (temporarily) to allow more speedy access.
 
