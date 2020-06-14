@@ -24,7 +24,7 @@ This will allow the science of lifecycle assessment to perform in a more transpa
 Supporting in this way the use of LCA studies in democratic decision making.
 
 Linked Open Data and semantic technologies are a natural choice for achieving this goal.
-The BONSAI Database is a community resource built around (1) [a comprehensive ontology for industrial ecology](https://github.com/BONSAMURAIS/ontology) and associated relevant data; and (2) the **Linked Open Data** [database and endpoint](http://odas.aau.dk/) aggregating and distributing the collected data.
+The BONSAI Database is a community resource built around (1) [a comprehensive ontology for industrial ecology](https://github.com/BONSAMURAIS/BONSAI-ontology-RDF-framework) and associated relevant data; and (2) the **Linked Open Data** [database and endpoint](http://odas.aau.dk/) aggregating and distributing the collected data.
 
 Currently we have developed an official [ontology](https://github.com/BONSAMURAIS/ontology) to model all the core aspects related to the domain of Life Cycle Assessment.
 Moreover, we are in the process of converting many distinct datasets (e.g., Multi-Regional Environmentally Extended Supply-Use Tables, as well trade and supply chain inventory data.
